@@ -2525,7 +2525,8 @@
           "enum_options": [
             "WEF",
             "회사",
-            "IFR"
+            "IFR",
+            "언론"
           ],
           "sort_order": 13
         },
@@ -2552,6 +2553,315 @@
           "label": "출처 위치",
           "data_type": "text",
           "sort_order": 17
+        }
+      ]
+    },
+    {
+      "slug": "plant_account",
+      "label": "공장 재무 · 원가 구성",
+      "nav_group_slug": "mfg_fact",
+      "icon": "Factory",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 26,
+      "description": "생산법인 × 연도 한 줄 — 현지 등록부에 낸 재무제표에서 옮긴 매출 · 원가 구성 · 인원 · 생산 대수. 비용을 성격별로 낸 법인만 재료비와 인건비가 있다. 이익률은 그룹 이전가격이 정하므로 경쟁력의 잣대로 읽지 않는다.",
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "inverse_label": "공장 재무 · 원가 구성",
+          "sort_order": 1
+        },
+        {
+          "key": "company_name",
+          "label": "회사명",
+          "data_type": "text",
+          "sort_order": 2
+        },
+        {
+          "key": "entity",
+          "label": "법인",
+          "data_type": "object_ref",
+          "ref_type_slug": "entity",
+          "inverse_label": "공장 재무 · 원가 구성",
+          "sort_order": 3
+        },
+        {
+          "key": "site_name",
+          "label": "공장",
+          "data_type": "text",
+          "sort_order": 4
+        },
+        {
+          "key": "country",
+          "label": "국가",
+          "data_type": "object_ref",
+          "ref_type_slug": "country",
+          "inverse_label": "공장 재무 · 원가 구성",
+          "sort_order": 5
+        },
+        {
+          "key": "city",
+          "label": "도시",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "공장 재무 · 원가 구성",
+          "sort_order": 7
+        },
+        {
+          "key": "fiscal_year",
+          "label": "회계연도",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 8
+        },
+        {
+          "key": "period_end",
+          "label": "기준일",
+          "data_type": "date",
+          "help": "지표의 시간축.",
+          "sort_order": 9
+        },
+        {
+          "key": "currency",
+          "label": "통화",
+          "data_type": "enum",
+          "enum_options": [
+            "EUR",
+            "PLN",
+            "RON"
+          ],
+          "sort_order": 10
+        },
+        {
+          "key": "revenue",
+          "label": "매출",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 11
+        },
+        {
+          "key": "core_profit",
+          "label": "영업이익(기타 손익 제외)",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "help": "매출에서 영업비용만 뺀 값. 손상 · 환입 같은 일회성 손익이 빠진다.",
+          "sort_order": 12
+        },
+        {
+          "key": "operating_profit",
+          "label": "영업이익(기타 손익 포함)",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 13
+        },
+        {
+          "key": "net_income",
+          "label": "당기순이익",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 14
+        },
+        {
+          "key": "total_cost",
+          "label": "영업비용 합계",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "help": "매출원가와 판매 · 관리비를 더한 값.",
+          "sort_order": 15
+        },
+        {
+          "key": "material_cost",
+          "label": "재료 · 에너지",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 16
+        },
+        {
+          "key": "goods_cost",
+          "label": "상품 매입원가",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "help": "만들지 않고 사다 판 몫.",
+          "sort_order": 17
+        },
+        {
+          "key": "service_cost",
+          "label": "외부 용역 · 운송",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "help": "파견 인력 비용이 여기에 든 회사가 있다.",
+          "sort_order": 18
+        },
+        {
+          "key": "labor_cost",
+          "label": "인건비(사회보험 포함)",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 19
+        },
+        {
+          "key": "depreciation",
+          "label": "감가상각비",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 20
+        },
+        {
+          "key": "other_cost",
+          "label": "기타 비용",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 21
+        },
+        {
+          "key": "nonmaterial_cost",
+          "label": "재료 외 비용",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "help": "영업비용에서 재료와 상품 매입을 뺀 값 — 공장과 조직이 쓰는 돈.",
+          "sort_order": 22
+        },
+        {
+          "key": "cogs",
+          "label": "매출원가",
+          "data_type": "number",
+          "unit": "백만",
+          "decimals": 3,
+          "sort_order": 23
+        },
+        {
+          "key": "material_share",
+          "label": "재료비 비중",
+          "data_type": "number",
+          "unit": "%",
+          "decimals": 2,
+          "sort_order": 24
+        },
+        {
+          "key": "service_share",
+          "label": "외부 용역 비중",
+          "data_type": "number",
+          "unit": "%",
+          "decimals": 2,
+          "sort_order": 25
+        },
+        {
+          "key": "labor_share",
+          "label": "인건비 비중",
+          "data_type": "number",
+          "unit": "%",
+          "decimals": 2,
+          "sort_order": 26
+        },
+        {
+          "key": "depreciation_share",
+          "label": "감가상각 비중",
+          "data_type": "number",
+          "unit": "%",
+          "decimals": 2,
+          "sort_order": 27
+        },
+        {
+          "key": "nonmaterial_share",
+          "label": "재료 외 비중",
+          "data_type": "number",
+          "unit": "%",
+          "decimals": 2,
+          "sort_order": 28
+        },
+        {
+          "key": "employees",
+          "label": "직원 수",
+          "data_type": "number",
+          "unit": "명",
+          "decimals": 0,
+          "sort_order": 29
+        },
+        {
+          "key": "outsourced",
+          "label": "파견 · 외주 인력",
+          "data_type": "number",
+          "unit": "명",
+          "decimals": 0,
+          "sort_order": 30
+        },
+        {
+          "key": "output_k",
+          "label": "생산 대수",
+          "data_type": "number",
+          "unit": "천 대",
+          "decimals": 3,
+          "sort_order": 31
+        },
+        {
+          "key": "units_per_head",
+          "label": "1인당 생산 대수",
+          "data_type": "number",
+          "unit": "대",
+          "decimals": 0,
+          "help": "직원과 파견 인력을 모두 아는 해만 센다. 작업 범위와 제품 크기가 다르면 견줄 수 없다.",
+          "sort_order": 32
+        },
+        {
+          "key": "material_per_unit",
+          "label": "대당 재료비(현지 통화)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 33
+        },
+        {
+          "key": "conversion_per_unit",
+          "label": "대당 가공비(현지 통화)",
+          "data_type": "number",
+          "decimals": 2,
+          "help": "(매출원가 - 재료비) ÷ 생산 대수.",
+          "sort_order": 34
+        },
+        {
+          "key": "cogs_per_unit",
+          "label": "대당 매출원가(현지 통화)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 35
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 36
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 37
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 38
         }
       ]
     }

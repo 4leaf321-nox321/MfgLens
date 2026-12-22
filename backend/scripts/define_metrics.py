@@ -115,6 +115,16 @@ def factor(slug: str, label: str, about: str, item: str, field: str, **more: obj
     return ("country_indicator", slug, label, about, spec(field, ("country",), rows, **more))
 
 
+def plant(slug: str, label: str, about: str, field: str, **more: object) -> tuple:
+    """공장별 원가 구성 — 비용을 성격별로 낸 생산법인만."""
+    rows = [where("material_cost"), where(field)]
+    return ("plant_account", slug, label, about, spec(field, ("site_name",), rows, **more))
+
+
+def plant_share(slug: str, label: str, about: str, field: str) -> tuple:
+    return plant(slug, label, about, field, over="plt_cost_base", per=100)
+
+
 METRICS = [
     # 1층 — 결과
     (
@@ -309,6 +319,33 @@ METRICS = [
         "중국은 고용 통계가 바뀐 2024년부터만 싣는다.",
         "제조업 로봇밀도",
         "value",
+    ),
+    # 공장 — 생산법인의 등록 재무제표로 보는 원가 구성
+    plant("plt_cost_base", "공장 영업비용 — 분모", "공장 비중 지표의 분모.", "total_cost"),
+    plant_share(
+        "plt_nonmaterial",
+        "공장 재료 외 비용 비중 (%)",
+        "인건비 · 감가상각 · 외부 용역 · 기타. 공장과 조직이 바꿀 수 있는 몫이다.",
+        "nonmaterial_cost",
+    ),
+    plant_share(
+        "plt_labor",
+        "공장 인건비 비중 (%)",
+        "직접 고용한 인원의 급여와 사회보험. 파견 비용은 외부 용역에 들 수 있다.",
+        "labor_cost",
+    ),
+    plant_share(
+        "plt_depreciation",
+        "공장 감가상각 비중 (%)",
+        "물량이 줄면 오른다.",
+        "depreciation",
+    ),
+    (
+        "plant_account",
+        "plt_units_per_head",
+        "공장 1인당 생산 대수",
+        "직원과 파견 인력을 모두 아는 해만. 제품 크기와 작업 범위가 다르면 견줄 수 없다.",
+        spec("units_per_head", ("site_name",), [where("units_per_head")], measure="avg"),
     ),
     # 3층 — 가격
     (

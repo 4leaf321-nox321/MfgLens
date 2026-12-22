@@ -12297,7 +12297,7 @@
    "source_name": "삼성전자 폴란드 생산법인(SEPM) 2022년 세무 전략 공시(폴란드어)",
    "source_url": "https://images.samsung.com/is/content/samsung/assets/pl/about-us/company-info/files/Strategia_podatkowa_SEPM_2022.pdf",
    "source_locator": "PDF 5쪽 본문",
-   "note": "폴란드 법인세법 27c조에 따라 공개한 문서의 값. 외주 인력이 들어 있는지는 적혀 있지 않음. 성공 사례로 고른 값이 아님."
+   "note": "폴란드 법인세법 27c조에 따라 공개한 문서의 값. 이 문서에는 외주 인력이 적혀 있지 않다. 외주 인력은 따로 있다(2022년 1,364명, 2023년 1,352명 — 별도 줄). 성공 사례로 고른 값이 아님."
   },
   {
    "key": "sepm_2023_sec_wronki_output",
@@ -12341,7 +12341,7 @@
    "source_name": "삼성전자 폴란드 생산법인(SEPM) 2023년 세무 전략 공시(폴란드어)",
    "source_url": "https://images.samsung.com/is/content/samsung/assets/pl/about-us/company-info/files/SEPM-Tax-Strategy-for-FY2023.pdf",
    "source_locator": "PDF 5쪽 본문",
-   "note": "폴란드 법인세법 27c조에 따라 공개한 문서의 값. 외주 인력이 들어 있는지는 적혀 있지 않음. 성공 사례로 고른 값이 아님."
+   "note": "폴란드 법인세법 27c조에 따라 공개한 문서의 값. 이 문서에는 외주 인력이 적혀 있지 않다. 외주 인력은 따로 있다(2022년 1,364명, 2023년 1,352명 — 별도 줄). 성공 사례로 고른 값이 아님."
   },
   {
    "key": "secpl_2012_sec_wronki_output",
