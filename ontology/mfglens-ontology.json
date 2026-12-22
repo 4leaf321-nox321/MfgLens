@@ -2415,7 +2415,7 @@
       "usage": "log",
       "key_policy": "optional",
       "sort_order": 25,
-      "description": "WEF 등대공장 · 회사 발표에 인쇄된 공장 단위 개선 수치. 잘된 사례만 공개되므로 평균으로 읽지 않는다. 나라별 로봇밀도는 「국가 생산요소 지표」 에 있다.",
+      "description": "WEF 등대공장 · 회사 발표 · 법정 공시에 인쇄된 공장 단위 수치(개선율, 생산 대수, 인원, 자동화율). 개선율은 잘된 사례만 공개되므로 평균으로 읽지 않는다. 나라별 로봇밀도는 「국가 생산요소 지표」 에 있다.",
       "properties": [
         {
           "key": "company",
@@ -2482,6 +2482,7 @@
             "택트타임",
             "로봇밀도",
             "설비효율",
+            "인원",
             "기타"
           ],
           "required": true,
@@ -2491,7 +2492,7 @@
           "key": "value",
           "label": "값",
           "data_type": "number",
-          "decimals": 2,
+          "decimals": 3,
           "sort_order": 9
         },
         {
