@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -201,7 +202,47 @@ def read_fx(bundle: Bundle, data: dict[str, Any]) -> None:
 MEASURE_CODE = {"생산": "out", "내수 판매": "dom", "수출": "exp", "수입": "imp"}
 
 
-def read_stats(bundle: Bundle, data: dict[str, Any]) -> None:
+MIN_TRADE_USD_M = 10
+"""이보다 작은 교역은 단가 · 증감을 내지 않는다 — 몇 건의 거래가 값을 흔든다."""
+
+
+def _trade_weight(one: dict[str, Any]) -> float | None:
+    """신고 순중량(톤). UN 통계의 추정 표시(legacyEstimationFlag 4 · 6 = 중량 추정)가 붙은 줄은
+    버린다 — 표준 단가로 금액에서 거꾸로 만든 중량이라 kg당 단가가 나라마다 같은 값이 된다."""
+    note = one.get("note") or ""
+    if one.get("scope_key") == "kcs":  # 관세청: 중량이 신고값
+        found = re.search(r"중량 ([\d,]+) kg", note)
+        return float(found.group(1).replace(",", "")) / 1000 if found else None
+    found, flag = re.search(r"netWgt=([\d.]+) kg", note), re.search(r"legacyEstimationFlag=(\d+)", note)
+    if not found or not flag or flag.group(1) not in ("0", "2"):
+        return None
+    return float(found.group(1)) / 1000 or None
+
+
+def _trade_prices(one: dict[str, Any], rows: list[dict[str, Any]], customs: set[str]) -> dict[str, Any]:
+    """수출입 줄의 중량 · 단가 · 증감. 상대국 신고를 합친 줄(mirror)은 신고국이 해마다 달라 비우고,
+    관세청 줄이 따로 있는 나라는 그 줄에만 싣는다(같은 거래를 두 번 세지 않게)."""
+    if one["measure"] not in ("수출", "수입") or one.get("scope_key") == "mirror":
+        return {}
+    if one["country"] in customs and one.get("scope_key") != "kcs":
+        return {}
+    value, weight = one.get("value_usd_m"), _trade_weight(one)
+    out: dict[str, Any] = {"net_weight_t": None if weight is None else round(weight, 1)}
+    if value is None or value < MIN_TRADE_USD_M:
+        return out
+    if one.get("quantity") and "[점검]" not in (one.get("note") or ""):
+        out["usd_per_unit"] = round(value * 1000 / one["quantity"], 1)
+    if weight:
+        out["usd_per_kg"] = round(value * 1000 / weight, 2)
+    same = ("country", "measure", "hs_code", "scope_key")
+    before = next((r["value_usd_m"] for r in rows if r["stat_year"] == one["stat_year"] - 1
+                   and all(r.get(k) == one.get(k) for k in same) and r.get("value_usd_m")), None)
+    if before and before >= MIN_TRADE_USD_M:
+        out["value_yoy_pct"] = round((value / before - 1) * 100, 1)
+    return out
+
+
+def read_stats(bundle: Bundle, data: dict[str, Any], customs: set[str]) -> None:
     """국가 × 제품 공공 통계(stats_*.json) — 통계청 생산량, 세관 수출입."""
     for one in data.get("stats", []):
         if one.get("quantity") is None and one.get("value_usd_m") is None:
@@ -219,7 +260,8 @@ def read_stats(bundle: Bundle, data: dict[str, Any]) -> None:
                                        "value_usd_m", "hs_code", "scope_label", "series_name", "source_name")},
             "quantity": None if one.get("quantity") is None else round(one["quantity"], 1),
             "value_usd_m": None if one.get("value_usd_m") is None else round(one["value_usd_m"], 1),
-            "source_url": url, "description": one.get("note")})
+            "source_url": url, "description": one.get("note"),
+            "period_end": f"{one['stat_year']}-12-31", **_trade_prices(one, data["stats"], customs)})
 
 
 def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
@@ -437,6 +479,9 @@ LINK_ORDER = ("product_category", "segment", "company", "entity", "benchmark")
 
 def run(folder: Path, apply: bool) -> int:
     bundle = Bundle()
+    customs = {one["country"] for path in folder.glob("stats_*.json")
+               for one in json.loads(path.read_text(encoding="utf-8")).get("stats", [])
+               if one.get("scope_key") == "kcs"}
     for path in sorted(folder.glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         if path.name == "seed.json":
@@ -444,7 +489,7 @@ def run(folder: Path, apply: bool) -> int:
         elif path.name == "fx.json":
             read_fx(bundle, data)
         elif path.name.startswith("stats_"):
-            read_stats(bundle, data)
+            read_stats(bundle, data, customs)
         else:
             read_company(bundle, data)
     read_efficiency(bundle, folder)

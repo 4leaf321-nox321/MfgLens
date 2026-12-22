@@ -1349,6 +1349,45 @@
           "label": "출처 주소",
           "data_type": "url",
           "sort_order": 11
+        },
+        {
+          "key": "period_end",
+          "label": "기간 종료일",
+          "data_type": "date",
+          "sort_order": 12,
+          "help": "그 해의 마지막 날 — 지표의 시간축."
+        },
+        {
+          "key": "net_weight_t",
+          "label": "순중량(톤)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 13,
+          "help": "보고국이 신고한 중량만. 통계 기관이 추정한 중량은 비운다."
+        },
+        {
+          "key": "usd_per_unit",
+          "label": "대당 단가(USD)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 14,
+          "help": "금액 ÷ 수량. 신고 수량이 있고 이상치 점검에 걸리지 않은 줄만."
+        },
+        {
+          "key": "usd_per_kg",
+          "label": "kg당 단가(USD)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 15,
+          "help": "금액 ÷ 순중량. 크기 차이를 덜 타는 가격 잣대."
+        },
+        {
+          "key": "value_yoy_pct",
+          "label": "금액 전년 대비(%)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 16,
+          "help": "같은 국가 · 품목코드 · 항목의 전년 금액과 견준 증감."
         }
       ]
     },
