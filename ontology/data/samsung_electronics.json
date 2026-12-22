@@ -1,0 +1,4632 @@
+{
+  "company": {
+    "key": "samsung_electronics",
+    "label": "삼성전자",
+    "legal_name": "삼성전자주식회사 (Samsung Electronics Co., Ltd.)",
+    "company_role": [
+      "브랜드(완제품)",
+      "부품 · 패널",
+      "수직통합"
+    ],
+    "hq_country": "KR",
+    "exchange": "KRX",
+    "ticker": "005930",
+    "fiscal_year_end_month": 12,
+    "reporting_currency": "KRW",
+    "accounting_standard": "K-IFRS",
+    "ir_url": "https://www.samsung.com/global/ir/"
+  },
+  "disclosures": [
+    {
+      "key": "samsung_electronics-2025-ar",
+      "label": "삼성전자 사업보고서 (제57기, 2025.12)",
+      "doc_kind": "사업보고서",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "published_on": "2026-03-10",
+      "doc_language": "한국어",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002820"
+    },
+    {
+      "key": "samsung_electronics-2025-audit",
+      "label": "삼성전자 연결감사보고서 (제57기, 2025.12) - 사업보고서 첨부",
+      "doc_kind": "감사보고서",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "published_on": "2026-03-10",
+      "doc_language": "한국어",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002820&dcmNo=11104487"
+    },
+    {
+      "key": "samsung_electronics-2025-er4q",
+      "label": "삼성전자 4Q 2025 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2024-er1q",
+      "label": "삼성전자 1Q 2024 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2024,
+      "period_end": "2024-03-31",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_1Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2024-er2q",
+      "label": "삼성전자 2Q 2024 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2024,
+      "period_end": "2024-06-30",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_2Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2024-er3q",
+      "label": "삼성전자 3Q 2024 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2024,
+      "period_end": "2024-09-30",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_3Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2024-er4q",
+      "label": "삼성전자 4Q 2024 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_4Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2025-er2q",
+      "label": "삼성전자 2Q 2025 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2025,
+      "period_end": "2025-06-30",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_2Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2025-er3q",
+      "label": "삼성전자 3Q 2025 실적발표 자료 (Earnings Presentation)",
+      "doc_kind": "실적발표 자료",
+      "fiscal_year": 2025,
+      "period_end": "2025-09-30",
+      "published_on": null,
+      "doc_language": "영어",
+      "source_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf"
+    },
+    {
+      "key": "samsung_electronics-2026-sr",
+      "label": "삼성전자 지속가능경영보고서 2026 (보고기간 2025.1.1~12.31, 국문 PDF)",
+      "doc_kind": "지속가능경영보고서",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "published_on": null,
+      "doc_language": "한국어",
+      "source_url": "https://www.samsung.com/global/sustainability/media/pdf/Samsung_Electronics_Sustainability_Report_2026_KOR.pdf",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics-web-ds-iso14001",
+      "label": "삼성전자 반도체 홈페이지 게시 ISO 14001 인증서 (EAC-1008900, 사업장별 인증범위; 공시 아님, 2026-12 열람)",
+      "doc_kind": "기타",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-13",
+      "published_on": "2024-12-13",
+      "doc_language": "한국어",
+      "source_url": "https://download.semiconductor.samsung.com/resources/others/ISO_14001.pdf",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics-web-foundry-sites",
+      "label": "삼성전자 반도체 홈페이지 '팹 공장 위치' 페이지 (Foundry 라인·도시 표; 공시 아님, 2026-12 열람)",
+      "doc_kind": "기타",
+      "fiscal_year": 2026,
+      "period_end": "2026-12-22",
+      "published_on": null,
+      "doc_language": "한국어",
+      "source_url": "https://semiconductor.samsung.com/kr/foundry/manufacturing/manufacturing-sites/",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics-news-20260819-gwangju",
+      "label": "삼성전자 뉴스룸 보도자료 '광주사업장에 플랙트그룹 신규 HVAC 생산라인 구축' (2026.08.19; 공시 아님)",
+      "doc_kind": "기타",
+      "fiscal_year": 2026,
+      "period_end": "2026-08-19",
+      "published_on": "2026-08-19",
+      "doc_language": "한국어",
+      "source_url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B4%91%EC%A3%BC%EC%82%AC%EC%97%85%EC%9E%A5%EC%97%90-%ED%94%8C%EB%9E%99%ED%8A%B8%EA%B7%B8%EB%A3%B9-%EC%8B%A0%EA%B7%9C-hvac-%EC%83%9D%EC%82%B0%EB%9D%BC%EC%9D%B8",
+      "_round6": true
+    }
+  ],
+  "segments": [
+    {
+      "key": "samsung_dx",
+      "label": "DX 부문",
+      "parent_key": null,
+      "segment_level": "보고부문",
+      "disclosed_separately": true,
+      "products": [
+        "tv",
+        "monitor",
+        "refrigerator",
+        "washer",
+        "air_conditioner",
+        "smartphone",
+        "server_network",
+        "pc"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "Device eXperience. 사업보고서가 재무수치를 인쇄하는 가장 낮은 Set 사업 단위. 연결주석 30(부문별 보고)에 매출액·감가상각비·무형자산상각비·영업이익이, II.7.라 '사업부문별 요약 재무 현황'에 매출액·영업이익·총자산(억원)이 인쇄됨. 주요 제품: TV, 모니터, 냉장고, 세탁기, 에어컨, 스마트폰, 네트워크시스템, PC 등. 부문 자산·부채는 주석 30에는 없음(경영위원회에 정기 제공되지 않는다고 기재)."
+    },
+    {
+      "key": "samsung_ds",
+      "label": "DS 부문",
+      "parent_key": null,
+      "segment_level": "보고부문",
+      "disclosed_separately": true,
+      "products": [
+        "semiconductor"
+      ],
+      "value_chain_stage": [
+        "핵심 부품 · 패널"
+      ],
+      "summary": "Device Solutions (메모리, Foundry, System LSI). 주석 30 및 II.7.라에 매출액·영업이익 등 인쇄. 제품군 '메모리' 매출액도 별도 인쇄(2025: 104,081,179백만원)."
+    },
+    {
+      "key": "samsung_sdc",
+      "label": "SDC (삼성디스플레이)",
+      "parent_key": null,
+      "segment_level": "보고부문",
+      "disclosed_separately": true,
+      "products": [
+        "display_panel"
+      ],
+      "value_chain_stage": [
+        "핵심 부품 · 패널"
+      ],
+      "summary": "스마트폰용 OLED 패널 등. 주석 30 및 II.7.라에 매출액·영업이익 등 인쇄. 제품군 '디스플레이 패널' 매출액 = SDC 부문 매출액."
+    },
+    {
+      "key": "samsung_harman",
+      "label": "Harman",
+      "parent_key": null,
+      "segment_level": "보고부문",
+      "disclosed_separately": true,
+      "products": [
+        "components",
+        "consumer_electronics"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "디지털 콕핏, 카오디오 등 전장부품과 컨슈머오디오. 주석 30 및 II.7.라에 매출액·영업이익 등 인쇄."
+    },
+    {
+      "key": "samsung_mx",
+      "label": "MX 사업부 (모바일)",
+      "parent_key": "samsung_dx",
+      "segment_level": "사업부",
+      "disclosed_separately": true,
+      "products": [
+        "smartphone",
+        "tablet",
+        "wearable"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "MX는 별도 법인도 보고부문도 아님. 사업보고서 본문(II. 사업의 내용, 연결주석)에는 'MX'라는 명칭 자체가 나오지 않고 임원 현황의 담당업무('MX사업부장')에만 나타남. 인쇄되는 것은 제품군 '스마트폰 등'의 매출액(주석 30 '주요 제품별 매출', II.4.가(1))과 '스마트폰 등'의 생산능력·생산실적·가동률(천대), 스마트폰 평균판매가격 변동률(%), 스마트폰 시장점유율뿐임. 영업이익·원가·자산·인원은 DX 부문 합계로만 공시되며 사업부 단위로는 미공시. '스마트폰 등'의 범위(태블릿·웨어러블·네트워크 포함 여부)는 문서에 정의되어 있지 않음. [실적발표 자료 반영] 4Q 2025 실적발표 자료 p.7 은 'MX' 매출을 2024 114.4조 / 2025 126.5조로 적어 사업보고서 제품군 '스마트폰 등' 매출과 같다 — 이 제품군 매출이 곧 MX 사업부 매출이다. 영업이익은 MX 단독으로는 없고 MX/네트워크(samsung_mx_nw)로만 나온다."
+    },
+    {
+      "key": "samsung_vd",
+      "label": "VD 사업부 (영상디스플레이)",
+      "parent_key": "samsung_dx",
+      "segment_level": "사업부",
+      "disclosed_separately": true,
+      "products": [
+        "tv",
+        "monitor"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "VD는 별도 법인도 보고부문도 아님. 'VD'라는 약칭은 문서에 없고 임원 현황 담당업무에 '영상디스플레이사업부'로만 나타남. 인쇄되는 것은 제품군 'TV, 모니터 등'의 매출액(주석 30, II.4.가(1)), 'TV, 모니터 등'의 생산능력·생산실적·가동률(천대), TV 평균판매가격 변동률(%), TV 시장점유율, 원재료 중 TVㆍ모니터용 디스플레이 패널 매입액·매입처(CSOT, SDP 등)임. 영업이익·원가·자산·인원은 DX 부문 합계로만 공시. [실적발표 자료 반영] 4Q 2025 실적발표 자료 p.7 은 'VD' 매출을 2024 30.9조 / 2025 30.9조로 적어 사업보고서 제품군 'TV, 모니터 등' 매출과 같다 — 이 제품군 매출이 곧 VD 사업부 매출이다. 영업이익은 VD 단독으로는 없고 VD/가전(samsung_vd_da)으로만 나온다."
+    },
+    {
+      "key": "samsung_da",
+      "label": "DA 사업부 (생활가전)",
+      "parent_key": "samsung_dx",
+      "segment_level": "사업부",
+      "disclosed_separately": false,
+      "products": [
+        "home_appliance",
+        "refrigerator",
+        "washer",
+        "air_conditioner"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "DA는 별도 법인도 보고부문도 아님. 'DA'라는 약칭은 문서에 없고 임원 현황 담당업무에 '생활가전사업부'로만 나타남. 생활가전(냉장고, 세탁기, 에어컨)은 DX 부문의 주요 제품으로 열거될 뿐, 제품군 매출액·생산능력·생산실적·가동률·가격변동·시장점유율 어느 것도 인쇄되지 않음(주요 제품별 매출 표는 'TV, 모니터 등', '스마트폰 등', '메모리', '디스플레이 패널' 4개뿐). II.7.다 사업부문별 현황의 DX 서술도 TV산업과 모바일산업만 다룸. 가전 생산법인(SEHA, SEPM, SEDAM, SSEC, SEMA 등)은 종속기업 목록의 업종 '가전제품 생산'으로 식별 가능. [실적발표 자료 반영] 실적발표 자료에도 DA 단독 줄은 없다. VD/가전 매출에서 VD 매출을 뺀 값(DA + 의료기기)을 계산값으로 넣었다. 영업이익은 VD/가전 합계로만 나온다."
+    },
+    {
+      "key": "samsung_mx_nw",
+      "label": "MX / 네트워크",
+      "parent_key": "samsung_dx",
+      "segment_level": "사업부",
+      "disclosed_separately": true,
+      "products": [
+        "smartphone",
+        "tablet",
+        "wearable",
+        "server_network"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "실적발표 자료가 영업이익을 따로 적는 가장 작은 모바일 단위(MX 사업부 + 네트워크 사업부). 매출과 영업이익이 분기 · 연간으로 인쇄된다. MX 단독은 매출만 따로 나온다."
+    },
+    {
+      "key": "samsung_vd_da",
+      "label": "VD / 가전 (의료기기 포함)",
+      "parent_key": "samsung_dx",
+      "segment_level": "사업부",
+      "disclosed_separately": true,
+      "products": [
+        "tv",
+        "monitor",
+        "home_appliance",
+        "refrigerator",
+        "washer",
+        "air_conditioner"
+      ],
+      "value_chain_stage": [
+        "브랜드 · 설계",
+        "완제품 조립",
+        "판매 · 유통"
+      ],
+      "summary": "실적발표 자료가 영업이익을 따로 적는 가장 작은 TV · 가전 단위(VD + DA). 각주: 'Sales and operating profit of VD/DA include the results of Health & Medical Equipment business.' VD 단독은 매출만 따로 나오고, DA 단독은 매출도 영업이익도 인쇄되지 않는다."
+    }
+  ],
+  "company_financials": [
+    {
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "statement_basis": "연결",
+      "revenue": 333605938,
+      "cogs": 202235513,
+      "gross_profit": 131370425,
+      "sga": 50028982,
+      "rnd_expense": 37740392,
+      "operating_profit": 43601051,
+      "pretax_income": 49481471,
+      "income_tax": 4274666,
+      "net_income": 45206805,
+      "depreciation_amortization": 46926592,
+      "gov_grants": null,
+      "capex": 47522179,
+      "inventory": 52636828,
+      "ppe": 215304784,
+      "total_assets": 566942110,
+      "total_equity": 436320337,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "III.2 연결재무제표(2-1 재무상태표, 2-2 손익계산서, 2-5 현금흐름표) 제57기(당기); 연결주석 21·22",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 333,605,938 백만원. 손익계산서상 판매비와관리비는 87,769,374(경상연구개발비 포함)이며, sga는 주석 22의 '경상연구개발비 제외 소계', rnd_expense는 주석 22의 '경상연구개발비-연구개발 총지출액'. depreciation_amortization = 감가상각비 43,605,740 + 무형자산상각비 3,320,852 (주석 21, 공시값으로 계산). capex = 현금흐름표 '유형자산의 취득'. gov_grants: 당기손익 인식 정부보조금 총액은 미공시 → null (참고: II.6 연구개발비용 표의 정부보조금 차감액 14,423백만원, 현금흐름표 투자활동 '정부보조금의 수취' 1,722,357백만원). net_income은 비지배지분 포함 연결 당기순이익."
+    },
+    {
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "statement_basis": "연결",
+      "revenue": 300870903,
+      "cogs": 186562268,
+      "gross_profit": 114308635,
+      "sga": 46584532,
+      "rnd_expense": 34998142,
+      "operating_profit": 32725961,
+      "pretax_income": 37529734,
+      "income_tax": 3078383,
+      "net_income": 34451351,
+      "depreciation_amortization": 42630822,
+      "gov_grants": null,
+      "capex": 51406355,
+      "inventory": 51754865,
+      "ppe": 205945209,
+      "total_assets": 514531948,
+      "total_equity": 402192070,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "III.2 연결재무제표(2-1 재무상태표, 2-2 손익계산서, 2-5 현금흐름표) 제56기(전기, 동일 문서의 비교표시); 연결주석 21·22",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 300,870,903 백만원. 손익계산서상 판매비와관리비는 81,582,674(경상연구개발비 포함)이며, sga는 주석 22의 '경상연구개발비 제외 소계', rnd_expense는 주석 22의 '경상연구개발비-연구개발 총지출액'. depreciation_amortization = 감가상각비 39,649,982 + 무형자산상각비 2,980,840 (주석 21, 공시값으로 계산). capex = 현금흐름표 '유형자산의 취득'. gov_grants: 당기손익 인식 정부보조금 총액은 미공시 → null (참고: II.6 연구개발비용 표의 정부보조금 차감액 23,389백만원, 현금흐름표 투자활동 '정부보조금의 수취' 0백만원). net_income은 비지배지분 포함 연결 당기순이익."
+    }
+  ],
+  "segment_financials": [
+    {
+      "segment": "samsung_dx",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 187967346,
+      "intersegment_revenue": null,
+      "operating_profit": 12852650,
+      "depreciation_amortization": 4485955,
+      "capex": null,
+      "segment_assets": 281039700,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제57기(당기); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 187,967,346 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 2,670,815 + 무형자산상각비 1,815,140 (공시값으로 계산). segment_assets = II.7.라 '총자산' 2,810,397억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음). 시설투자 현황은 DS 부문·SDC·기타로만 구분되어 이 부문의 투자액은 별도 미공시."
+    },
+    {
+      "segment": "samsung_dx",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 174887683,
+      "intersegment_revenue": null,
+      "operating_profit": 12439897,
+      "depreciation_amortization": 4210397,
+      "capex": null,
+      "segment_assets": 259671300,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제56기(전기, 동일 문서의 비교표시); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 174,887,683 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 2,576,351 + 무형자산상각비 1,634,046 (공시값으로 계산). segment_assets = II.7.라 '총자산' 2,596,713억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음)."
+    },
+    {
+      "segment": "samsung_ds",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 130128162,
+      "intersegment_revenue": null,
+      "operating_profit": 24858075,
+      "depreciation_amortization": 38784351,
+      "capex": 47476400,
+      "segment_assets": 371962000,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제57기(당기); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 130,128,162 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 37,957,308 + 무형자산상각비 827,043 (공시값으로 계산). segment_assets = II.7.라 '총자산' 3,719,620억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음). capex = II.3.라 시설투자 현황의 투자액 474,764억원 ×100 (현금흐름표 기준 아님)."
+    },
+    {
+      "segment": "samsung_ds",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 111065950,
+      "intersegment_revenue": null,
+      "operating_profit": 15094486,
+      "depreciation_amortization": 34772513,
+      "capex": null,
+      "segment_assets": 343045400,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제56기(전기, 동일 문서의 비교표시); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 111,065,950 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 34,097,568 + 무형자산상각비 674,945 (공시값으로 계산). segment_assets = II.7.라 '총자산' 3,430,454억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음)."
+    },
+    {
+      "segment": "samsung_sdc",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 29841661,
+      "intersegment_revenue": null,
+      "operating_profit": 4116308,
+      "depreciation_amortization": 2676332,
+      "capex": 2797000,
+      "segment_assets": 93633900,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제57기(당기); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 29,841,661 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 2,442,593 + 무형자산상각비 233,739 (공시값으로 계산). segment_assets = II.7.라 '총자산' 936,339억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음). capex = II.3.라 시설투자 현황의 투자액 27,970억원 ×100 (현금흐름표 기준 아님)."
+    },
+    {
+      "segment": "samsung_sdc",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 29157820,
+      "intersegment_revenue": null,
+      "operating_profit": 3733429,
+      "depreciation_amortization": 2665942,
+      "capex": null,
+      "segment_assets": 82198000,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제56기(전기, 동일 문서의 비교표시); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 29,157,820 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 2,432,338 + 무형자산상각비 233,604 (공시값으로 계산). segment_assets = II.7.라 '총자산' 821,980억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음)."
+    },
+    {
+      "segment": "samsung_harman",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 15783325,
+      "intersegment_revenue": null,
+      "operating_profit": 1531094,
+      "depreciation_amortization": 563572,
+      "capex": null,
+      "segment_assets": 22395700,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제57기(당기); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 15,783,325 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 357,912 + 무형자산상각비 205,660 (공시값으로 계산). segment_assets = II.7.라 '총자산' 223,957억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음). 시설투자 현황은 DS 부문·SDC·기타로만 구분되어 이 부문의 투자액은 별도 미공시."
+    },
+    {
+      "segment": "samsung_harman",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 14274930,
+      "intersegment_revenue": null,
+      "operating_profit": 1307580,
+      "depreciation_amortization": 550234,
+      "capex": null,
+      "segment_assets": 20934700,
+      "raw_unit": "백만원 (총자산·시설투자는 억원)",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 (가. 부문별 정보) 제56기(전기, 동일 문서의 비교표시); II.7.라 사업부문별 요약 재무 현황",
+      "value_basis": "공시 원문",
+      "note": "매출액 인쇄값: 14,274,930 백만원 (부문 간 내부거래 포함; 내부거래 조정 합계는 2025 △30,114,556 / 2024 △28,515,480 백만원으로 부문별 내부매출은 미공시). depreciation_amortization = 감가상각비 342,627 + 무형자산상각비 207,607 (공시값으로 계산). segment_assets = II.7.라 '총자산' 209,347억원 ×100 (부문 간 내부거래 포함, 공통자산 배부 기준 적용; 주석 30에는 부문 자산 없음)."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 126474386,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 - 주요 제품별 매출 제57기(당기) (II.4.가(1) 주요 제품별 매출실적에도 억원 단위로 동일 수록)",
+      "value_basis": "공시 원문",
+      "note": "사업부 실적이 아니라 제품군 '스마트폰 등'의 매출액(product-group net sales)임. 인쇄값: 126,474,386 백만원. II.4에는 '부문 등 간 내부거래 포함'으로 주석. 사업부 단위 영업이익·상각비·자산은 미공시(DX 부문 합계만 공시). [실적발표 자료 대조] 4Q 2025 실적발표 자료 p.7 의 'MX' 매출(조원 단위)과 일치하므로 MX 사업부 매출로 본다."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 114424862,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 - 주요 제품별 매출 제56기(전기, 동일 문서의 비교표시) (II.4.가(1) 주요 제품별 매출실적에도 억원 단위로 동일 수록)",
+      "value_basis": "공시 원문",
+      "note": "사업부 실적이 아니라 제품군 '스마트폰 등'의 매출액(product-group net sales)임. 인쇄값: 114,424,862 백만원. II.4에는 '부문 등 간 내부거래 포함'으로 주석. 사업부 단위 영업이익·상각비·자산은 미공시(DX 부문 합계만 공시). [실적발표 자료 대조] 4Q 2025 실적발표 자료 p.7 의 'MX' 매출(조원 단위)과 일치하므로 MX 사업부 매출로 본다."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 30860880,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 - 주요 제품별 매출 제57기(당기) (II.4.가(1) 주요 제품별 매출실적에도 억원 단위로 동일 수록)",
+      "value_basis": "공시 원문",
+      "note": "사업부 실적이 아니라 제품군 'TV, 모니터 등'의 매출액(product-group net sales)임. 인쇄값: 30,860,880 백만원. II.4에는 '부문 등 간 내부거래 포함'으로 주석. 사업부 단위 영업이익·상각비·자산은 미공시(DX 부문 합계만 공시). [실적발표 자료 대조] 4Q 2025 실적발표 자료 p.7 의 'VD' 매출(조원 단위)과 일치하므로 VD 사업부 매출로 본다."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 30931628,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 30. 부문별 보고 - 주요 제품별 매출 제56기(전기, 동일 문서의 비교표시) (II.4.가(1) 주요 제품별 매출실적에도 억원 단위로 동일 수록)",
+      "value_basis": "공시 원문",
+      "note": "사업부 실적이 아니라 제품군 'TV, 모니터 등'의 매출액(product-group net sales)임. 인쇄값: 30,931,628 백만원. II.4에는 '부문 등 간 내부거래 포함'으로 주석. 사업부 단위 영업이익·상각비·자산은 미공시(DX 부문 합계만 공시). [실적발표 자료 대조] 4Q 2025 실적발표 자료 p.7 의 'VD' 매출(조원 단위)과 일치하므로 VD 사업부 매출로 본다."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 129500000,
+      "intersegment_revenue": null,
+      "operating_profit": 12900000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 129.5조, 영업이익 12.9조. 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 117300000,
+      "intersegment_revenue": null,
+      "operating_profit": 10600000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 117.3조, 영업이익 10.6조(같은 문서의 2024 열). 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 57300000,
+      "intersegment_revenue": null,
+      "operating_profit": -200000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 57.3조, 영업이익 (0.2)조 = 영업손실. 의료기기 사업 포함. 분기 표의 4Q25 영업이익은 (0.6)조인데 p.12 그림에는 (0.1)로 찍혀 있다 — 연간 합계와 맞는 것은 표의 값. 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 56500000,
+      "intersegment_revenue": null,
+      "operating_profit": 1700000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 56.5조, 영업이익 1.7조(같은 문서의 2024 열). 의료기기 사업 포함. 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 26400000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 57.3조 − VD 매출 30.9조 = 26.4조. DA 단독이 아니라 DA + 의료기기 사업이며, 두 반올림값의 차라 ±0.1조 오차가 있다. DA 단독 영업이익은 인쇄되지 않음. 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 25600000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (Sales / Operating profit 표, 2024 · 2025 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 56.5조 − VD 매출 30.9조 = 25.6조. DA 단독이 아니라 DA + 의료기기 사업이며, 두 반올림값의 차라 ±0.1조 오차가 있다. DA 단독 영업이익은 인쇄되지 않음. 실적발표 자료 인쇄 단위는 조원(소수 첫째 자리) — 백만원으로 옮기면서 생긴 자릿수는 정밀도가 아니다(±0.05조). 외부감사 완료 전 잠정 실적. 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-03-31",
+      "currency": "KRW",
+      "revenue": 33530000,
+      "intersegment_revenue": null,
+      "operating_profit": 3510000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er1q",
+      "source_page": "p.6 Results by Business Segment (1Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 33.53조, 영업이익 3.51조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-03-31",
+      "currency": "KRW",
+      "revenue": 32790000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er1q",
+      "source_page": "p.6 Results by Business Segment (1Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 32.79조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-03-31",
+      "currency": "KRW",
+      "revenue": 13480000,
+      "intersegment_revenue": null,
+      "operating_profit": 530000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er1q",
+      "source_page": "p.6 Results by Business Segment (1Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 13.48조, 영업이익 0.53조. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-03-31",
+      "currency": "KRW",
+      "revenue": 7230000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er1q",
+      "source_page": "p.6 Results by Business Segment (1Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.23조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-03-31",
+      "currency": "KRW",
+      "revenue": 6250000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er1q",
+      "source_page": "p.6 Results by Business Segment (1Q24 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 13.48조 − VD 매출 7.23조 = 6.25조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-06-30",
+      "currency": "KRW",
+      "revenue": 27380000,
+      "intersegment_revenue": null,
+      "operating_profit": 2230000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er2q",
+      "source_page": "p.6 Results by Business Segment (2Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 27.38조, 영업이익 2.23조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-06-30",
+      "currency": "KRW",
+      "revenue": 26640000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er2q",
+      "source_page": "p.6 Results by Business Segment (2Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 26.64조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-06-30",
+      "currency": "KRW",
+      "revenue": 14420000,
+      "intersegment_revenue": null,
+      "operating_profit": 490000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er2q",
+      "source_page": "p.6 Results by Business Segment (2Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.42조, 영업이익 0.49조. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-06-30",
+      "currency": "KRW",
+      "revenue": 7540000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er2q",
+      "source_page": "p.6 Results by Business Segment (2Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.54조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-06-30",
+      "currency": "KRW",
+      "revenue": 6880000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er2q",
+      "source_page": "p.6 Results by Business Segment (2Q24 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.42조 − VD 매출 7.54조 = 6.88조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-09-30",
+      "currency": "KRW",
+      "revenue": 30520000,
+      "intersegment_revenue": null,
+      "operating_profit": 2820000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er3q",
+      "source_page": "p.6 Results by Business Segment (3Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 30.52조, 영업이익 2.82조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-09-30",
+      "currency": "KRW",
+      "revenue": 29980000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er3q",
+      "source_page": "p.6 Results by Business Segment (3Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 29.98조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-09-30",
+      "currency": "KRW",
+      "revenue": 14140000,
+      "intersegment_revenue": null,
+      "operating_profit": 530000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er3q",
+      "source_page": "p.6 Results by Business Segment (3Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.14조, 영업이익 0.53조. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-09-30",
+      "currency": "KRW",
+      "revenue": 7580000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er3q",
+      "source_page": "p.6 Results by Business Segment (3Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.58조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-09-30",
+      "currency": "KRW",
+      "revenue": 6560000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 둘째 자리)",
+      "source": "samsung_electronics-2024-er3q",
+      "source_page": "p.6 Results by Business Segment (3Q24 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.14조 − VD 매출 7.58조 = 6.56조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 이 분기 발표 자료에는 의료기기 포함 각주가 없다(4Q 2024 자료부터 각주가 붙음 — 같은 범위인지는 문서로 확인되지 않음). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.005조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 25800000,
+      "intersegment_revenue": null,
+      "operating_profit": 2100000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2024-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 25.8조, 영업이익 2.1조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 25000000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2024-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 25.0조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 14400000,
+      "intersegment_revenue": null,
+      "operating_profit": 200000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2024-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.4조, 영업이익 0.2조. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 8600000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2024-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q24 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 8.6조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2024,
+      "period_kind": "분기",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "revenue": 5800000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2024-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q24 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.4조 − VD 매출 8.6조 = 5.8조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-03-31",
+      "currency": "KRW",
+      "revenue": 37000000,
+      "intersegment_revenue": null,
+      "operating_profit": 4300000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (1Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 37.0조, 영업이익 4.3조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조. 2Q 2025 발표 자료의 1Q25 비교 열에서 읽음."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-03-31",
+      "currency": "KRW",
+      "revenue": 36200000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (1Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 36.2조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조. 2Q 2025 발표 자료의 1Q25 비교 열에서 읽음."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-03-31",
+      "currency": "KRW",
+      "revenue": 14500000,
+      "intersegment_revenue": null,
+      "operating_profit": 300000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (1Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.5조, 영업이익 0.3조. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조. 2Q 2025 발표 자료의 1Q25 비교 열에서 읽음."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-03-31",
+      "currency": "KRW",
+      "revenue": 7800000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (1Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.8조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조. 2Q 2025 발표 자료의 1Q25 비교 열에서 읽음."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-03-31",
+      "currency": "KRW",
+      "revenue": 6700000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (1Q25 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.5조 − VD 매출 7.8조 = 6.7조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조. 2Q 2025 발표 자료의 1Q25 비교 열에서 읽음."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-06-30",
+      "currency": "KRW",
+      "revenue": 29200000,
+      "intersegment_revenue": null,
+      "operating_profit": 3100000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (2Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 29.2조, 영업이익 3.1조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-06-30",
+      "currency": "KRW",
+      "revenue": 28500000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (2Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 28.5조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-06-30",
+      "currency": "KRW",
+      "revenue": 14100000,
+      "intersegment_revenue": null,
+      "operating_profit": 200000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (2Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.1조, 영업이익 0.2조. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-06-30",
+      "currency": "KRW",
+      "revenue": 7000000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (2Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.0조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-06-30",
+      "currency": "KRW",
+      "revenue": 7100000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er2q",
+      "source_page": "p.7 Results by Business Segment (2Q25 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.1조 − VD 매출 7.0조 = 7.1조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-09-30",
+      "currency": "KRW",
+      "revenue": 34100000,
+      "intersegment_revenue": null,
+      "operating_profit": 3600000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er3q",
+      "source_page": "p.7 Results by Business Segment (3Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 34.1조, 영업이익 3.6조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-09-30",
+      "currency": "KRW",
+      "revenue": 33500000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er3q",
+      "source_page": "p.7 Results by Business Segment (3Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 33.5조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-09-30",
+      "currency": "KRW",
+      "revenue": 13900000,
+      "intersegment_revenue": null,
+      "operating_profit": -100000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er3q",
+      "source_page": "p.7 Results by Business Segment (3Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 13.9조, 영업이익 -0.1조. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-09-30",
+      "currency": "KRW",
+      "revenue": 7300000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er3q",
+      "source_page": "p.7 Results by Business Segment (3Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 7.3조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-09-30",
+      "currency": "KRW",
+      "revenue": 6600000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er3q",
+      "source_page": "p.7 Results by Business Segment (3Q25 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 13.9조 − VD 매출 7.3조 = 6.6조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx_nw",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 29300000,
+      "intersegment_revenue": null,
+      "operating_profit": 1900000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 29.3조, 영업이익 1.9조. 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_mx",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 28300000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: MX 매출 28.3조. MX 단독 영업이익은 인쇄되지 않음(MX/네트워크로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 14800000,
+      "intersegment_revenue": null,
+      "operating_profit": -600000,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: 매출 14.8조, 영업이익 -0.6조. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_vd",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 8800000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q25 열)",
+      "value_basis": "공시 원문",
+      "note": "인쇄값: VD 매출 8.8조. VD 단독 영업이익은 인쇄되지 않음(VD/가전으로만). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    },
+    {
+      "segment": "samsung_da",
+      "fiscal_year": 2025,
+      "period_kind": "분기",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "revenue": 6000000,
+      "intersegment_revenue": null,
+      "operating_profit": null,
+      "depreciation_amortization": null,
+      "capex": null,
+      "segment_assets": null,
+      "raw_unit": "조원 (소수 첫째 자리)",
+      "source": "samsung_electronics-2025-er4q",
+      "source_page": "p.7 Results by Business Segment (4Q25 열)",
+      "value_basis": "공시값으로 계산",
+      "note": "VD/가전 매출 14.8조 − VD 매출 8.8조 = 6.0조. DA 단독이 아니라 VD 를 뺀 나머지이며 반올림값의 차라 오차가 두 배다. 의료기기 사업 포함(발표 자료 각주). 분기 잠정 실적(외부감사 전). 인쇄 단위가 조원이라 백만원으로 옮긴 뒷자리는 정밀도가 아니다(±0.05조). 사업부 매출은 부문 간 내부매출 포함, 2021년 12월 기준 조직 구조."
+    }
+  ],
+  "workforce": [
+    {
+      "segment": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "coverage": "지배회사(별도)",
+      "headcount_total": 128881,
+      "headcount_production": null,
+      "headcount_rnd": null,
+      "headcount_sales": null,
+      "headcount_admin": null,
+      "employee_cost": 19799762,
+      "avg_pay": 158,
+      "avg_tenure_years": 13.7,
+      "raw_unit": "명, 백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "VIII.1.바 직원 등의 현황 (기준일 2025.12.31)",
+      "value_basis": "공시 원문",
+      "note": "본사(별도) 기준, 휴직자 포함·등기임원 9명 제외. 기간의 정함이 없는 근로자 128,271명 + 기간제 610명. 남 94,273명 / 여 34,608명. 연간급여 총액·1인평균 급여액은 근로소득지급명세서의 근로소득 기준이며 1인평균 158백만원은 평균 재직자 125,516명 기준. 소속 외 근로자 44,439명(남 30,990 / 여 13,500)은 별도. 직능별(생산·연구·영업) 인원 구분은 미공시. 표의 사업부문은 DX와 DS 두 가지뿐(기타 구분 없음)."
+    },
+    {
+      "segment": "samsung_dx",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "coverage": "부문",
+      "headcount_total": 50817,
+      "headcount_production": null,
+      "headcount_rnd": null,
+      "headcount_sales": null,
+      "headcount_admin": null,
+      "employee_cost": null,
+      "avg_pay": null,
+      "avg_tenure_years": null,
+      "raw_unit": "명, 백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "VIII.1.바 직원 등의 현황 (기준일 2025.12.31)",
+      "value_basis": "공시값으로 계산",
+      "note": "본사(별도) 소속 DX 부문 직원만(해외·국내 종속기업 인원 제외). headcount = 남 38,119 + 여 12,698. 평균 근속연수는 성별로만 인쇄(남 17.4년, 여 14.4년), 부문별 연간급여 총액·1인평균 급여액은 '-'로 미기재. MX/VD/DA 사업부별 인원은 미공시."
+    },
+    {
+      "segment": "samsung_ds",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "coverage": "부문",
+      "headcount_total": 78064,
+      "headcount_production": null,
+      "headcount_rnd": null,
+      "headcount_sales": null,
+      "headcount_admin": null,
+      "employee_cost": null,
+      "avg_pay": null,
+      "avg_tenure_years": null,
+      "raw_unit": "명, 백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "VIII.1.바 직원 등의 현황 (기준일 2025.12.31)",
+      "value_basis": "공시값으로 계산",
+      "note": "본사(별도) 소속 DS 부문 직원만. headcount = 남 56,154 + 여 21,910. 평균 근속연수는 성별로만 인쇄(남 11.7년, 여 12.1년), 부문별 급여는 미기재."
+    },
+    {
+      "segment": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "coverage": "연결 전체",
+      "headcount_total": null,
+      "headcount_production": null,
+      "headcount_rnd": null,
+      "headcount_sales": null,
+      "headcount_admin": null,
+      "employee_cost": 46341673,
+      "avg_pay": null,
+      "avg_tenure_years": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 (당기)",
+      "value_basis": "공시값으로 계산",
+      "note": "연결 기준 인원수는 사업보고서에 미공시(headcount null). employee_cost = 연결주석 21의 급여 37,094,712 + 퇴직급여 1,798,189 + 복리후생비 7,448,772."
+    },
+    {
+      "segment": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "coverage": "연결 전체",
+      "headcount_total": null,
+      "headcount_production": null,
+      "headcount_rnd": null,
+      "headcount_sales": null,
+      "headcount_admin": null,
+      "employee_cost": 41272305,
+      "avg_pay": null,
+      "avg_tenure_years": null,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 (전기)",
+      "value_basis": "공시값으로 계산",
+      "note": "연결 기준 인원수 미공시. employee_cost = 연결주석 21 전기의 급여 32,877,167 + 퇴직급여 1,571,338 + 복리후생비 6,823,800."
+    }
+  ],
+  "production": [
+    {
+      "segment": "samsung_vd",
+      "product_category": "tv",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "volume_unit": "천 대",
+      "capacity": 56283,
+      "output": 44361,
+      "utilization_pct": 78.8,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": -5,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제57기(당기); II.2.나 주요 제품 등의 가격 변동 현황",
+      "value_basis": "공시 원문",
+      "note": "품목 'TV, 모니터 등'(DX 부문, 연결 기준, 단위 천대). 생산지: 멕시코, 베트남, 브라질, 헝가리 등. 가동률 = 생산능력 대비 생산실적(인쇄값 78.8%). asp_change_pct는 'TV 평균 판매가격 전년 연간 평균 대비 약 5% 하락'(TV만 해당, 모니터 제외). 판매량·재고수량은 미공시."
+    },
+    {
+      "segment": "samsung_vd",
+      "product_category": "tv",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "volume_unit": "천 대",
+      "capacity": 51795,
+      "output": 41354,
+      "utilization_pct": null,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제56기(전기, 동일 문서의 비교표시)",
+      "value_basis": "공시 원문",
+      "note": "품목 'TV, 모니터 등' 제56기 비교값. 제56기 가동률·가격변동은 이 문서에 인쇄되지 않음."
+    },
+    {
+      "segment": "samsung_mx",
+      "product_category": "smartphone",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "volume_unit": "천 대",
+      "capacity": 270050,
+      "output": 214259,
+      "utilization_pct": 79.3,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": -3,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제57기(당기); II.2.나 주요 제품 등의 가격 변동 현황",
+      "value_basis": "공시 원문",
+      "note": "품목 '스마트폰 등'(DX 부문, 연결 기준, 단위 천대). 생산지: 한국(구미), 베트남, 인도, 브라질 등. 가동률 인쇄값 79.3%. asp_change_pct는 '스마트폰 평균 판매가격 전년 연간 평균 대비 약 3% 하락'. 판매량·재고수량은 미공시."
+    },
+    {
+      "segment": "samsung_mx",
+      "product_category": "smartphone",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "volume_unit": "천 대",
+      "capacity": 265700,
+      "output": 193500,
+      "utilization_pct": null,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제56기(전기, 동일 문서의 비교표시)",
+      "value_basis": "공시 원문",
+      "note": "품목 '스마트폰 등' 제56기 비교값. 제56기 가동률·가격변동은 이 문서에 인쇄되지 않음."
+    },
+    {
+      "segment": "samsung_sdc",
+      "product_category": "display_panel",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "volume_unit": "기타",
+      "capacity": 2294,
+      "output": 1851,
+      "utilization_pct": 100,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": -6,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제57기(당기); II.2.나 주요 제품 등의 가격 변동 현황",
+      "value_basis": "공시 원문",
+      "note": "단위: 천개(8세대 Glass 2,200×2,500mm 환산). 가동률 100%는 시간 기준(가동 가능 43,800시간 대비 실제 가동 43,800시간)으로 생산능력 대비 생산실적 비율(1,851/2,294)과 다른 정의임. asp_change_pct는 스마트폰용 OLED 패널 약 6% 하락."
+    },
+    {
+      "segment": "samsung_sdc",
+      "product_category": "display_panel",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "volume_unit": "기타",
+      "capacity": 2264,
+      "output": 1759,
+      "utilization_pct": null,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제56기(전기, 동일 문서의 비교표시)",
+      "value_basis": "공시 원문",
+      "note": "단위: 천개(8세대 Glass 환산). 제56기 비교값."
+    },
+    {
+      "segment": "samsung_ds",
+      "product_category": "semiconductor",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "volume_unit": "백만 개",
+      "capacity": 2245908.09,
+      "output": 2245908.09,
+      "utilization_pct": 100,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": 14,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제57기(당기); II.2.나 주요 제품 등의 가격 변동 현황",
+      "value_basis": "공시 원문",
+      "note": "품목 '메모리', 1Gb 환산 기준. 인쇄값 2,245,908,090천개 → 백만개로 환산. 생산능력은 환산생산실적을 가동률로 나눠 산출한다고 기재(가동률 100%, 시간 기준 87,600시간). asp_change_pct는 메모리 평균 판매가격 약 14% 상승."
+    },
+    {
+      "segment": "samsung_ds",
+      "product_category": "semiconductor",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "volume_unit": "백만 개",
+      "capacity": 2238240.405,
+      "output": 2238240.405,
+      "utilization_pct": null,
+      "sales_volume": null,
+      "inventory_volume": null,
+      "asp_change_pct": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 제56기(전기, 동일 문서의 비교표시)",
+      "value_basis": "공시 원문",
+      "note": "품목 '메모리', 1Gb 환산 기준. 인쇄값 2,238,240,405천개 → 백만개로 환산. 제56기 비교값."
+    }
+  ],
+  "cost_breakdown": [
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "원재료 · 상품",
+      "amount": 102992621,
+      "share_pct": 35.51,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시 원문",
+      "note": "'원재료 등의 사용액 및 상품 매입액 등' 인쇄값. '제품과 재공품의 감소(증가)'는 포함하지 않고 기타에 넣음. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "인건비",
+      "amount": 46341673,
+      "share_pct": 15.98,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시값으로 계산",
+      "note": "급여 37,094,712 + 퇴직급여 1,798,189 + 복리후생비 7,448,772. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "감가상각 · 상각",
+      "amount": 46926592,
+      "share_pct": 16.18,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시값으로 계산",
+      "note": "감가상각비 43,605,740 + 무형자산상각비 3,320,852. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "에너지 · 동력",
+      "amount": 9248950,
+      "share_pct": 3.19,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시 원문",
+      "note": "'유틸리티비' 인쇄값. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "외주가공",
+      "amount": 8539608,
+      "share_pct": 2.94,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시 원문",
+      "note": "'외주용역비' 인쇄값(외주 용역 전반이며 제조 외주가공비에 한정되지 않음). share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "물류 · 운반",
+      "amount": 2512121,
+      "share_pct": 0.87,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 22. 판매비와관리비 당기",
+      "value_basis": "공시 원문",
+      "note": "주석 21에는 운반비 항목이 없어 주석 22(판매비와관리비)의 '운반비'만 기재. 매출원가에 포함된 운반비는 미공시. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "기타",
+      "amount": 73443323,
+      "share_pct": 25.32,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 당기",
+      "value_basis": "공시값으로 계산",
+      "note": "합계 290,004,888 − (원재료·상품 + 인건비 + 감가상각·상각 + 유틸리티비 + 외주용역비 + 판관비 운반비 2,512,121). 구성: 제품과 재공품의 감소(증가) 126,727, 광고선전비 6,003,350, 판매촉진비 8,233,462, 기타 비용 61,591,905에서 판관비 운반비를 뺀 금액. share_pct = 금액 ÷ 성격별 비용 합계 290,004,888(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "원재료 · 상품",
+      "amount": 93861545,
+      "share_pct": 35.0,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시 원문",
+      "note": "'원재료 등의 사용액 및 상품 매입액 등' 인쇄값. '제품과 재공품의 감소(증가)'는 포함하지 않고 기타에 넣음. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "인건비",
+      "amount": 41272305,
+      "share_pct": 15.39,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시값으로 계산",
+      "note": "급여 32,877,167 + 퇴직급여 1,571,338 + 복리후생비 6,823,800. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "감가상각 · 상각",
+      "amount": 42630822,
+      "share_pct": 15.9,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시값으로 계산",
+      "note": "감가상각비 39,649,982 + 무형자산상각비 2,980,840. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "에너지 · 동력",
+      "amount": 8403851,
+      "share_pct": 3.13,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시 원문",
+      "note": "'유틸리티비' 인쇄값. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "외주가공",
+      "amount": 7822607,
+      "share_pct": 2.92,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시 원문",
+      "note": "'외주용역비' 인쇄값(외주 용역 전반이며 제조 외주가공비에 한정되지 않음). share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "물류 · 운반",
+      "amount": 2960237,
+      "share_pct": 1.1,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 22. 판매비와관리비 전기",
+      "value_basis": "공시 원문",
+      "note": "주석 21에는 운반비 항목이 없어 주석 22(판매비와관리비)의 '운반비'만 기재. 매출원가에 포함된 운반비는 미공시. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    },
+    {
+      "segment": null,
+      "product_category": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "KRW",
+      "cost_basis": "성격별 비용(전체)",
+      "cost_item": "기타",
+      "amount": 71193575,
+      "share_pct": 26.55,
+      "raw_unit": "백만원",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 21. 비용의 성격별 분류 전기",
+      "value_basis": "공시값으로 계산",
+      "note": "합계 268,144,942 − (원재료·상품 + 인건비 + 감가상각·상각 + 유틸리티비 + 외주용역비 + 판관비 운반비 2,960,237). 구성: 제품과 재공품의 감소(증가) 571,892, 광고선전비 5,428,555, 판매촉진비 7,300,311, 기타 비용 60,853,054에서 판관비 운반비를 뺀 금액. share_pct = 금액 ÷ 성격별 비용 합계 268,144,942(매출원가+판매비와관리비) ×100, 공시값으로 계산."
+    }
+  ],
+  "entities": [
+    {
+      "key": "samsung_electronics_sea",
+      "label": "SEA (미국 판매법인)",
+      "local_name": "Samsung Electronics America, Inc. (SEA)",
+      "country": "US",
+      "city": "Englewood Cliffs, New Jersey",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매 (II.1: TV, 스마트폰 등 Set제품의 미국판매 담당)",
+      "products": [
+        "tv",
+        "smartphone",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 52966362,
+        "total_liabilities": 20138323,
+        "revenue": 41064994,
+        "net_income": 1475163,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 50,777,503 / 부채 18,653,435 / 매출액 40,650,074 / 당기순이익 1,628,652.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sevt",
+      "label": "SEVT (베트남 타이응우옌)",
+      "local_name": "Samsung Electronics Vietnam THAINGUYEN Co., Ltd. (SEVT)",
+      "country": "VN",
+      "city": "Thai Nguyen",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "통신제품 생산 (II.1: 스마트폰 등 생산법인)",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_mx"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 14049410,
+        "total_liabilities": 4454771,
+        "revenue": 36928373,
+        "net_income": 2382125,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 13,497,264 / 부채 3,802,597 / 매출액 32,962,634 / 당기순이익 2,078,833. serves_segments는 '스마트폰 등 생산법인' 기재에 근거(문서에 'MX' 표기는 없음).",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sev",
+      "label": "SEV (베트남 박닌)",
+      "local_name": "Samsung Electronics Vietnam Co., Ltd. (SEV)",
+      "country": "VN",
+      "city": "Bac Ninh",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "전자제품 생산 (II.1: 스마트폰 등 생산법인)",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_mx"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 7975597,
+        "total_liabilities": 2450249,
+        "revenue": 23759446,
+        "net_income": 1555475,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 7,819,080 / 부채 2,167,121 / 매출액 21,294,696 / 당기순이익 1,359,308. serves_segments는 '스마트폰 등 생산법인' 기재에 근거.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_siel",
+      "label": "SIEL (인도)",
+      "local_name": "Samsung India Electronics Private Ltd. (SIEL)",
+      "country": "IN",
+      "city": "Gurgaon, Haryana",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매 (II.1: 복합 생산법인)",
+      "products": [
+        "smartphone",
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 10369065,
+        "total_liabilities": 2967992,
+        "revenue": 18415931,
+        "net_income": 1543542,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 9,561,708 / 부채 3,226,735 / 매출액 17,048,976 / 당기순이익 1,408,392. 주소는 본점(Gurgaon) 기준이며 공장 소재지는 문서에 없음. products는 '복합 생산법인' 및 '스마트폰 등 생산지: 인도' 기재에 근거한 범위로, 제품별 구분 수치는 없음.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sehc",
+      "label": "SEHC (베트남 호치민)",
+      "local_name": "Samsung Electronics HCMC CE Complex Co., Ltd. (SEHC)",
+      "country": "VN",
+      "city": "Ho Chi Minh",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매 (II.1: TV 등 생산법인)",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5263351,
+        "total_liabilities": 886695,
+        "revenue": 7609150,
+        "net_income": 415907,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 4,863,158 / 부채 807,341 / 매출액 7,003,325 / 당기순이익 381,576. serves_segments는 'TV 등 생산법인' 기재에 근거('등'의 범위(가전 포함 여부)는 문서에 없음).",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_seda",
+      "label": "SEDA (브라질)",
+      "local_name": "Samsung Eletronica da Amazonia Ltda. (SEDA)",
+      "country": "BR",
+      "city": "Sao Paulo",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매 (II.1: Set제품 복합 생산법인)",
+      "products": [
+        "tv",
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4815175,
+        "total_liabilities": 1617379,
+        "revenue": 7288189,
+        "net_income": -311121,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 당기순손실 (311,121). 전기(2024): 자산 4,679,383 / 부채 1,486,272 / 매출액 7,935,236 / 당기순이익 208,102. 주소는 Sao Paulo 본점 기준. products는 생산실적 서술(TV·모니터: 브라질, 스마트폰: 브라질)에 근거.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sii",
+      "label": "SII (미국 샌디에이고)",
+      "local_name": "Samsung International, Inc. (SII)",
+      "country": "US",
+      "city": "San Diego, California",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "전자제품 생산 (II.1: TV 생산 담당)",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2658926,
+        "total_liabilities": 683405,
+        "revenue": 7409501,
+        "net_income": 154357,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 2,484,711 / 부채 646,678 / 매출액 7,473,309 / 당기순이익 138,140. 주의: XII.1 상세표의 '최근사업연도말 자산총액'은 2,413,940으로 주석 1.다의 2,658,926과 다르게 인쇄되어 있음(주석 값을 채택).",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_tse",
+      "label": "TSE (태국)",
+      "local_name": "Thai Samsung Electronics Co., Ltd. (TSE)",
+      "country": "TH",
+      "city": "Sriracha, Chonburi",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.918,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2324358,
+        "total_liabilities": 621508,
+        "revenue": 5022979,
+        "net_income": 205028,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "요약 재무정보는 종속기업 별도재무제표 기준(연결주석 1.다), 원화 백만원으로 인쇄. 전기(2024): 자산 2,637,138 / 부채 502,266 / 매출액 4,513,870 / 당기순이익 166,928. 생산 품목은 문서에 명시되지 않아 products·serves_segments를 비움.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_seh",
+      "label": "SEH (헝가리)",
+      "local_name": "Samsung Electronics Hungarian Private Co. Ltd. (SEH)",
+      "country": "HU",
+      "city": "Jaszfenyszaru",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매 (II.1: TV 생산법인)",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1312566,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "주석 1.다 요약 재무정보 대상이 아님. total_assets는 XII.1 상세표의 '최근사업연도말 자산총액'(백만원)만 인쇄, 부채·매출액·순이익 미공시.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sesk",
+      "label": "SESK (슬로바키아)",
+      "local_name": "Samsung Electronics Slovakia s.r.o (SESK)",
+      "country": "SK",
+      "city": "Galanta",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "TVㆍ모니터 생산",
+      "products": [
+        "tv",
+        "monitor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1440105,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "주석 1.다 요약 재무정보 대상이 아님. total_assets는 XII.1 상세표 자산총액만 인쇄.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sepm",
+      "label": "SEPM (폴란드)",
+      "local_name": "Samsung Electronics Poland Manufacturing SP.Zo.o (SEPM)",
+      "country": "PL",
+      "city": "Wronki",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산 (II.1: 가전제품 생산법인)",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 988570,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "주석 1.다 요약 재무정보 대상이 아님. total_assets는 XII.1 상세표 자산총액만 인쇄. serves_segments는 업종 '가전제품 생산'에 근거(문서에 'DA' 표기는 없음).",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_seha",
+      "label": "SEHA (미국 사우스캐롤라이나)",
+      "local_name": "Samsung Electronics Home Appliances America, LLC (SEHA)",
+      "country": "US",
+      "city": "Newberry, South Carolina",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 478164,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(업종·지분율), 1.다 주요 연결대상 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "주석 1.다 요약 재무정보 대상이 아님. total_assets는 XII.1 상세표 자산총액만 인쇄. serves_segments는 업종 '가전제품 생산'에 근거.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_parent",
+      "label": "삼성전자㈜ 본사 (국내 사업장: 구미ㆍ광주ㆍ화성ㆍ평택ㆍ기흥ㆍ온양ㆍ천안 등)",
+      "local_name": "삼성전자주식회사",
+      "country": "KR",
+      "city": "수원",
+      "entity_role": [
+        "생산",
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "II.1: \"본사는 수원, 구미, 광주, 기흥, 화성, 평택사업장 등으로 구성\". II.3.다 생산실적: 스마트폰 등 생산지 \"한국(구미)\", 메모리 \"한국(화성, 평택 등)\".",
+      "products": [
+        "smartphone",
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_dx",
+        "samsung_ds"
+      ],
+      "financials": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.1 사업의 개요; II.3.다 생산능력, 생산실적, 가동률(생산실적 서술); II.3.라 [주요 사업장 현황]",
+      "note": "종속기업이 아니라 지배회사 자체(국내 생산은 본사 사업장에서 수행)라서 종속기업 목록에는 없음. 생산 거점 비교용으로 1건 추가한 것이며 필요 없으면 제외 가능. II.3.라 [주요 사업장 현황]은 국내 12개 사업장(수원, 서초, 우면, 기흥, 화성, 평택, 천안, 온양, 아산, 구미1, 구미2, 광주)을 'DX 부문, DS 부문, SDC 산하'로 묶어 인쇄하며 사업장별 생산 품목·용도는 표에 없음(천안·아산은 II.3.다에서 SDC 디스플레이 패널 생산지로 언급). products는 II.3.다 서술이 본사 소재지를 지목한 스마트폰(구미)·메모리(화성, 평택)만 기재. 광주 등 다른 사업장의 품목은 문서에 없음. city는 본점 소재지(수원사업장). 별도 재무는 company_financials 참조.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_samex",
+      "label": "SAMEX (멕시코 티후아나)",
+      "local_name": "Samsung Mexicana S.A. de C.V (SAMEX)",
+      "country": "MX",
+      "city": "Tijuana, Baja California",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "전자제품 생산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 247332,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종이 '전자제품 생산'로만 인쇄되어 생산 품목을 알 수 없어 products·serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Parque Ind., El Florido 1ra y 2da Secc, Tijuana, B.C., Mexico)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1988.03. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_neurologica",
+      "label": "NeuroLogica (미국, 의료기기)",
+      "local_name": "NeuroLogica Corp.",
+      "country": "US",
+      "city": "Danvers, Massachusetts",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "의료기기 생산 및 판매",
+      "products": [
+        "other"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 314504,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '의료기기 생산 및 판매' — 비교 대상 제품 키에 해당 없음(other). 부문 귀속 미기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(14 Electronics Ave., Danvers, Massachusetts, USA)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2004.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sas",
+      "label": "SAS (미국 오스틴, 반도체)",
+      "local_name": "Samsung Austin Semiconductor LLC. (SAS)",
+      "country": "US",
+      "city": "Austin, Texas",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 생산 (II.1 사업의 개요: \"반도체 생산을 담당하는 SAS(Texas, USA)\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 29787509,
+        "total_liabilities": 18505380,
+        "revenue": 3755810,
+        "net_income": 24977,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요; 연결주석 1.다",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"반도체 생산을 담당하는 SAS(Texas, USA)\")와 업종 '반도체 생산'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 요약 재무정보는 연결주석 1.다(종속기업 별도재무제표 기준, 백만원). city는 XII.1 상세표의 주소(12100 Samsung Blvd., Austin, Texas, USA)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1996.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_emagin",
+      "label": "eMagin (미국, 디스플레이 패널)",
+      "local_name": "eMagin Corporation",
+      "country": "US",
+      "city": "Hopewell Junction, New York",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "디스플레이 패널 개발 및 생산",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 423820,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '디스플레이 패널 개발 및 생산'에 근거(제품군 '디스플레이 패널' = SDC). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(700 South Drive Suite # 201 Hopewell Junction, NY, USA)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2000.03. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sedam",
+      "label": "SEDAM (멕시코 케레타로, 가전)",
+      "local_name": "Samsung Electronics Digital Appliance Mexico, SA de CV (SEDAM)",
+      "country": "MX",
+      "city": "Queretaro",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1196932,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '가전제품 생산'에 근거(문서에 'DA' 표기는 없음). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Av. Benito Juarez #119, Parque Industrial Qro, Sta. Rosa Jauregui C.P, Queretaro, Mexico)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2012.12. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_semco_llc",
+      "label": "SEMCO LLC (미국, 공조)",
+      "local_name": "SEMCO LLC",
+      "country": "US",
+      "city": "Columbia, Missouri",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 107401,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(1800 East Point Drive, MO 65201-3508, Columbia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2010.09. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_semco_duct",
+      "label": "SEMCO Duct & Acoustical Products (미국, 공조)",
+      "local_name": "SEMCO Duct & Acoustical Products Inc",
+      "country": "US",
+      "city": "Columbia, Missouri",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 9496,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(1800 East Point Drive, MO 65201-3508, Columbia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2004.09. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_woods_air_movement",
+      "label": "Woods Air Movement Ltd. (미국, 공조)",
+      "local_name": "Woods Air Movement Ltd.",
+      "country": "US",
+      "city": "Wilmington, Delaware",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 14057,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(1209 Corporation Trust Center, Orange Street, City of Wilmington County of New Castle, Delawar, USA)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2019.01. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_becker_us",
+      "label": "Harman Becker Automotive Systems, Inc. (미국)",
+      "local_name": "Harman Becker Automotive Systems, Inc.",
+      "country": "US",
+      "city": "Novi, Michigan",
+      "entity_role": [
+        "생산",
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, 판매, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4793860,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(30001 Cabot Drive, Novi, Michigan, USA)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1981.06. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_amazonia",
+      "label": "Harman da Amazonia (브라질 마나우스)",
+      "local_name": "Harman da Amazonia Industria Eletronica e Participacoes Ltda.",
+      "country": "BR",
+      "city": "Manaus, Amazonas",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "오디오제품 생산, 판매",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 277050,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Av. Cupiuba 401, Distrito Industrial, Manaus, Amazonas, Brazil)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2005.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_mexico",
+      "label": "Harman de Mexico (멕시코 후아레스)",
+      "local_name": "Harman de Mexico, S. de R.L. de C.V.",
+      "country": "MX",
+      "city": "Juarez, Chihuahua",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "오디오제품 생산",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 442096,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 미주; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(2290 Ave De Las Torres, Juarez, Chih, Mexico)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1997.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_serk",
+      "label": "SERK (러시아 칼루가, TV)",
+      "local_name": "Samsung Electronics Rus Kaluga LLC (SERK)",
+      "country": "RU",
+      "city": "Borovsk, Kaluga",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "TV 생산",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1159007,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 'TV 생산'에 근거(문서에 'VD' 표기는 없음). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(1 Vladenie, Perviy Severniy proezd St., Koryakovo, Borovsk, Kaluga, Russia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2007.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_akg",
+      "label": "AKG Acoustics (오스트리아)",
+      "local_name": "AKG Acoustics GmbH",
+      "country": "AT",
+      "city": "Vienna",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "오디오제품 생산, 판매",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 396523,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Herrengasse 1, A-1010, Vienna, Austria)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1947.03. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_becker_de",
+      "label": "Harman Becker Automotive Systems GmbH (독일)",
+      "local_name": "Harman Becker Automotive Systems GmbH",
+      "country": "DE",
+      "city": "Karlsbad",
+      "entity_role": [
+        "생산",
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, 판매, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4602134,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(16 Becker Goering St., Karlsbad, Germany)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1990.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_becker_hu",
+      "label": "Harman Becker Automotive Systems Manufacturing Kft (헝가리)",
+      "local_name": "Harman Becker Automotive Systems Manufacturing Kft",
+      "country": "HU",
+      "city": "Szekesfehervar",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 3738740,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(19 Holland Fasor, Szekesfehervar, Hungary)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1994.08. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_professional_hu",
+      "label": "Harman Professional Kft (헝가리)",
+      "local_name": "Harman Professional Kft",
+      "country": "HU",
+      "city": "Pecs",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 65277,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(7630 Pecs, Uszogi Kiserdo Street 1/C, Hungary)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2014.12. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_bw_group",
+      "label": "B&W Group Ltd (영국)",
+      "local_name": "B&W Group Ltd",
+      "country": "GB",
+      "city": "Worthing, West Sussex",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "오디오제품 생산",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 374135,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Dale Road, Worthing, West Sussex, UK)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1966.06. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_cz",
+      "label": "FlaktGroup Czech Republic (체코, 공조)",
+      "local_name": "FlaktGroup Czech Republic a.s.",
+      "country": "CZ",
+      "city": "Liberec",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 48527,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Slovanska 781, CZ - 463 12 Liberec, Czech)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1992.05. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_wurzen",
+      "label": "FlaktGroup Wurzen (독일, 공조)",
+      "local_name": "FlaktGroup Wurzen GmbH",
+      "country": "DE",
+      "city": "Wurzen",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "에어컨공조 생산",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 98681,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Luptitzer Straße 39, DE-04808 Wurzen, Germany)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1990.08. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_se_electronic",
+      "label": "SE Electronic GmbH (독일, 공조)",
+      "local_name": "SE Electronic GmbH",
+      "country": "DE",
+      "city": "Goppingen",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 11168,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Eythstr. 16, DE-73037 Goppingen, Germany)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1986.05. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_fi",
+      "label": "FlaktGroup Finland (핀란드, 공조)",
+      "local_name": "FlaktGroup Finland OY",
+      "country": "FI",
+      "city": "Turku",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 22176,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Rydonnotko 1, 20360 Turku, Finland)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2013.01. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_woods_uk",
+      "label": "Flakt Woods Ltd. (영국, 공조)",
+      "local_name": "Flakt Woods Ltd.",
+      "country": "GB",
+      "city": "Colchester, Essex",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 86432,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Axial Way, Cuckoo Farm Business Park, Colchester, Essex, UK)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1928.10. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_se",
+      "label": "FlaktGroup Sweden (스웨덴, 공조)",
+      "local_name": "FlaktGroup Sweden AB",
+      "country": "SE",
+      "city": "Jonkoping",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 200859,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 유럽ㆍCIS; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Flaktgatan 1, S-551 84 Jonkoping, Sweden)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1983.12. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_setk_p",
+      "label": "SETK-P (튀르키예)",
+      "local_name": "Samsung Electronics Industry and Commerce Ltd. (SETK-P)",
+      "country": "TR",
+      "city": "Istanbul",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "전자제품 생산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 240294,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중동ㆍ아프리카; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종이 '전자제품 생산'로만 인쇄되어 생산 품목을 알 수 없어 products·serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Flatofis Is Merkezi Otakcilar Caddesi No.78 Kat 3 No. B3 Eyup, Istanbul, Turkiye)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2021.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_seeg",
+      "label": "SEEG (이집트)",
+      "local_name": "Samsung Electronics Egypt S.A.E (SEEG)",
+      "country": "EG",
+      "city": "Beni Suef",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매 (II.1 사업의 개요: \"SEEG(Egypt), SSAP(South Africa) 등 TV 생산법인\")",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1426155,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중동ㆍ아프리카; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"SEEG(Egypt), SSAP(South Africa) 등 TV 생산법인\")와 업종 '전자제품 생산 및 판매'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(62815 Piece No. 98, Engineering Sector, Kom Abu Radi, Al Wasta, BeniSuef, Egypt)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2012.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_ssap",
+      "label": "SSAP (남아공, TVㆍ모니터)",
+      "local_name": "Samsung Electronics South Africa Production (pty) Ltd. (SSAP)",
+      "country": "ZA",
+      "city": "La Mercy, KwaZulu-Natal",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "TVㆍ모니터 생산 (II.1 사업의 개요: \"SEEG(Egypt), SSAP(South Africa) 등 TV 생산법인\")",
+      "products": [
+        "tv",
+        "monitor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_vd"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 75606,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중동ㆍ아프리카; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"SEEG(Egypt), SSAP(South Africa) 등 TV 생산법인\")와 업종 'TVㆍ모니터 생산'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(35 Umkhomazi Drive, La Mercy, Kwa-Zulu Natal, South Africa)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2014.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_tr",
+      "label": "FlaktGroup Havalandirma Sanayi (튀르키예, 공조)",
+      "local_name": "FlaktGroup Havalandirma Sanayi A.S.",
+      "country": "TR",
+      "city": "Istanbul",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 31286,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중동ㆍ아프리카; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Merdivenkoy Mahallesi, Dikyol Sokak No:2 Business Istanbul B blok, Kat:4 Daire:34 34732 Kadıkoy/ISTANBUL, Turkey)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1987.12. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_red_bend",
+      "label": "Red Bend Ltd. (이스라엘)",
+      "local_name": "Red Bend Ltd.",
+      "country": "IL",
+      "city": "Hod HaSharon",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "오디오제품 생산",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 178851,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중동ㆍ아프리카; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(4 HaCharash St., Neve Ne'eman Industrial Park, Hod Ha'Sharon, Israel)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1998.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdma",
+      "label": "SDMA (말레이시아 세렘반)",
+      "local_name": "Samsung Electronics Display (M) Sdn. Bhd. (SDMA)",
+      "country": "MY",
+      "city": "Seremban, Negeri Sembilan",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "전자제품 생산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 33391,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종이 '전자제품 생산'로만 인쇄되어 생산 품목을 알 수 없어 products·serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Tuanku Jaafar Industrial Park, Seremban, Negeri Sembilan, Malaysia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1995.03. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sema",
+      "label": "SEMA (말레이시아, 가전)",
+      "local_name": "Samsung Electronics (M) Sdn. Bhd. (SEMA)",
+      "country": "MY",
+      "city": "Port Klang, Selangor",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 324631,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '가전제품 생산'에 근거(문서에 'DA' 표기는 없음). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(North Klang Straits, Area 21 Industrial Park, Port Klang, Selangor, Malaysia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1989.09. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdv",
+      "label": "SDV (베트남 박닌, 디스플레이 패널)",
+      "local_name": "Samsung Display Vietnam Co., Ltd. (SDV)",
+      "country": "VN",
+      "city": "Bac Ninh",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "디스플레이 패널 생산 (II.1 사업의 개요: \"디스플레이 패널 생산법인 SDV(Vietnam)\")",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 7996205,
+        "total_liabilities": 2551991,
+        "revenue": 20027552,
+        "net_income": 877997,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요; 연결주석 1.다",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"디스플레이 패널 생산법인 SDV(Vietnam)\")와 업종 '디스플레이 패널 생산'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 요약 재무정보는 연결주석 1.다(종속기업 별도재무제표 기준, 백만원). city는 XII.1 상세표의 주소(Yenphong I I.P, Yentrung Commune, Yenphong Dist, Bacninh, Vietnam)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2014.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sein",
+      "label": "SEIN (인도네시아)",
+      "local_name": "PT Samsung Electronics Indonesia (SEIN)",
+      "country": "ID",
+      "city": "Cikarang, Bekasi, West Java",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 935649,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종이 '전자제품 생산 및 판매'로만 인쇄되어 생산 품목을 알 수 없어 products·serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(Cikarang Industrial Estate, JL. Jababeka Raya Blok F29-33, Cikarang, Bekasi, West Java, Indonesia)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1991.08. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdn",
+      "label": "SDN (인도 노이다, 디스플레이 패널)",
+      "local_name": "Samsung Display Noida Private Limited (SDN)",
+      "country": "IN",
+      "city": "Noida, Uttar Pradesh",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "디스플레이 패널 생산",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 719091,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '디스플레이 패널 생산'에 근거(제품군 '디스플레이 패널' = SDC). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(B-1, Sector 81, Phase-II, NOIDA, Gautam Buddha Nagar, Uttar Pradesh, India)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2019.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_flakt_in",
+      "label": "FlaktGroup India (인도, 공조)",
+      "local_name": "FlaktGroup India Private Ltd.",
+      "country": "IN",
+      "city": "New Delhi",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "에어컨공조 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 40478,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '에어컨공조'(HVAC)를 product key air_conditioner로 표기. 문서가 이 법인을 특정 부문·사업부에 귀속시키지 않아 serves_segments는 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(315-A, 3rd Floor 98 Hemkunt Tower, Nehru Place NA, New Delhi- South Delhi DL 110019, India)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2012.08. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_thailand",
+      "label": "Harman International (Thailand) (태국)",
+      "local_name": "Harman International (Thailand) Co., Ltd.",
+      "country": "TH",
+      "city": "Banglamung, Chonburi",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "오디오제품 생산, 판매",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 42827,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 주의: XII.1 상세표의 주요사업은 'Connected Service Provider'로 연결주석 1.나의 업종 '오디오제품 생산, 판매'와 다르게 인쇄됨(감사받은 주석 기준으로 생산법인에 포함). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(191 Moo2 Tambol Takian Tia, Amphur Banglamung, Chonburi, Thailand)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2024.06. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_dm_holdings",
+      "label": "D&M Holdings, Inc. (일본)",
+      "local_name": "D&M Holdings, Inc.",
+      "country": "JP",
+      "city": "Kawasaki, Kanagawa",
+      "entity_role": [
+        "생산",
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, 판매, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 21914,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 아시아(중국제외); 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(2-1 Nisshin-cho, Kawasaki-ku Kawasaki- shi, Kanagawa-ken 210 8569, Japan)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2008.06. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_ssec",
+      "label": "SSEC (중국 쑤저우, 가전)",
+      "local_name": "Suzhou Samsung Electronics Co., Ltd. (SSEC)",
+      "country": "CN",
+      "city": "Suzhou",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산 (II.1 사업의 개요: \"SSEC(Suzhou) 등 Set제품 생산법인\")",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.883,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 758755,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"SSEC(Suzhou) 등 Set제품 생산법인\")와 업종 '가전제품 생산'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.501, SuHong East Rd., Suzhou Industrial Park, Suzhou, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1995.04. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_ssec_e",
+      "label": "SSEC-E (중국 쑤저우, 가전)",
+      "local_name": "Samsung Suzhou Electronics Export Co., Ltd. (SSEC-E)",
+      "country": "CN",
+      "city": "Suzhou",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "가전제품 생산",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_da"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 297966,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '가전제품 생산'에 근거(문서에 'DA' 표기는 없음). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.501, SuHong East Rd., Suzhou Industrial Park, Suzhou, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1995.04. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_tstc",
+      "label": "TSTC (중국 톈진, 통신제품)",
+      "local_name": "Tianjin Samsung Telecom Technology Co., Ltd. (TSTC)",
+      "country": "CN",
+      "city": "Tianjin",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "통신제품 생산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 739996,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '통신제품 생산'만 인쇄. II.1·II.3이 이 법인을 스마트폰 생산지로 지목하지 않아 products·serves_segments 비움(통신제품 = 스마트폰이라고 자동 간주하지 않음). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.9 WeiWu Rd. Micro Electronic Industrial Park, Xiqing, Tianjin, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2001.03. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_scs",
+      "label": "SCS (중국 시안, 반도체)",
+      "local_name": "Samsung (China) Semiconductor Co., Ltd. (SCS)",
+      "country": "CN",
+      "city": "Xian",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 생산 (II.1 사업의 개요: \"SCS(Xian) 등 반도체 생산법인\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 16042066,
+        "total_liabilities": 1114773,
+        "revenue": 8635744,
+        "net_income": 1105878,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요; 연결주석 1.다",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"SCS(Xian) 등 반도체 생산법인\")와 업종 '반도체 생산'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 요약 재무정보는 연결주석 1.다(종속기업 별도재무제표 기준, 백만원). city는 XII.1 상세표의 주소(No.1999, Xiaohe Rd., Changan, Xian, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2012.09. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sess",
+      "label": "SESS (중국 쑤저우, 반도체 임가공)",
+      "local_name": "Samsung Electronics Suzhou Semiconductor Co., Ltd. (SESS)",
+      "country": "CN",
+      "city": "Suzhou",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 임가공",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1032002,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '반도체 임가공'에 근거(반도체 = DS 부문 제품). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.337, Fengli Street, Suzhou Industrial Park, Suzhou, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1994.12. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_tsled",
+      "label": "TSLED (중국 톈진, LED)",
+      "local_name": "Tianjin Samsung LED Co., Ltd. (TSLED)",
+      "country": "CN",
+      "city": "Tianjin",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "LED 생산",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 257681,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "LED를 문서가 특정 부문에 귀속시키지 않아 serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No 1. Weisan Rd., Micro Electronic Industrial Park., Xiqing, Tianjin, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2009.05. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdd",
+      "label": "SDD (중국 둥관, 디스플레이 패널)",
+      "local_name": "Samsung Display Dongguan Co., Ltd. (SDD)",
+      "country": "CN",
+      "city": "Dongguan",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "디스플레이 패널 생산",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 777310,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '디스플레이 패널 생산'에 근거(제품군 '디스플레이 패널' = SDC). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(High Technology Industrial Zone, Houjie, Dongguan, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2001.11. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdt",
+      "label": "SDT (중국 톈진, 디스플레이 패널)",
+      "local_name": "Samsung Display Tianjin Co., Ltd. (SDT)",
+      "country": "CN",
+      "city": "Tianjin",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "디스플레이 패널 생산",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.95,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 531549,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "serves_segments는 업종 '디스플레이 패널 생산'에 근거(제품군 '디스플레이 패널' = SDC). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.25, Mip Fourth Rd., Xiqing, Tianjin, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2004.06. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_china_tech",
+      "label": "Harman (China) Technologies (중국 단둥)",
+      "local_name": "Harman (China) Technologies Co., Ltd.",
+      "country": "CN",
+      "city": "Dandong",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "오디오제품 생산",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 349800,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.68, First Yinquan Rd., Zhengxing, Dandong, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2011.03. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_harman_suzhou",
+      "label": "Harman Automotive Electronic Systems (Suzhou) (중국 쑤저우)",
+      "local_name": "Harman Automotive Electronic Systems (Suzhou) Co., Ltd.",
+      "country": "CN",
+      "city": "Suzhou",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "오디오제품 생산, R&D",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 729930,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(No.125, Fangzhou Rd., Suzhou Industrial Park, Suzhou, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2006.09. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_bw_zhuhai",
+      "label": "Bowers & Wilkins Trading Zhuhai (중국 주하이)",
+      "local_name": "Bowers & Wilkins Trading Zhuhai Company Ltd.",
+      "country": "CN",
+      "city": "Zhuhai",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "오디오제품 생산",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "samsung_harman"
+      ],
+      "financials": null,
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 중국; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '오디오제품'은 종속기업 목록에서 Harman 계열 법인에 쓰이는 표기이며 오디오는 Harman 부문 제품이라 samsung_harman으로 연결. 전장(디지털 콕핏)/컨슈머오디오 구분은 법인별로 인쇄되지 않아 products는 업종 문구대로 consumer_electronics(오디오)만 기재. XII.1 상세표 자산총액 '-' (미기재). city는 XII.1 상세표의 주소(No. 11 Building Hengli IndustrialPark No. 5 Free Trade Zone, Zhuhai, China)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2015.08. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_sdc",
+      "label": "삼성디스플레이㈜",
+      "local_name": "삼성디스플레이㈜",
+      "country": "KR",
+      "city": "용인",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "디스플레이 패널 생산 및 판매 (II.1 사업의 개요: \"국내 종속기업은 디스플레이 패널을 생산하는 삼성디스플레이㈜\")",
+      "products": [
+        "display_panel"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.848,
+      "serves_segments": [
+        "samsung_sdc"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 76710079,
+        "total_liabilities": 8779728,
+        "revenue": 25993317,
+        "net_income": 5522684,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); II.1 사업의 개요; 연결주석 1.다",
+      "note": "products·serves_segments는 II.1 사업의 개요의 기재(\"국내 종속기업은 디스플레이 패널을 생산하는 삼성디스플레이㈜\")와 업종 '디스플레이 패널 생산 및 판매'에 근거. 문서가 사업부(MX/VD/DA) 명칭으로 귀속시킨 것은 아님. 요약 재무정보는 연결주석 1.다(종속기업 별도재무제표 기준, 백만원). city는 XII.1 상세표의 주소(경기도 용인시 기흥구 삼성로 1(농서동))에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2012.04. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_su_materials",
+      "label": "에스유머티리얼스㈜",
+      "local_name": "에스유머티리얼스㈜",
+      "country": "KR",
+      "city": "아산",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "디스플레이 패널 부품 생산",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.5,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 37986,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "부품 생산법인으로, 문서가 부문 귀속을 명시하지 않아 serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(충청남도 아산시 탕정면 탕정로 380-2)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2011.08. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_steco",
+      "label": "스테코㈜",
+      "local_name": "스테코㈜",
+      "country": "KR",
+      "city": "천안",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 부품 생산",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 137168,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "부품 생산법인으로, 문서가 부문 귀속을 명시하지 않아 serves_segments 비움. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(충청남도 천안시 서북구 3공단1로 20(백석동))에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1995.06. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_semes",
+      "label": "세메스㈜",
+      "local_name": "세메스㈜",
+      "country": "KR",
+      "city": "천안",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "반도체ㆍFPD 장비 생산, 판매",
+      "products": [
+        "other"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.915,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2637216,
+        "total_liabilities": 768123,
+        "revenue": 2457516,
+        "net_income": 210584,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액); 연결주석 1.다",
+      "note": "업종 '반도체ㆍFPD 장비 생산, 판매' — 비교 대상 제품 키에 해당 없음(other). 부문 귀속 미기재. 요약 재무정보는 연결주석 1.다(종속기업 별도재무제표 기준, 백만원). city는 XII.1 상세표의 주소(충청남도 천안시 서북구 직산읍 4산단5길 77)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1993.01. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_medison",
+      "label": "삼성메디슨㈜",
+      "local_name": "삼성메디슨㈜",
+      "country": "KR",
+      "city": "홍천",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "의료기기 생산 및 판매",
+      "products": [
+        "other"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.685,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 857183,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '의료기기 생산 및 판매' — 비교 대상 제품 키에 해당 없음(other). 부문 귀속 미기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(강원특별자치도 홍천군 남면 한서로 3366(양덕원리))에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 1985.07. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_heemang",
+      "label": "㈜희망별숲",
+      "local_name": "㈜희망별숲",
+      "country": "KR",
+      "city": "용인",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "식품 제조 가공",
+      "products": [
+        "other"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 13832,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '식품 제조 가공' — 비교 대상 제품 키에 해당 없음(other). 부문 귀속 미기재. 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(경기도 용인시 기흥구 서천로201번길 14(농서동, 프리미엄원희캐슬기흥서천) 2층)에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2022.12. 주요종속회사 여부 X.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_rainbow_robotics",
+      "label": "㈜레인보우로보틱스",
+      "local_name": "㈜레인보우로보틱스",
+      "country": "KR",
+      "city": "대전",
+      "entity_role": [
+        "생산",
+        "판매"
+      ],
+      "main_business": "로봇ㆍ로봇 부품 생산, 판매",
+      "products": [
+        "other"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.35,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 144448,
+        "total_liabilities": null,
+        "revenue": null,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 1.나 종속기업 현황(지역 국내; 업종·지분율); XII.1 연결대상 종속회사 현황(상세)(주소·주요사업·자산총액)",
+      "note": "업종 '로봇ㆍ로봇 부품 생산, 판매' — 비교 대상 제품 키에 해당 없음(other). 부문 귀속 미기재. 주의: XII.1 상세표의 주요사업은 '로봇ㆍ로봇 부품 생산 및 판매'로 연결주석 1.나의 업종 '로봇ㆍ로봇 부품 생산, 판매'와 다르게 인쇄됨(감사받은 주석 기준으로 생산법인에 포함). 재무는 XII.1 상세표의 '최근사업연도말 자산총액'만 인쇄(부채·매출·순이익 미공시). city는 XII.1 상세표의 주소(대전광역시 유성구 엑스포로 339번길 10-19(문지동))에서 옮김(등기 주소 기준이며 공장 소재지와 다를 수 있음). 설립 2011.02. 주요종속회사 여부 O.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_samsung_electro_mechanics",
+      "label": "삼성전기㈜ (관계기업)",
+      "local_name": "삼성전기㈜",
+      "country": "KR",
+      "city": null,
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "수동소자, 회로부품, 모듈 등 전자부품의 생산 및 공급",
+      "products": [
+        "components"
+      ],
+      "consolidation": "관계기업",
+      "share_ratio": 0.237,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 14595896,
+        "total_liabilities": 4798551,
+        "revenue": 11314459,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 9.나(1) 관계기업 투자, 9.마(1) 주요 관계기업 요약 재무정보(연결재무제표 기준); II.3.가 주요 원재료 현황",
+      "note": "지분율 23.7%는 총발행보통주식수 기준(보통주+우선주 연결실체지분율 23.4%). 주사업장 '한국'으로만 인쇄되어 city null. 요약 재무(관계기업 연결 기준): total_assets = 유동자산 7,097,623 + 비유동자산 7,498,273, total_liabilities = 유동부채 3,819,497 + 비유동부채 979,054 (공시값으로 계산), 매출 11,314,459 인쇄. 당기순이익은 지배기업 소유주 귀속 계속영업손익 707,356 / 세후중단영업손익 (1,242)로만 인쇄되어 net_income null. II.3.가에 DX 부문 Camera Module 주요 매입처로 기재(계열회사)되나 부문 귀속은 아니므로 serves_segments 비움.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_samsung_sdi",
+      "label": "삼성SDI㈜ (관계기업)",
+      "local_name": "삼성SDI㈜",
+      "country": "KR",
+      "city": null,
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "2차전지 등 전자부품의 생산 및 공급",
+      "products": [
+        "components"
+      ],
+      "consolidation": "관계기업",
+      "share_ratio": 0.194,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 42255339,
+        "total_liabilities": 18685226,
+        "revenue": 13266731,
+        "net_income": null,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 9.나(1) 관계기업 투자, 9.마(1) 주요 관계기업 요약 재무정보(연결재무제표 기준)",
+      "note": "지분율 19.4%는 총발행보통주식수 기준(유통보통주식수 기준 20.3%, 보통주+우선주 연결실체지분율 19.9%). 주사업장 '한국'으로만 인쇄되어 city null. 요약 재무(관계기업 연결 기준): total_assets = 유동자산 8,739,929 + 비유동자산 33,515,410, total_liabilities = 유동부채 9,794,853 + 비유동부채 8,890,373 (공시값으로 계산), 매출 13,266,731 인쇄. 손익은 지배기업 소유주 귀속 계속영업손익 (939,434) / 세후중단영업손익 289,965로만 인쇄되어 net_income null.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_samsung_corning_adv_glass",
+      "label": "삼성코닝어드밴스드글라스(유) (공동기업)",
+      "local_name": "삼성코닝어드밴스드글라스(유)",
+      "country": "KR",
+      "city": null,
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "기타 산업용 유리제품 생산 및 공급",
+      "products": [
+        "other"
+      ],
+      "consolidation": "공동기업",
+      "share_ratio": 0.5,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 327066,
+        "total_liabilities": 30937,
+        "revenue": 181377,
+        "net_income": 9730,
+        "raw_unit": "백만원"
+      },
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "연결주석 9.나(2) 공동기업 투자, 9.마(2) 주요 공동기업 요약 재무정보",
+      "note": "주사업장 '한국'으로만 인쇄되어 city null. total_assets = 유동자산 102,100 + 비유동자산 224,966, total_liabilities = 유동부채 30,316 + 비유동부채 621 (공시값으로 계산), 매출 181,377, net_income = 계속영업손익 9,730(공동기업별 지배기업 소유주 귀속). '산업용 유리제품'은 해당 제품 키가 없어 other로 표기. 용도·납품 부문은 문서에 없음.",
+      "_round4": true,
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "samsung_electronics_site_kr_gumi",
+      "label": "삼성전자 구미사업장 (구미1·구미2, 스마트폰 생산)",
+      "local_name": "구미1사업장 / 구미2사업장",
+      "country": "KR",
+      "city": "구미",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "스마트폰 등 생산 (II.3.다: \"스마트폰 등 생산실적은 214,259천대이며 한국(구미), 베트남, 인도, 브라질 등 지역에서 생산되고 있습니다\")",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "공시",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 (생산실적 서술); II.3.라 [주요 사업장 현황]; II.1 사업의 개요",
+      "note": "사업보고서 인쇄 주소: 구미1사업장 '경상북도 구미시 1공단로 244(공단동)', 구미2사업장 '경상북도 구미시 3공단3로 302(임수동)'. 사업보고서는 생산지를 '한국(구미)'로만 적고 구미1·구미2 중 어느 쪽이 스마트폰 생산지인지 구분하지 않아 1건으로 등록(표에는 2개 사업장으로 인쇄). II.1: \"본사는 수원, 구미, 광주, 기흥, 화성, 평택사업장 등으로 구성\". 품목 '스마트폰 등'은 문서상 DX 부문 품목(사업부 MX 명칭은 생산실적 표에 없음). 보조 근거(회사 보고서): 지속가능경영보고서 2026 p.16 (DX부문) '2025년까지 22개 국내외 제조사업장에서 폐기물 매립 제로 검증의 플래티넘 등급을 획득하여 글로벌 전 제조사업장에서 최고 등급을 획득하고자 하는 목표를 달성', 같은 쪽 '플래티넘 사업장 국내: 수원, 구미, 광주 / 해외: 중국, 슬로바키아, 인도(2), 브라질(2), 폴란드, 헝가리, 이집트, 베트남(3), 튀르키예, 미국, 멕시코(2), 인도네시아, 태국, 말레이시아'; 같은 보고서 p.41 '스마트시티(구미)'. 구미 단독 생산량은 미공시(214,259천대는 전 세계 연결 합계). 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_hwaseong",
+      "label": "삼성전자 화성사업장 (반도체: 메모리 등 생산)",
+      "local_name": "화성사업장",
+      "country": "KR",
+      "city": "화성",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "메모리 생산 (II.3.다: \"DS 부문의 메모리 생산실적은 2,245,908백만개(1Gb 환산 기준)이며 한국(화성, 평택 등), 중국에서 생산하고 있습니다\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "공시",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 (생산실적 서술); II.3.라 [주요 사업장 현황]; II.1 사업의 개요",
+      "note": "사업보고서 인쇄 주소: '경기도 화성시 삼성전자로 1(반월동)'. 보조 근거: 지속가능경영보고서 2026 p.27 '국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양)'(DS부문 장), p.33 '국내 반도체 사업장 5개소(기흥·화성·평택·천안·온양)'. 회사 홈페이지 게시 ISO 14001 인증서(EAC-1008900, 인증등록일 2024-12-13) 인증범위: '화성사업장 : 1. 반도체 제품(메모리, System LSI) 및 파운드리 서비스의 설계, 개발 및 생산 2. 반도체 제품 조립 테스트 및 패키징' — '연구개발' 역할은 이 인증범위의 '설계, 개발'에 근거(사업보고서에는 사업장별 기능 미기재). 반도체 홈페이지 '팹 공장 위치' 표: 12인치 S3 라인 | 화성 | Matured & 선단. 화성 단독 생산량은 미공시. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_pyeongtaek",
+      "label": "삼성전자 평택사업장 (반도체: 메모리 등 생산)",
+      "local_name": "평택사업장",
+      "country": "KR",
+      "city": "평택",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "메모리 생산 (II.3.다: \"DS 부문의 메모리 생산실적은 … 한국(화성, 평택 등), 중국에서 생산하고 있습니다\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "공시",
+      "source": "samsung_electronics-2025-ar",
+      "source_page": "II.3.다 생산능력, 생산실적, 가동률 (생산실적 서술); II.3.라 [주요 사업장 현황]; II.1 사업의 개요",
+      "note": "사업보고서 인쇄 주소: '경기도 평택시 삼성로 114(고덕동)'. 보조 근거: 지속가능경영보고서 2026 p.27 '국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양)'(DS부문 장), p.33 '국내 반도체 사업장 5개소(기흥·화성·평택·천안·온양)'. 회사 홈페이지 게시 ISO 14001 인증서(EAC-1008900) 인증범위: '평택사업장 : 1. 반도체 제품(메모리, System LSI) 및 파운드리 서비스의 설계, 개발 및 생산 2. 반도체 제품 조립 테스트 및 패키징' — '연구개발' 역할은 이 인증범위의 '설계, 개발'에 근거. 반도체 홈페이지 '팹 공장 위치' 표: 12인치 S5 라인 | 평택 | 선단. 평택 단독 생산량은 미공시. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_giheung",
+      "label": "삼성전자 기흥사업장 (반도체 생산, 용인시 기흥구)",
+      "local_name": "기흥사업장",
+      "country": "KR",
+      "city": "용인",
+      "entity_role": [
+        "생산",
+        "연구개발"
+      ],
+      "main_business": "반도체 제조사업장 (지속가능경영보고서 2026: DS부문 \"국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양)\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "회사 보고서",
+      "source": "samsung_electronics-2026-sr",
+      "source_page": "지속가능경영보고서 2026 p.27, p.33, p.8(국내 제조사업장 주석); 주소는 사업보고서 II.3.라 [주요 사업장 현황]",
+      "note": "사업보고서(공시)는 기흥사업장을 [주요 사업장 현황] 표와 II.1 '본사는 수원, 구미, 광주, 기흥, 화성, 평택사업장 등으로 구성'에 싣지만 생산 품목은 적지 않음(메모리 생산지는 '한국(화성, 평택 등)'으로만 인쇄) → 생산 사업장 판정은 회사 보고서에 근거. 사업보고서 인쇄 주소: '경기도 용인시 기흥구 삼성로 1(농서동)' (종속기업 삼성디스플레이㈜의 등기 주소와 동일하게 인쇄됨; 삼성디스플레이는 별도 법인으로 기등록). 회사 홈페이지 게시 ISO 14001 인증서(EAC-1008900) 인증범위: '기흥사업장 : 1. 반도체 제품(메모리, System LSI), 발광 다이오드 (LED) 및 파운드리 서비스의 설계, 개발 및 생산 2. 반도체 제품 조립 테스트 및 패키징' — '연구개발' 역할은 여기에 근거. 반도체 홈페이지 '팹 공장 위치' 표: 8인치 6라인 | 기흥 | Matured, 12인치 S1 | 기흥 | Matured. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_onyang",
+      "label": "삼성전자 온양사업장 (반도체 조립·테스트·패키징, 아산시 배방읍)",
+      "local_name": "온양사업장",
+      "country": "KR",
+      "city": "아산",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 제조사업장 (지속가능경영보고서 2026: DS부문 \"국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양)\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "회사 보고서",
+      "source": "samsung_electronics-2026-sr",
+      "source_page": "지속가능경영보고서 2026 p.27, p.33, p.50; 주소는 사업보고서 II.3.라 [주요 사업장 현황]",
+      "note": "사업보고서(공시)에는 [주요 사업장 현황] 표의 주소만 인쇄: '충청남도 아산시 배방읍 배방로 158(북수리)'; 품목·기능 미기재. 회사 홈페이지 게시 ISO 14001 인증서(EAC-1008900) 인증범위: '온양사업장 : 반도체 제품(메모리, 파운드리) 조립 테스트 및 패키징'. 지속가능경영보고서 p.50: '2025년 DS부문 평택사업장 23개사, 온양사업장 14개사가 참여'(협력회사 프로그램). 아산시 탕정면의 '아산사업장'(SDC)과는 다른 사업장. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_cheonan",
+      "label": "삼성전자 천안사업장 (반도체 조립·테스트·패키징)",
+      "local_name": "천안사업장",
+      "country": "KR",
+      "city": "천안",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "반도체 제조사업장 (지속가능경영보고서 2026: DS부문 \"국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양)\")",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_ds"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "회사 보고서",
+      "source": "samsung_electronics-2026-sr",
+      "source_page": "지속가능경영보고서 2026 p.27, p.33, p.74; 주소는 사업보고서 II.3.라 [주요 사업장 현황]",
+      "note": "사업보고서(공시)에는 [주요 사업장 현황] 표의 주소만 인쇄: '충청남도 천안시 서북구 번영로 465(성성동)'. 회사 홈페이지 게시 ISO 14001 인증서(EAC-1008900)에 같은 주소(천안시 서북구 번영로 465)로 '천안사업장 : 반도체 제품(메모리, 파운드리) 조립 테스트 및 패키징'. 주의(출처 간 차이): 사업보고서 II.3.다는 'SDC의 디스플레이 패널 … 한국(천안, 아산) 등에서 생산 중'이라고도 적어, 천안에는 종속기업 삼성디스플레이(기등록 법인)의 패널 생산도 있는 것으로 인쇄됨. 사업보고서 표는 12개 사업장을 'DX 부문, DS 부문, SDC 산하'로 묶어 인쇄하고 사업장별 소속을 밝히지 않음. 이 레코드는 지배회사 DS부문의 반도체 후공정 사업장만 가리킴. 지속가능경영보고서 p.74: 2024.9.19 천안사업장 수산화칼륨 접액사고 관련 과태료 기재. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_gwangju",
+      "label": "삼성전자 광주사업장 (생활가전 생산)",
+      "local_name": "광주사업장",
+      "country": "KR",
+      "city": "광주",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "DX부문 제조사업장 (지속가능경영보고서 2026 p.16 플래티넘 제조사업장 '국내: 수원, 구미, 광주'); 뉴스룸 2026.08.19: \"'비스포크 AI 패밀리허브' 냉장고, '비스포크 AI 콤보' 세탁건조기, '비스포크 AI 무풍에어컨' 등 AI 가전을 생산하는 핵심 생산거점\"",
+      "products": [
+        "refrigerator",
+        "washer",
+        "air_conditioner"
+      ],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "회사 보고서",
+      "source": "samsung_electronics-2026-sr",
+      "source_page": "지속가능경영보고서 2026 p.16, p.13, p.41; 주소는 사업보고서 II.3.라 [주요 사업장 현황]; 품목은 뉴스룸 보도자료(2026.08.19)",
+      "note": "사업보고서(공시)에는 [주요 사업장 현황] 표의 주소 '광주광역시 광산구 하남산단6번로 107(오선동)'와 II.1 '본사는 수원, 구미, 광주 … 사업장 등으로 구성'만 인쇄, 생산 품목 미기재. 생산 사업장 판정 근거(회사 보고서): 지속가능경영보고서 2026 p.16 (DX부문) '2025년까지 22개 국내외 제조사업장에서 폐기물 매립 제로 검증의 플래티넘 등급을 획득하여 글로벌 전 제조사업장에서 최고 등급을 획득하고자 하는 목표를 달성', 같은 쪽 '플래티넘 사업장 국내: 수원, 구미, 광주 / 해외: 중국, 슬로바키아, 인도(2), 브라질(2), 폴란드, 헝가리, 이집트, 베트남(3), 튀르키예, 미국, 멕시코(2), 인도네시아, 태국, 말레이시아'; p.16 '국내 3개 사업장을 대상으로 … 냉장고 철판, 폐지, 흑연가루 등 총 5개 품목을 순환자원으로 인정'; p.41 '그린시티(광주)'. products(냉장고·세탁기·에어컨)는 등급이 한 단계 낮은 회사 홈페이지(뉴스룸 보도자료 samsung_electronics-news-20260819-gwangju, 2026.08.19)에만 근거: '광주사업장은 가전 생산기지로 출발해 최근에는 … AI 가전을 생산하는 핵심 생산거점으로 역할을 확대', '1989년 광주사업장(당시 광주전자) 설립', '2010년에는 정밀금형개발센터를 구축'. 같은 보도자료: 약 2,400억원을 투자해 '전남광주통합특별시 북구에 위치한 광주사업장 제3 캠퍼스'에 연면적 2만1,800㎡ 공조(HVAC) 제품 생산라인 건립, 냉각수 분배장치(CDU) 등을 2028년 초부터 생산 예정(미가동; 사업보고서 인쇄 주소는 광산구로 캠퍼스가 복수임). DA 사업부 귀속은 문서에 직접 인쇄되지 않아 serves_segments는 DX 부문만 기재. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    },
+    {
+      "key": "samsung_electronics_site_kr_suwon",
+      "label": "삼성전자 수원사업장 (본점, DX부문 제조사업장으로 집계; 생산 품목 미기재)",
+      "local_name": "수원사업장",
+      "country": "KR",
+      "city": "수원",
+      "entity_role": [
+        "생산"
+      ],
+      "main_business": "DX부문 제조사업장으로 집계 (지속가능경영보고서 2026 p.16 플래티넘 제조사업장 '국내: 수원, 구미, 광주'); 생산 품목은 인쇄되어 있지 않음",
+      "products": [],
+      "consolidation": "지배회사",
+      "share_ratio": null,
+      "serves_segments": [
+        "samsung_dx"
+      ],
+      "financials": null,
+      "unit_kind": "사업장",
+      "source_grade": "회사 보고서",
+      "source": "samsung_electronics-2026-sr",
+      "source_page": "지속가능경영보고서 2026 p.16, p.17; 주소는 사업보고서 II.3.라 [주요 사업장 현황], I.1 회사의 개요(본점 주소)",
+      "note": "약한 근거의 레코드: 사업보고서(공시)는 수원사업장을 본점 소재지 '경기도 수원시 영통구 삼성로 129(매탄동)'로 적고 II.3.다 생산실적 서술의 생산지 어디에도 수원을 들지 않음. 생산 사업장으로 본 유일한 근거는 회사 보고서: 지속가능경영보고서 2026 p.16 (DX부문) '2025년까지 22개 국내외 제조사업장에서 폐기물 매립 제로 검증의 플래티넘 등급을 획득하여 글로벌 전 제조사업장에서 최고 등급을 획득하고자 하는 목표를 달성', 같은 쪽 '플래티넘 사업장 국내: 수원, 구미, 광주 / 해외: 중국, 슬로바키아, 인도(2), 브라질(2), 폴란드, 헝가리, 이집트, 베트남(3), 튀르키예, 미국, 멕시코(2), 인도네시아, 태국, 말레이시아' — 22개 '제조사업장' 중 국내 3곳에 수원이 포함됨. p.17 '수원, 구미, 광주 및 베트남(SEV, SEVT, SEHC) 사업장을 포함한 6개 사업장에서 … AWS 플래티넘 등급'. 무엇을 생산하는지는 열람한 문서 어디에도 없어 products는 비움. 본점·연구 기능이 함께 있을 수 있으나 문서에 사업장별 기능 표가 없어 entity_role은 '생산'만 기재. 별도로 ISO 14001 인증서(EAC-1008900)의 '수원사업장(삼성미래기술캠퍼스) : 경기도 수원시 영통구 삼성로 130 — 반도체 제품의 설계, 개발 및 신기술 발굴'은 연구 전용이라 등록하지 않음. 기존 samsung_electronics_parent(법인, city 수원)와는 별개의 사업장 레코드. 사업장별 연면적·장부금액·인원·생산능력·생산실적은 열람한 어느 문서에도 인쇄되어 있지 않음.",
+      "_round6": true
+    }
+  ],
+  "supplies": [
+    {
+      "from": "samsung_electronics",
+      "to": "apple",
+      "supply_mode": null,
+      "item": "품목 미기재 (주요 매출처로만 기재)",
+      "revenue_share_pct": null,
+      "basis_year": 2025,
+      "evidence": "사업보고서 II.4.마 주요 매출처: '2025년 당사의 주요 매출처는 Alphabet, Apple, Deutsche Telekom, Hong Kong Techtronics, Supreme Electronics 등(알파벳순) 입니다. 당사의 주요 5대 매출처에 대한 매출비중은 전체 매출액 대비 약 15% 수준입니다.' Apple 단독 비중과 공급 품목은 인쇄되어 있지 않음(15%는 5개사 합계). supply_mode는 허용값 중 선택한 분류이며 문서 표현은 아님."
+    },
+    {
+      "from": "apple",
+      "to": "samsung_electronics",
+      "supply_mode": "부품 공급",
+      "item": "Cover Glass (강화유리, SDC 원재료)",
+      "revenue_share_pct": null,
+      "basis_year": 2025,
+      "evidence": "사업보고서 II.3.가 주요 원재료 현황: SDC | Cover Glass | 강화유리 | 매입액 19,967억원 | 비중 15.3% | 주요 매입처 'Apple, LENS 등'. 15.3%는 SDC 원재료 총매입액 대비 Cover Glass 품목 비중이며 Apple 단독 금액은 미공시."
+    },
+    {
+      "from": "tcl_csot",
+      "from_label": "CSOT (TCL 화싱광전)",
+      "to": "samsung_electronics",
+      "supply_mode": "부품 공급",
+      "item": "TVㆍ모니터용 디스플레이 패널 (DX 부문 원재료)",
+      "revenue_share_pct": null,
+      "basis_year": 2025,
+      "evidence": "사업보고서 II.3.가 주요 원재료 현황: DX 부문 | 디스플레이 패널 | TVㆍ모니터용 화면표시장치 | 매입액 79,606억원 | 비중 10.7% | 주요 매입처 'CSOT, SDP 등'. 10.7%는 DX 부문 원재료 총매입액(745,693억원) 대비 품목 비중이며 매입처별 금액은 미공시. BOE는 매입처로 명시되어 있지 않음. from_label의 한글 설명은 편의상 표기."
+    }
+  ],
+  "gaps": [
+    "MX·VD·DA 사업부 단독의 영업이익, 매출원가, 상각비, 자산, 설비투자, 인원, 인건비는 사업보고서·연결감사보고서·실적발표 자료 어디에도 없음. 실적발표 자료는 영업이익을 MX/네트워크, VD/가전(의료기기 포함) 묶음으로만 적는다.",
+    "DA(생활가전): 단독 매출·영업이익, 생산능력·생산실적·가동률, 가격변동, 시장점유율 모두 미공시. 매출은 실적발표 자료의 VD/가전 − VD 로 계산한 값(의료기기 포함)만 있다 → production 레코드 없음.",
+    "제품군 '스마트폰 등' / 'TV, 모니터 등'의 범위는 사업보고서에 정의되어 있지 않으나, 실적발표 자료의 MX / VD 매출과 값이 같아 사업부 매출로 본다.",
+    "부문별 내부매출(intersegment_revenue)은 부문별로 미공시 (내부거래 조정 합계만: 2025 △30,114,556 / 2024 △28,515,480 백만원).",
+    "주석 30에는 보고부문별 자산·부채 없음. segment_assets는 II.7.라의 '총자산'(억원, 공통자산 배부 포함)을 사용.",
+    "DX 부문 설비투자액 미공시 (시설투자 현황은 DS 474,764억원 / SDC 27,970억원 / 기타 21,225억원 / 합계 526,511억원으로만 구분). 제56기 부문별 시설투자는 이 문서에 없음.",
+    "gov_grants: 당기손익으로 인식한 정부보조금 총액 미공시 → null. (인쇄된 관련 수치: 연구개발비 차감 정부보조금 2025 14,423 / 2024 23,389 백만원; 현금흐름표 '정부보조금의 수취' 2025 1,722,357 / 2024 0 백만원)",
+    "연결 기준 임직원 수, 국내/해외 임직원 수는 사업보고서에 인쇄되어 있지 않음 (직원 현황은 본사 별도 기준만). 직능별(생산·연구·영업·관리) 인원도 미공시.",
+    "부문별(DX/DS) 연간급여 총액·1인평균 급여액은 표에서 '-'로 미기재, 평균 근속연수는 부문×성별로만 인쇄.",
+    "FY2024(제56기) 직원 현황은 제57기 사업보고서에 비교표시되지 않아 기록하지 않음 (제56기 사업보고서는 열람하지 않음).",
+    "제56기 가동률, 제56기 평균판매가격 변동률은 이 문서에 없음. 제품 판매수량·재고수량은 미공시.",
+    "매출원가 구성(재료비·노무비·경비)은 미공시. 성격별 비용은 연결 전체(매출원가+판관비)로만 공시되며 부문·제품별 구분 없음. 운반비는 판관비분만 공시.",
+    "주요 5대 매출처는 이름과 합계 비중(약 15%)만 공시, 개별 매출처 비중·품목 미공시.",
+    "종속기업 SEH, SESK, SEPM, SEHA는 요약 재무정보(부채·매출·순이익) 미공시, 자산총액만 인쇄. 종속기업별 생산량·인원은 전부 미공시.",
+    "TSTC(톈진, 통신제품 생산, 지분 90.0%), SAMEX(멕시코 티후아나, 전자제품 생산, 자산총액 247,332), SEDAM(멕시코 케레타로, 가전제품 생산, 자산총액 1,196,932), SSEC(쑤저우, 가전제품 생산, 지분 88.3%, 자산총액 758,755), SEM(멕시코, 업종은 '전자제품 판매', 자산 2,267,579 / 매출 4,280,240) 등은 12개 한도로 entities에서 제외. TSEC, 'SEM 생산법인' 표기는 종속기업 목록에서 확인되지 않음.",
+    "삼성 IR 사이트에서는 영문 Earnings Presentation 8건(1Q 2024 ~ 4Q 2025)을 열람해 p.6~7 사업부 표의 연간 · 분기 수치를 옮겼다. 1Q 2025 는 2Q 2025 자료의 비교 열에서 읽었다. 2024년 1~3분기 자료는 소수 둘째 자리, 그 뒤는 첫째 자리로 인쇄된다. 컨퍼런스콜 녹취(출하량 언급 등)와 국문본은 열람하지 않음. DART 전자문서는 쪽번호가 없어 source_page는 목차 항목·주석 번호·표 제목으로 기재."
+  ],
+  "notes": "모든 수치는 DART 접수번호 20260310002820 사업보고서(2025.12, 2026-03-10 제출)와 그 첨부 연결감사보고서에서 직접 읽은 값. FY2024 값은 같은 문서의 제56기 비교표시 열. 회계연도는 1~12월, K-IFRS 연결, 단위 백만원(II. 사업의 내용의 표는 억원 → ×100 환산). 보고부문은 DX, DS, SDC, Harman 4개이며 부문 매출 합계(2025: 363,720,494백만원)에서 내부거래 조정(△30,114,556)을 뺀 값이 연결 매출 333,605,938백만원. 주석 30의 감가상각비·무형자산상각비 부문 합계(43,428,628 / 3,081,582)는 연결 합계(43,605,740 / 3,320,852)보다 작음('기타는 별도로 표시하지 않았습니다'). 주석 21의 2025년 성격별 비용 합계 290,004,888은 손익계산서 매출원가+판관비(290,004,887)와 단수차이 1백만원. MX/VD/DA는 법인도 보고부문도 아니며, 본문·주석에는 사업부 명칭조차 쓰이지 않음(임원 담당업무에만 'MX사업부', '영상디스플레이사업부', '생활가전사업부'로 등장). 사업부에 가장 가까운 공시는 제품군 '스마트폰 등'·'TV, 모니터 등'의 매출액과 생산능력/실적/가동률이며, 생활가전은 그것조차 없음. II.1 주요 매출처(알파벳순): Alphabet, Apple, Deutsche Telekom, Hong Kong Techtronics, Supreme Electronics, 5대 매출처 합계 약 15%. II.3.가 DX 부문 원재료 매입액(억원, 부문 원재료 총매입 745,693 대비 비중): 모바일AP 솔루션 138,272 (18.5%, Qualcomm, MediaTek), 디스플레이 패널 79,606 (10.7%, CSOT, SDP 등), Camera Module 59,043 (7.9%, 삼성전기㈜, 엠씨넥스 등), 기타 468,772 (62.9%). 원재료 가격: 모바일AP 솔루션 약 4% 상승, Camera Module 유사, TVㆍ모니터용 디스플레이 패널 약 3% 하락. 시장점유율(인쇄값): TV 29.1% (2025, Omdia 금액 기준; 2024 28.3%), 스마트폰 19.2% (2025, TechInsights 수량 기준; 2024 18.3%). II.4 판매경로별 매출 비중: 도매 15%, 소매 22%, 특직판 54%, 기타 9%. 연결 종속기업 308개(미주 66, 유럽ㆍCIS 114, 중동ㆍ아프리카 21, 아시아(중국 제외) 36, 중국 37, 국내 34). entities의 serves_segments는 문서의 '스마트폰 등 생산법인', 'TV 생산법인', 업종 '가전제품 생산' 같은 기재에 근거해 제품군에 대응하는 사업부 키로 매핑한 것으로, 문서가 사업부 귀속을 명시한 것은 아님.",
+  "gaps_round4": [
+    "종속기업별 생산능력·생산량·인원은 전혀 인쇄되지 않음. 생산능력/실적은 II.3.다에 품목 4개(+Harman 디지털 콕핏)로 연결 합계만 있고 생산지는 국가명 수준('멕시코, 베트남, 브라질, 헝가리 등', '한국(구미), 베트남, 인도, 브라질 등', 'Harman 디지털 콕핏: 멕시코, 헝가리, 중국 등')으로만 서술.",
+    "업종이 '전자제품 생산'/'전자제품 생산 및 판매'/'통신제품 생산'으로만 인쇄된 법인(SAMEX, SETK-P, SDMA, SEIN, TSE, TSTC)은 생산 품목을 알 수 없어 products·serves_segments를 비움. II.3.다가 TV 생산지로 '멕시코'를 들지만 어느 법인(SAMEX 등)인지는 문서에 없음.",
+    "목록 간 업종 불일치 2건은 생산법인에서 제외(unclassified 2): Sonio Corporation(미국) — 주석 1.나 '소프트웨어 판매' vs XII.1 '의료기기 생산 및 판매'; Samsung Electronics Suzhou Computer Co., Ltd. (SESC, 중국) — 주석 1.나 'R&D' vs XII.1 '전자제품 생산, R&D'. 반대로 Harman International (Thailand)는 주석 1.나 '오디오제품 생산, 판매' vs XII.1 'Connected Service Provider'로, 감사받은 주석 기준으로 포함하고 note에 표시.",
+    "에어컨공조(FlaktGroup·SEMCO 계열 11개 생산법인, 2025-11-03 플랙트그룹 인수)와 의료기기(NeuroLogica, 삼성메디슨), 로봇(레인보우로보틱스), 반도체 부품ㆍ장비(스테코, 세메스), LED(TSLED), 디스플레이 부품(에스유머티리얼스)은 문서가 보고부문·사업부 귀속을 명시하지 않아 serves_segments 비움.",
+    "Harman 계열(업종 '오디오제품 …')은 법인별로 전장(디지털 콕핏)/컨슈머오디오 구분이 인쇄되지 않음. Harman 개별 종속기업의 부채·매출·순이익은 없고 'Harman과 그 종속기업' 중간지배기업 연결 수치(자산 22,395,744 / 부채 6,618,051 / 매출 15,752,203 / 순이익 1,150,350 백만원)만 인쇄.",
+    "종속기업 요약 재무(부채·매출·순이익)는 주석 1.다의 25개 주요 종속기업만 인쇄 → 생산법인 중 12개(삼성디스플레이, SAS, SCS, SEVT, SIEL, SDV, SEV, SEHC, SEDA, SII, 세메스, TSE + Harman 연결)뿐이고 나머지는 XII.1의 자산총액만 있음. Bowers & Wilkins Trading Zhuhai는 자산총액도 '-'.",
+    "주소는 XII.1의 등기/본점 주소이며 공장 소재지가 아닐 수 있음(예: SEDA는 Sao Paulo, SIEL은 Gurgaon, SETK-P는 Istanbul 사무실 주소, Woods Air Movement Ltd.는 Delaware 등록대리인 주소, FlaktGroup India는 New Delhi 사무실). 한 법인이 여러 공장을 가진 경우의 공장 수도 문서에 없음.",
+    "관계ㆍ공동기업은 주석 9의 '주요' 7개만 명단·사업내용이 있어 생산 성격 3개(삼성전기, 삼성SDI, 삼성코닝어드밴스드글라스)만 기록. '기타' 관계ㆍ공동기업(장부금액 관계 1,089,589 / 공동 95,250 백만원)은 개별 명단·업종 미공시. XII.3 타법인출자 현황(133개)은 업종 열이 없어 분류에 쓰지 않음.",
+    "㈜희망별숲(식품 제조 가공, 지분 100%)과 ㈜레인보우로보틱스(로봇 생산, 지분 35.0%, 주주간 약정에 따른 지배)는 업종 문구상 생산이라 포함했으나 전자제품 생산 비교와는 무관(products other)."
+  ],
+  "notes_round4": "출처: DART 접수번호 20260310002820 삼성전자 사업보고서(제57기, 2025.12) — II.1 사업의 개요, II.3 원재료 및 생산설비, 연결주석 1(나. 종속기업 현황, 다. 주요 종속기업 재무정보), 연결주석 9(관계기업 및 공동기업), 연결주석 33(사업결합), XII.1 연결대상 종속회사 현황(상세), XII.3 타법인출자 현황(상세). 포함 기준: 연결주석 1.나의 업종 문구에 '생산'/'제조'/'가공'(임가공 포함)이 있는 종속기업 전부(65개) + 주석 9의 생산 성격 관계기업 2개ㆍ공동기업 1개 + 지배회사 1 = 69건. 업종이 '생산 및 판매'·'생산, 판매, R&D'처럼 혼합이면 entity_role에 판매·연구개발을 함께 기재. 주석 1.나(308행)와 XII.1(308행)을 스크립트로 1:1 대조(표기 차이 3건: FlaktGroup Czech Republic a.s./FlaktGroup CZ a. s., FlaktGroup Italy S.r.l./S. p. A., ㈜희망별숲/주식회사 희망별숲). 지분율은 주석 1.나의 '종속기업 보유 지분율을 포함한 의결권 있는 주식 기준'. serves_segments 규칙: (1) II.1 사업의 개요가 법인을 지목한 경우 그 문구대로 — 'TV 생산'/'TV 생산법인'/'TV 등 생산법인' → samsung_vd, '스마트폰 등 생산법인' → samsung_mx, '가전제품 생산법인' → samsung_da, '반도체 생산' → samsung_ds, '디스플레이 패널 생산' → samsung_sdc, 'Set제품 복합 생산법인'/'복합 생산법인' → samsung_dx. (2) 지목이 없으면 업종 문구로 — '가전제품 생산' → samsung_da, 'TV 생산'/'TVㆍ모니터 생산' → samsung_vd, '반도체 생산'/'반도체 임가공' → samsung_ds, '디스플레이 패널 (개발 및) 생산' → samsung_sdc, '오디오제품 생산…' → samsung_harman. (3) '전자제품 생산', '통신제품 생산', 에어컨공조, 의료기기, 부품·장비·LED, 로봇 등은 비움. '통신제품 생산'은 스마트폰으로 자동 간주하지 않았고, SEVT(업종 '통신제품 생산')만 II.1의 '스마트폰 등 생산법인' 지목에 따라 samsung_mx. 문서 본문에는 MX/VD/DA라는 사업부 명칭이 없으므로 이 매핑은 제품군→사업부 대응이지 문서의 직접 귀속은 아님. 기존 current/samsung_electronics.json에 있던 생산법인 11개(SEVT, SEV, SIEL, SEHC, SEDA, SII, TSE, SEH, SESK, SEPM, SEHA)는 같은 키로 기존 레코드를 그대로 반복(국가·지분율·자산총액이 이번 파싱값과 일치함을 스크립트로 확인). SEA는 판매법인이라 제외. 지배회사 레코드(samsung_electronics_parent)는 국내 생산이 본사 사업장에서 이루어지기 때문에 추가한 1건으로, 종속기업 수 집계와 구분할 것. 신규 연결(2025): 레인보우로보틱스(지분취득), Sound United 계열(D&M, B&W 등 — 주석 33: 'Harman International Industries, Inc.의 오디오 사업부문의 경쟁력 강화'), 플랙트그룹(주석 33: '글로벌 공조 사업'), SEMCO 계열. 금액 단위 백만원(KRW).",
+  "entity_summary": {
+    "total_entities_listed": 316,
+    "production": 69,
+    "by_country": {
+      "CN": 11,
+      "KR": 11,
+      "US": 9,
+      "VN": 4,
+      "DE": 3,
+      "HU": 3,
+      "IN": 3,
+      "MX": 3,
+      "BR": 2,
+      "GB": 2,
+      "MY": 2,
+      "TH": 2,
+      "TR": 2,
+      "AT": 1,
+      "CZ": 1,
+      "EG": 1,
+      "FI": 1,
+      "ID": 1,
+      "IL": 1,
+      "JP": 1,
+      "PL": 1,
+      "RU": 1,
+      "SE": 1,
+      "SK": 1,
+      "ZA": 1
+    },
+    "by_product": {
+      "consumer_electronics": 14,
+      "air_conditioner": 11,
+      "tv": 9,
+      "home_appliance": 7,
+      "display_panel": 6,
+      "other": 6,
+      "components": 5,
+      "smartphone": 5,
+      "semiconductor": 4,
+      "monitor": 2
+    },
+    "non_production": 245,
+    "unclassified": 2,
+    "list_scope": "연결주석 1.나 종속기업 현황 = 연결대상 종속기업 전체 308개(미주 66, 유럽ㆍCIS 114, 중동ㆍ아프리카 21, 아시아(중국 제외) 36, 중국 37, 국내 34; XII.1 상세표 308개와 1:1 대조) + 연결주석 9.나의 '주요' 관계기업 6개ㆍ공동기업 1개(그 외 관계ㆍ공동기업은 '기타'로 합산되어 명단 없음) + 지배회사 1. total_entities_listed 316 = 308 + 7 + 1.",
+    "company_stated_counts": "생산법인·공장 수를 직접 밝힌 문장은 없음. 인쇄된 수: II.1 '308개의 종속기업', '국내 ... 34개의 종속기업', '해외 ... 274개의 비상장 종속기업'(미주 66, 유럽ㆍCIS 114, 중동ㆍ아프리카 21, 아시아(중국 제외) 36, 중국 37), 'DX 부문 산하 해외 9개 지역총괄 및 DS 부문 산하 해외 5개 지역총괄'; II.3.라 [주요 사업장 현황] '국내 (DX 부문, DS 부문, SDC 산하 12개 사업장)'. (DART 전자문서라 쪽번호 없음.)"
+  },
+  "gaps_round6": [
+    "사업장별(또는 국내/해외별) 생산능력·생산실적·가동률은 사업보고서·지속가능경영보고서·회사 홈페이지 어디에도 인쇄되어 있지 않아 production 레코드 0건.",
+    "사업장별 연면적·유형자산 장부금액·인원은 미공시. 사업보고서 [주요 사업장 현황]은 사업장명과 소재지만 인쇄.",
+    "사업보고서는 12개 국내 사업장을 'DX 부문, DS 부문, SDC 산하'로 한데 묶어 사업장별 소속 부문을 밝히지 않음. 기흥·온양·천안·광주·수원의 부문 귀속과 생산 사업장 여부는 지속가능경영보고서(회사 보고서 등급)에 근거.",
+    "수원사업장의 생산 품목은 열람한 문서에 없음(products 비움). 지속가능경영보고서가 DX 제조사업장으로 집계한 것만 확인됨.",
+    "광주사업장의 품목(냉장고·세탁기·에어컨)은 공시·회사 보고서가 아닌 뉴스룸 보도자료(회사 홈페이지 등급, 2026.08.19)에만 근거. DA 사업부 귀속 문구는 없음.",
+    "구미1·구미2사업장 중 어느 쪽이 스마트폰을 생산하는지, 구미의 국내 생산 대수는 인쇄되어 있지 않음.",
+    "천안: 사업보고서는 SDC 패널 생산지로 '한국(천안, 아산)'을 들고, 지속가능경영보고서·ISO 인증서는 천안사업장(같은 주소)을 DS 반도체 후공정 사업장으로 적음. 한 부지 내 구분(면적·건물)은 인쇄되어 있지 않음.",
+    "지속가능경영보고서 2026의 발간일은 PDF 본문에서 확인하지 못해 published_on null(본문에 '2026년 5월 기준' 수치가 있어 그 이후 발간).",
+    "지속가능경영보고서의 '제조사업장 33개'의 명단은 인쇄되어 있지 않음(DX 22곳은 나라별 개수만, DS는 국내 5곳만 이름이 인쇄).",
+    "사업보고서 기준일(2025.12.31) 이후의 분기보고서(2026년)는 열람하지 않음."
+  ],
+  "notes_round6": [
+    "모든 레코드는 이번 세션에 실제로 연 문서에만 근거: DART 사업보고서(rcpNo 20260310002820) II.1, II.3, 연결주석 30, 별도 재무상태표; 지속가능경영보고서 2026 국문 PDF; 반도체 홈페이지 ISO 14001 인증서 PDF와 '팹 공장 위치' 페이지; 뉴스룸 보도자료 1건.",
+    "source_grade는 '이 사업장이 생산 사업장'이라는 판정이 서는 문서의 등급. 화성·평택·구미는 사업보고서가 생산지로 직접 인쇄(공시). 기흥·온양·천안·광주·수원은 사업보고서에 주소만 있어 지속가능경영보고서 기준(회사 보고서). 주소는 모두 사업보고서 인쇄값.",
+    "기존 samsung_electronics_parent(법인 1건)는 그대로 두고 중복 생성하지 않음. 새 레코드는 그 법인에 속한 개별 사업장이며 consolidation '지배회사', financials null.",
+    "기등록 국내 종속기업(삼성디스플레이, 세메스, 스테코, 에스유머티리얼스, 삼성메디슨 등)의 공장은 다시 만들지 않음.",
+    "city는 행정구역 기준(기흥사업장 → 용인, 온양사업장 → 아산). 키의 slug는 사업장 이름 기준(giheung, onyang).",
+    "serves_segments는 문서가 직접 적은 부문(DX/DS)만. MX·VD·DA 사업부 단위 귀속은 인쇄되어 있지 않아 넣지 않음.",
+    "반도체 홈페이지 ISO 14001 인증서는 인증등록일 2024-12-13(만료 2027-12-12) 문서로 FY2025 기준일 이전 발행분."
+  ],
+  "entity_summary_domestic": {
+    "stated_number_of_sites": {
+      "annual_report": "II.3.라 [주요 사업장 현황]: '국내 (DX 부문, DS 부문, SDC 산하 12개 사업장)' — 수원, 서초, 우면, 기흥, 화성, 평택, 천안, 온양, 아산, 구미1, 구미2, 광주 (주소만 인쇄, 사업장별 소속·기능·품목 없음). 해외는 DX 9개 지역총괄, DS 5개 지역총괄, Harman 4곳의 주소만 인쇄.",
+      "sustainability_report": "지속가능경영보고서 2026 p.5: 2025년 말 기준 전 세계 221개 사업장 = 지역총괄 15, 판매사업장 89, 제조사업장 33, 구매 센터 6, R&D 센터 40, 디자인 센터 7, 기타 31. p.88: '국내외 33개 제조사업장'. p.16: DX부문 22개 국내외 제조사업장(국내 3: 수원, 구미, 광주 / 해외 19, 나라별 개수 인쇄). p.27·p.33: DS부문 국내 5개 제조사업장(기흥, 화성, 평택, 천안, 온양). 33개의 국내/해외 구분 합계는 인쇄되어 있지 않음(인쇄된 국내 제조사업장은 DX 3 + DS 5 = 8; 33 − 22 = 11은 계산값이며 문서가 'DS 11개'라고 적은 것은 아님)."
+    },
+    "registered_before": "current/samsung_electronics.json: 국내 생산 단위 11건(지배회사 1 = samsung_electronics_parent, 국내 종속기업 7, 관계·공동기업 3). 사업장 레코드는 0건.",
+    "added_sites": 8,
+    "added_sites_by_grade": {
+      "공시": 3,
+      "회사 보고서": 5
+    },
+    "added_keys": [
+      "samsung_electronics_site_kr_gumi",
+      "samsung_electronics_site_kr_hwaseong",
+      "samsung_electronics_site_kr_pyeongtaek",
+      "samsung_electronics_site_kr_giheung",
+      "samsung_electronics_site_kr_onyang",
+      "samsung_electronics_site_kr_cheonan",
+      "samsung_electronics_site_kr_gwangju",
+      "samsung_electronics_site_kr_suwon"
+    ],
+    "not_registered": {
+      "서초사업장·우면사업장": "사업보고서 표에 주소만 있고 생산 사업장이라는 인쇄 근거가 없음(지속가능경영보고서의 국내 제조사업장 목록에도 없음).",
+      "아산사업장(아산시 탕정면 삼성로 181)": "사업보고서 II.3.다가 'SDC의 디스플레이 패널 … 한국(천안, 아산)'으로 적음 → 기등록 법인 samsung_electronics_sdc(삼성디스플레이㈜)의 공장이라 사업장 레코드를 만들지 않음. 다만 표가 아산사업장을 SDC 소속이라고 직접 적은 것은 아님.",
+      "수원사업장(삼성미래기술캠퍼스, 삼성로 130)": "ISO 14001 인증범위가 설계·개발·신기술 발굴(연구 전용)."
+    },
+    "domestic_vs_overseas_split": {
+      "capacity_output": "사업보고서 II.3.다의 생산능력·생산실적·가동률 표는 부문·품목별 연결 합계만 인쇄('※ 생산능력은 주요 제품의 연결 기준입니다'). 사업장별·국내/해외별 수량은 없음. 생산지는 서술로만: TV·모니터 등 44,361천대 '멕시코, 베트남, 브라질, 헝가리 등'(한국 언급 없음); 스마트폰 등 214,259천대 '한국(구미), 베트남, 인도, 브라질 등'; 메모리 2,245,908백만개(1Gb 환산) '한국(화성, 평택 등), 중국'; SDC 디스플레이 패널 1,851천개 '한국(천안, 아산) 등'; Harman 디지털 콕핏 5,897천개 '주로 멕시코, 헝가리, 중국 등'.",
+      "production_facilities_amount": "II.3.라 시설·설비 표는 유형자산 장부금액을 자산 종류별로만 인쇄(2025년말 215조 3,047억원: 토지 104,739 / 건물및구축물 510,089 / 기계장치 924,232 / 건설중인자산 567,653 / 기타 46,334 억원). 지역별·사업장별 구분 없음. 시설투자 52.7조원도 부문별(DS 474,764 / SDC 27,970 / 기타 21,225 억원)로만 인쇄.",
+      "noncurrent_assets_by_region": "연결주석 30(부문별 보고) 비유동자산의 지역별 공시(금융상품, 이연법인세자산, 관계기업 및 공동기업 투자 등 제외), 당기 백만원: 국내 182,111,025 / 미주 32,989,995 / 유럽 7,614,552 / 아시아 및 아프리카 9,884,452 / 중국 9,850,058 / 지역 합계 242,450,082 / 내부거래조정 2,335,267 / 총계 244,785,349. 전기: 국내 177,190,869 / 미주 28,361,758 / 유럽 6,736,899 / 아시아 및 아프리카 9,681,791 / 중국 10,007,583 / 지역 합계 231,978,900 / 조정 (2,295,125) / 총계 229,683,775. 국내 비중(공시값으로 계산, 조정 전 지역 합계 대비): 당기 75.1%, 전기 76.4%. 이 금액은 생산설비만이 아니라 무형자산 등 비유동자산 전체이며 국내 종속기업(삼성디스플레이 등) 포함.",
+      "parent_only_ppe": "III.4-1 별도 재무상태표: 유형자산 155,360,355백만원(제57기) / 151,446,870(제56기) / 140,579,161(제55기). 연결 유형자산 215,304,784백만원 대비 72.2%(공시값으로 계산). 별도 기준은 지배회사 법인의 자산이며 '국내 사업장 합계'라고 문서가 적은 것은 아님(참고용).",
+      "net_sales_by_region": "연결주석 30 순매출액의 지역별 공시(당기 백만원): 국내 46,641,151 / 미주 133,274,793 / 유럽 53,327,193 / 아시아 및 아프리카 53,047,987 / 중국 47,314,814 / 합계 333,605,938 — 판매 지역 기준이며 생산지 기준이 아님."
+    },
+    "page_reference_note": "DART 전자문서는 쪽번호가 없어 목차 항목명으로 표기. 지속가능경영보고서는 PDF 쪽번호(인쇄 쪽번호와 동일).",
+    "coverage_comment": "문서가 '제조사업장'으로 적은 지배회사 국내 사업장 8곳(DX 3 + DS 5)을 모두 등록. 구미1·구미2는 품목 구분이 인쇄되지 않아 1건으로 묶음(표 기준으로는 9개 사업장에 해당). 사업장별 생산량·생산능력은 0건."
+  }
+}

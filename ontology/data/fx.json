@@ -1,0 +1,113 @@
+{
+  "rates": [
+    {
+      "currency": "KRW",
+      "rate_year": 2024,
+      "avg_per_usd": 1363.4381,
+      "end_per_usd": 1477.86,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm)."
+    },
+    {
+      "currency": "KRW",
+      "rate_year": 2025,
+      "avg_per_usd": 1421.3963,
+      "end_per_usd": 1444.55,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm)."
+    },
+    {
+      "currency": "CNY",
+      "rate_year": 2024,
+      "avg_per_usd": 7.1957,
+      "end_per_usd": 7.2993,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm)."
+    },
+    {
+      "currency": "CNY",
+      "rate_year": 2025,
+      "avg_per_usd": 7.1875,
+      "end_per_usd": 6.9931,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm)."
+    },
+    {
+      "currency": "TWD",
+      "rate_year": 2024,
+      "avg_per_usd": 32.1064,
+      "end_per_usd": 32.79,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm)."
+    },
+    {
+      "currency": "TWD",
+      "rate_year": 2025,
+      "avg_per_usd": 31.1663,
+      "end_per_usd": 31.37,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm)."
+    },
+    {
+      "currency": "HKD",
+      "rate_year": 2024,
+      "avg_per_usd": 7.803,
+      "end_per_usd": 7.7677,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_hk.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_hk.htm)."
+    },
+    {
+      "currency": "HKD",
+      "rate_year": 2025,
+      "avg_per_usd": 7.7956,
+      "end_per_usd": 7.7833,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_hk.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_hk.htm)."
+    },
+    {
+      "currency": "JPY",
+      "rate_year": 2024,
+      "avg_per_usd": 151.4551,
+      "end_per_usd": 157.37,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm)."
+    },
+    {
+      "currency": "JPY",
+      "rate_year": 2025,
+      "avg_per_usd": 149.5686,
+      "end_per_usd": 156.8,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm)."
+    },
+    {
+      "currency": "EUR",
+      "rate_year": 2024,
+      "avg_per_usd": 0.924214,
+      "end_per_usd": 0.96609,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2024 (https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm). Source quotes USD per EUR (avg 1.0820, year-end 1.0351); converted to EUR per USD by taking the reciprocal, rounded to 6 decimals."
+    },
+    {
+      "currency": "EUR",
+      "rate_year": 2025,
+      "avg_per_usd": 0.884486,
+      "end_per_usd": 0.852079,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+      "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm). Source quotes USD per EUR (avg 1.1306, year-end 1.1736); converted to EUR per USD by taking the reciprocal, rounded to 6 decimals."
+    }
+  ],
+  "gaps": []
+}
