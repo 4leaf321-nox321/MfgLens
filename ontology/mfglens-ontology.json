@@ -1351,6 +1351,187 @@
           "sort_order": 11
         }
       ]
+    },
+    {
+      "slug": "efficiency",
+      "label": "부가가치 효율",
+      "nav_group_slug": "mfg_study",
+      "icon": "Gauge",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 2,
+      "description": "기업(또는 사업부문) × 회계연도 한 줄 — 공시값으로 계산한 부가가치와 그 효율. 부가가치 = 영업이익 + 인건비 + 감가상각(상각 포함)으로, 사 온 재료를 뺀 회사가 직접 보탠 몫이다. 가격 · 제품 구성의 영향을 덜 받아 제조 효율을 견주는 잣대로 쓴다. 적재 스크립트가 공시 실적에서 만들며 손으로 고치지 않는다. 재료가 공시되지 않은 칸은 비우고 「빠진 항목」에 적는다 — 내부 자료가 들어오면 같은 틀에서 채워진다.",
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "required": true,
+          "inverse_label": "부가가치 효율",
+          "sort_order": 1
+        },
+        {
+          "key": "segment",
+          "label": "사업부문",
+          "data_type": "object_ref",
+          "ref_type_slug": "segment",
+          "inverse_label": "부가가치 효율",
+          "sort_order": 2,
+          "help": "비우면 기업 연결 전체."
+        },
+        {
+          "key": "fiscal_year",
+          "label": "회계연도",
+          "data_type": "number",
+          "required": true,
+          "decimals": 0,
+          "min_value": 1990,
+          "max_value": 2100,
+          "sort_order": 3
+        },
+        {
+          "key": "period_end",
+          "label": "기간 종료일",
+          "data_type": "date",
+          "required": true,
+          "sort_order": 4
+        },
+        {
+          "key": "calc_status",
+          "label": "상태",
+          "data_type": "enum",
+          "required": true,
+          "enum_options": [
+            "계산됨",
+            "일부 미공시",
+            "미공시"
+          ],
+          "sort_order": 5
+        },
+        {
+          "key": "missing",
+          "label": "빠진 항목",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "currency",
+          "label": "통화",
+          "data_type": "text",
+          "sort_order": 7
+        },
+        {
+          "key": "revenue",
+          "label": "매출(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 8
+        },
+        {
+          "key": "operating_profit",
+          "label": "영업이익(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 9
+        },
+        {
+          "key": "employee_cost",
+          "label": "인건비(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 10
+        },
+        {
+          "key": "depreciation",
+          "label": "감가상각 · 상각(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 11
+        },
+        {
+          "key": "value_added",
+          "label": "부가가치(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 12,
+          "help": "영업이익 + 인건비 + 감가상각 · 상각. 셋이 다 있을 때만."
+        },
+        {
+          "key": "ppe",
+          "label": "유형자산(백만)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 13
+        },
+        {
+          "key": "headcount",
+          "label": "인원(연결)",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 14,
+          "help": "연결 전체 인원이 공시된 경우만. 본사 인원만 있으면 비운다."
+        },
+        {
+          "key": "value_added_usd_m",
+          "label": "부가가치(백만 USD)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 15,
+          "help": "그 해 평균 환율로 환산."
+        },
+        {
+          "key": "va_ratio_pct",
+          "label": "부가가치율(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 16,
+          "help": "부가가치 ÷ 매출."
+        },
+        {
+          "key": "labour_share_pct",
+          "label": "인건비 ÷ 부가가치(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 17,
+          "help": "보탠 가치 100 에 인건비가 얼마 드는가 — 낮을수록 사람을 덜 쓰고 같은 가치를 만든다."
+        },
+        {
+          "key": "depreciation_share_pct",
+          "label": "감가상각 ÷ 부가가치(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 18
+        },
+        {
+          "key": "profit_share_pct",
+          "label": "영업이익 ÷ 부가가치(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 19
+        },
+        {
+          "key": "va_per_ppe",
+          "label": "부가가치 ÷ 유형자산(배)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 20,
+          "help": "설비 1 이 가치를 얼마 만드는가."
+        },
+        {
+          "key": "va_per_head_usd_k",
+          "label": "인당 부가가치(천 USD)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 21
+        },
+        {
+          "key": "basis",
+          "label": "계산 근거",
+          "data_type": "text",
+          "sort_order": 22
+        }
+      ]
     }
   ],
   "relation_types": [

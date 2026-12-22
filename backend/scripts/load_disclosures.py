@@ -340,9 +340,98 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
             "evidence": (one.get("evidence") or "")[:200] or None})
 
 
+def _annual(rows: list[dict[str, Any]], year: int) -> list[dict[str, Any]]:
+    return [r for r in rows if r.get("fiscal_year") == year and r.get("period_kind", "연간") == "연간"]
+
+
+def _ratio(top: float | None, bottom: float | None, times: float = 1.0, digits: int = 2) -> float | None:
+    if top is None or not bottom:
+        return None
+    return round(top / bottom * times, digits)
+
+
+def read_efficiency(bundle: Bundle, folder: Path) -> None:
+    """부가가치 효율 — 공시 실적에서 만드는 파생 기록. 부가가치 = 영업이익 + 인건비 + 감가상각 · 상각.
+    인건비 · 인원은 「연결 전체」 범위의 줄만 쓴다(본사 인원으로 연결 손익을 나누지 않는다)."""
+    fx: dict[tuple[str, int], float] = {}
+    fx_path = folder / "fx.json"
+    if fx_path.exists():
+        for one in json.loads(fx_path.read_text(encoding="utf-8")).get("rates", []):
+            if one.get("avg_per_usd"):
+                fx[(one["currency"], one["rate_year"])] = one["avg_per_usd"]
+    targets: set[str] = set()  # 비교 과제에 세운 사업부문 — 공시가 없어도 빈 줄을 둔다
+    seed_path = folder / "seed.json"
+    if seed_path.exists():
+        for bench in json.loads(seed_path.read_text(encoding="utf-8")).get("benchmarks", []):
+            targets.update(side["dst"] for side in bench.get("sides", []) if side.get("dst_type") == "segment")
+
+    for path in sorted(folder.glob("*.json")):
+        if path.name in ("seed.json", "fx.json") or path.name.startswith("stats_"):
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        company = data["company"]
+        ckey, cname = company["key"], company["label"]
+        years = sorted({r["fiscal_year"] for r in data.get("company_financials", [])
+                        if r.get("period_kind", "연간") == "연간"})
+        seg_names = {one["key"]: one["label"] for one in data.get("segments", [])}
+        for fy in years:
+            fin = _annual(data.get("company_financials", []), fy)[0]
+            staff = [w for w in _annual(data.get("workforce", []), fy)
+                     if not w.get("segment") and w.get("coverage") == "연결 전체"]
+            scopes: list[tuple[str | None, dict[str, Any], float | None, float | None]] = [(
+                None, fin,
+                next((w["employee_cost"] for w in staff if w.get("employee_cost") is not None), None),
+                next((w["headcount_total"] for w in staff if w.get("headcount_total") is not None), None))]
+            for seg in sorted(targets & set(seg_names)):
+                rows = [r for r in _annual(data.get("segment_financials", []), fy) if r.get("segment") == seg]
+                seg_staff = [w for w in _annual(data.get("workforce", []), fy) if w.get("segment") == seg]
+                # 사업부문의 인원은 본사 소속만 공시되는 경우가 많아 싣지 않는다
+                scopes.append((seg, rows[0] if rows else {},
+                               next((w["employee_cost"] for w in seg_staff if w.get("employee_cost") is not None), None),
+                               None))
+            for seg, row, pay, heads in scopes:
+                currency = row.get("currency") or fin.get("currency")
+                revenue, profit = row.get("revenue"), row.get("operating_profit")
+                wear = row.get("depreciation_amortization")
+                plant = row.get("ppe") if seg is None else None
+                added = None if None in (profit, pay, wear) else profit + pay + wear
+                rate = 1.0 if currency == "USD" else fx.get((currency, fy))
+                added_usd = None if added is None or not rate else added / rate
+                missing = [name for name, value in (
+                    ("매출", revenue), ("영업이익", profit), ("인건비", pay), ("감가상각", wear),
+                    ("유형자산", plant), ("연결 인원", heads)) if value is None]
+                status = "계산됨" if not missing else ("미공시" if added is None else "일부 미공시")
+                scope_name = seg_names.get(seg, "") if seg else "연결"
+                bundle.add("efficiency", {
+                    "key": f"{seg or ckey}-{fy}-eff",
+                    "label": f"{cname} {scope_name} {fy} 부가가치 효율"[:200],
+                    "company": ckey, "segment": seg, "fiscal_year": fy,
+                    "period_end": row.get("period_end") or fin.get("period_end"),
+                    "calc_status": status, "missing": " · ".join(missing) or None, "currency": currency,
+                    "revenue": None if revenue is None else round(revenue, 1),
+                    "operating_profit": None if profit is None else round(profit, 1),
+                    "employee_cost": None if pay is None else round(pay, 1),
+                    "depreciation": None if wear is None else round(wear, 1),
+                    "value_added": None if added is None else round(added, 1),
+                    "ppe": None if plant is None else round(plant, 1),
+                    "headcount": heads,
+                    "value_added_usd_m": None if added_usd is None else round(added_usd, 1),
+                    "va_ratio_pct": _ratio(added, revenue, 100),
+                    "labour_share_pct": _ratio(pay, added, 100),
+                    "depreciation_share_pct": _ratio(wear, added, 100),
+                    "profit_share_pct": _ratio(profit, added, 100),
+                    "va_per_ppe": _ratio(added, plant),
+                    "va_per_head_usd_k": _ratio(added_usd, heads, 1000, 1),
+                    "basis": ("부가가치 = 영업이익 + 인건비 + 감가상각 · 상각 (공시값으로 계산). 인건비 · 인원은 연결 전체 범위의 "
+                              "공시만 쓴다. 환산은 그 해 평균 환율. " + (
+                                  "사업부문 줄 — 부문별 인건비 · 인원이 공시되지 않으면 비운다." if seg else
+                                  "기업 연결 전체 — 여러 사업이 섞여 있다.")),
+                })
+
+
 ORDER = ("country", "product_category", "company", "segment", "disclosure", "entity", "benchmark",
          "fx_rate", "market_stat", "company_financials", "segment_financials", "entity_financials", "workforce",
-         "production", "cost_breakdown")
+         "production", "cost_breakdown", "efficiency")
 LINK_ORDER = ("product_category", "segment", "company", "entity", "benchmark")
 
 
@@ -358,6 +447,7 @@ def run(folder: Path, apply: bool) -> int:
             read_stats(bundle, data)
         else:
             read_company(bundle, data)
+    read_efficiency(bundle, folder)
     for one in bundle.objects.pop("_extra_company", []):
         if one["key"] not in bundle.companies:
             bundle.companies.add(one["key"])
