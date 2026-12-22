@@ -1805,10 +1805,18 @@
         },
         {
           "key": "value_usd",
-          "label": "값(USD)",
+          "label": "값(USD, 출처가 낸 값)",
           "data_type": "number",
           "decimals": 4,
           "sort_order": 8
+        },
+        {
+          "key": "value_usd_fx",
+          "label": "값(USD, 연평균 환율 환산)",
+          "data_type": "number",
+          "decimals": 4,
+          "help": "모든 나라를 같은 환율(세계은행 연평균, 대만은 미 연준)로 바꾼 값 — 나라끼리 견줄 때는 이것을 쓴다.",
+          "sort_order": 9
         },
         {
           "key": "indicator_basis",
@@ -1818,37 +1826,50 @@
             "원자료",
             "계산"
           ],
-          "sort_order": 9
+          "sort_order": 10
+        },
+        {
+          "key": "series_kind",
+          "label": "계열",
+          "data_type": "enum",
+          "enum_options": [
+            "대표",
+            "병기",
+            "보조"
+          ],
+          "required": true,
+          "help": "나라 · 항목 · 연도마다 「대표」 는 하나다. 「병기」 는 함께 봐야 하는 다른 기준(중국 사영단위 등), 「보조」 는 다른 조사의 값.",
+          "sort_order": 11
         },
         {
           "key": "series_name",
           "label": "통계 항목명(원문)",
           "data_type": "text",
-          "sort_order": 10
+          "sort_order": 12
         },
         {
           "key": "series_flag",
           "label": "단절 · 주의 표시",
           "data_type": "text",
-          "sort_order": 11
+          "sort_order": 13
         },
         {
           "key": "source_name",
           "label": "출처",
           "data_type": "text",
-          "sort_order": 12
+          "sort_order": 14
         },
         {
           "key": "source_url",
           "label": "출처 주소",
           "data_type": "url",
-          "sort_order": 13
+          "sort_order": 15
         },
         {
           "key": "source_locator",
           "label": "출처 위치",
           "data_type": "text",
-          "sort_order": 14
+          "sort_order": 16
         }
       ]
     },

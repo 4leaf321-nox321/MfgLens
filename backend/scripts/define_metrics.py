@@ -108,6 +108,13 @@ TRADE = ("country", "product_category", "hs_code")
 EXPORT = where("measure", "eq", "수출")
 BY_UNIT, BY_KG = [EXPORT, where("usd_per_unit")], [EXPORT, where("usd_per_kg")]
 
+
+def factor(slug: str, label: str, about: str, item: str, field: str, **more: object) -> tuple:
+    """나라별 생산요소 — 나라 · 항목 · 연도마다 하나인 「대표」 계열만."""
+    rows = [where("indicator", "eq", item), where("series_kind", "eq", "대표"), where(field)]
+    return ("country_indicator", slug, label, about, spec(field, ("country",), rows, **more))
+
+
 METRICS = [
     # 1층 — 결과
     (
@@ -247,6 +254,53 @@ METRICS = [
             [where("company"), where("std_cost_mean_usd")],
             measure="avg",
         ),
+    ),
+    # 생산요소 — 어느 나라에서 만드느냐가 정하는 값
+    factor(
+        "fac_productivity",
+        "제조업 1인당 부가가치 (USD)",
+        "제조업 부가가치 ÷ 취업자. 업종 구성이 섞인 나라 평균이다.",
+        "제조업 노동생산성",
+        "value_usd_fx",
+    ),
+    factor(
+        "fac_wage_month",
+        "제조업 월평균 임금 (USD)",
+        "연평균 환율 환산. 중국은 비사영단위, 인도 · 인도네시아 · 멕시코 · 튀르키예는 "
+        "가구조사라 공장 임금보다 낮을 수 있다.",
+        "제조업 월평균 임금",
+        "value_usd_fx",
+    ),
+    factor(
+        "fac_wage_share",
+        "임금 ÷ 1인당 부가가치 (%)",
+        "연간 임금(월평균의 12배) ÷ 제조업 1인당 부가가치. "
+        "임금이 생산성에 견주어 비싼지를 본다.",
+        "제조업 월평균 임금",
+        "value_usd_fx",
+        over="fac_productivity",
+        per=1200,
+    ),
+    factor(
+        "fac_labor_cost",
+        "제조업 시간당 노동비용 (USD)",
+        "임금에 사회보험 · 퇴직급여를 더한 값. 중국 · 베트남 · 인도 · 인도네시아는 없다.",
+        "제조업 시간당 노동비용",
+        "value_usd_fx",
+    ),
+    factor(
+        "fac_hours",
+        "제조업 주당 근로시간",
+        "실제로 일한 시간. 조사 방식이 나라마다 다르다.",
+        "제조업 주당 근로시간",
+        "value",
+    ),
+    factor(
+        "fac_power",
+        "산업용 전기요금 (USD/kWh)",
+        "세금 · 전압 · 기본요금 기준이 나라마다 달라 큰 차이만 읽는다.",
+        "산업용 전기요금",
+        "value_usd_fx",
     ),
     # 3층 — 가격
     (
