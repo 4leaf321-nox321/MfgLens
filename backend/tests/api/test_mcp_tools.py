@@ -29,6 +29,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy.orm import Session
 
 from app.main import app as fastapi_app
+from app.shared.errors import code
 from tests.api.conftest import Signed
 from tests.api.test_delete_plan import _only
 from tests.api.test_slides import world  # noqa: F401 — 장표 시험과 같은 세상
@@ -149,7 +150,9 @@ def test_토큰이_없으면_서버의_말이_그대로_온다(client: TestClien
             asyncio.run(server.ontology_schema(_ctx("")))
     finally:
         server._TRANSPORT = None
-    assert str(caught.value).startswith("GET /api/ontology/schema → HTTP 401: [APP-AUTH-0100]")
+    # 앞머리(APP)를 박지 않는다 — 포크한 플랫폼은 branding.py 에서 바꾼다.
+    want = f"GET /api/ontology/schema → HTTP 401: [{code('AUTH', 100)}]"
+    assert str(caught.value).startswith(want)
 
 
 def test_스키마부터_읽는다(bot: Bot) -> None:

@@ -122,6 +122,18 @@
     {
       "key": "other",
       "label": "기타"
+    },
+    {
+      "key": "dryer",
+      "label": "건조기",
+      "parent": "home_appliance",
+      "default_volume_unit": "천 대"
+    },
+    {
+      "key": "dishwasher",
+      "label": "식기세척기",
+      "parent": "home_appliance",
+      "default_volume_unit": "천 대"
     }
   ],
   "benchmarks": [

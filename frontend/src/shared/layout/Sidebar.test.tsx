@@ -13,6 +13,8 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter, useLocation } from 'react-router-dom'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
+import { STORAGE_PREFIX } from '@/shared/branding'
+
 vi.mock('@/shared/auth/AuthContext', () => ({
   useAuth: () => ({ user: { is_system_admin: false, memberships: [] } }),
 }))
@@ -24,7 +26,9 @@ vi.mock('@/shared/api/system', async (importOriginal) => ({
 const ontologyApi = vi.hoisted(() => ({ nav: vi.fn() }))
 vi.mock('@/modules/ontology/api', () => ({ ontologyApi }))
 
-const OPENED = 'standardplatform.sidebar.opened'
+// 이름을 박지 않는다 — 포크해서 플랫폼 이름(slug)을 바꾸면 기억하는 자리의 앞머리도 바뀐다.
+const OPENED = `${STORAGE_PREFIX}.sidebar.opened`
+const FOLDED = `${STORAGE_PREFIX}.sidebar.folded`
 
 /** 지금 주소 — Enter 로 옮겼는지 본다. */
 function Where() {
@@ -68,9 +72,9 @@ describe('사이드바 묶음 펼침', () => {
   })
 
   it('다 펼쳐 두던 때의 「접은 묶음」 기억은 지운다 — 뜻이 거꾸로다', async () => {
-    window.localStorage.setItem('standardplatform.sidebar.folded', '["공통"]')
+    window.localStorage.setItem(FOLDED, '["공통"]')
     await mount()
-    expect(window.localStorage.getItem('standardplatform.sidebar.folded')).toBeNull()
+    expect(window.localStorage.getItem(FOLDED)).toBeNull()
   })
 
   it('지금 화면이 든 묶음은 저절로 펴지고, 접으면 점을 찍는다', async () => {

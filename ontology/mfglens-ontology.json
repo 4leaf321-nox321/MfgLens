@@ -1571,6 +1571,966 @@
           "sort_order": 22
         }
       ]
+    },
+    {
+      "slug": "unit_cost",
+      "label": "제품 기준 원가",
+      "nav_group_slug": "mfg_ref",
+      "icon": "Calculator",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 20,
+      "description": "정부 기관이 제품을 분해해 추정한 대당 제조원가. 업계 표준값이며 어느 회사의 값도 아니다 — 크기 · 효율이 원가를 얼마나 움직이는지 재는 자다.",
+      "properties": [
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "제품 기준 원가",
+          "required": true,
+          "sort_order": 1
+        },
+        {
+          "key": "row_kind",
+          "label": "줄 종류",
+          "data_type": "enum",
+          "required": true,
+          "enum_options": [
+            "분해 추정",
+            "출하 가중평균",
+            "외삽",
+            "진술"
+          ],
+          "help": "가중평균 · 외삽은 「분해 추정」 줄의 원가를 다시 쓴 것이라 함께 평균내지 않는다. 진술은 원가 없이 생산지 · 임금만.",
+          "sort_order": 2
+        },
+        {
+          "key": "product_class",
+          "label": "제품 분류",
+          "data_type": "text",
+          "sort_order": 3
+        },
+        {
+          "key": "class_label",
+          "label": "분류 설명",
+          "data_type": "text",
+          "sort_order": 4
+        },
+        {
+          "key": "capacity_value",
+          "label": "용량",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 5
+        },
+        {
+          "key": "capacity_unit",
+          "label": "용량 단위",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "efficiency_level",
+          "label": "효율 단계",
+          "data_type": "text",
+          "sort_order": 7
+        },
+        {
+          "key": "is_baseline",
+          "label": "기준 제품",
+          "data_type": "bool",
+          "sort_order": 8
+        },
+        {
+          "key": "mpc_usd",
+          "label": "대당 제조원가(USD)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 9
+        },
+        {
+          "key": "dollar_year",
+          "label": "달러 기준 연도",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 10
+        },
+        {
+          "key": "materials_usd",
+          "label": "재료비(USD)",
+          "data_type": "number",
+          "decimals": 2,
+          "help": "대당 제조원가 × 재료비 비중.",
+          "sort_order": 11
+        },
+        {
+          "key": "labor_usd",
+          "label": "인건비(USD)",
+          "data_type": "number",
+          "decimals": 2,
+          "help": "대당 제조원가 × 인건비 비중.",
+          "sort_order": 12
+        },
+        {
+          "key": "materials_pct",
+          "label": "재료비(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 13
+        },
+        {
+          "key": "labor_pct",
+          "label": "인건비(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 14
+        },
+        {
+          "key": "depreciation_pct",
+          "label": "감가상각(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 15
+        },
+        {
+          "key": "overhead_pct",
+          "label": "제조경비(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 16
+        },
+        {
+          "key": "us_production_pct",
+          "label": "미국 내 생산 비중(%)",
+          "data_type": "number",
+          "decimals": 1,
+          "help": "기관이 적은 그 품목의 미국 내 생산 비중(진술 줄에만).",
+          "sort_order": 17
+        },
+        {
+          "key": "rule_year",
+          "label": "규정 연도",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 18
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 19
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 20
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 21
+        }
+      ]
+    },
+    {
+      "slug": "country_indicator",
+      "label": "국가 생산요소 지표",
+      "nav_group_slug": "mfg_ref",
+      "icon": "Globe",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 21,
+      "description": "나라 × 연도의 임금 · 노동비용 · 근로시간 · 생산성 · 전기요금. 격차를 임금 몫과 생산성 몫으로 나누는 재료다. 나라마다 정의가 달라 통계 항목명을 함께 본다.",
+      "properties": [
+        {
+          "key": "country",
+          "label": "국가",
+          "data_type": "object_ref",
+          "ref_type_slug": "country",
+          "inverse_label": "생산요소 지표",
+          "required": true,
+          "sort_order": 1
+        },
+        {
+          "key": "indicator",
+          "label": "항목",
+          "data_type": "enum",
+          "enum_options": [
+            "제조업 월평균 임금",
+            "제조업 시간당 임금",
+            "제조업 시간당 노동비용",
+            "법정 최저임금(월)",
+            "제조업 주당 근로시간",
+            "제조업 노동생산성",
+            "산업용 전기요금"
+          ],
+          "required": true,
+          "sort_order": 2
+        },
+        {
+          "key": "stat_year",
+          "label": "연도",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 3
+        },
+        {
+          "key": "period_end",
+          "label": "기준일",
+          "data_type": "date",
+          "help": "지표의 시간축.",
+          "sort_order": 4
+        },
+        {
+          "key": "value",
+          "label": "값(원자료 통화)",
+          "data_type": "number",
+          "decimals": 4,
+          "sort_order": 5
+        },
+        {
+          "key": "currency",
+          "label": "통화",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "unit",
+          "label": "단위",
+          "data_type": "text",
+          "sort_order": 7
+        },
+        {
+          "key": "value_usd",
+          "label": "값(USD)",
+          "data_type": "number",
+          "decimals": 4,
+          "sort_order": 8
+        },
+        {
+          "key": "indicator_basis",
+          "label": "값의 성격",
+          "data_type": "enum",
+          "enum_options": [
+            "원자료",
+            "계산"
+          ],
+          "sort_order": 9
+        },
+        {
+          "key": "series_name",
+          "label": "통계 항목명(원문)",
+          "data_type": "text",
+          "sort_order": 10
+        },
+        {
+          "key": "series_flag",
+          "label": "단절 · 주의 표시",
+          "data_type": "text",
+          "sort_order": 11
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 12
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 13
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 14
+        }
+      ]
+    },
+    {
+      "slug": "tariff",
+      "label": "관세 조치",
+      "nav_group_slug": "mfg_ref",
+      "icon": "Landmark",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 22,
+      "description": "수입국 × 원산지 × 제품에 붙는 관세 한 겹. 여러 겹이 함께 붙으므로 겹침 설명을 같이 본다.",
+      "properties": [
+        {
+          "key": "importer",
+          "label": "수입국",
+          "data_type": "text",
+          "sort_order": 1
+        },
+        {
+          "key": "origin",
+          "label": "원산지",
+          "data_type": "text",
+          "help": "ISO 두 글자, ALL 은 전체.",
+          "sort_order": 2
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "관세 조치",
+          "sort_order": 3
+        },
+        {
+          "key": "hs_code",
+          "label": "HS 코드",
+          "data_type": "text",
+          "sort_order": 4
+        },
+        {
+          "key": "measure_name",
+          "label": "조치 이름",
+          "data_type": "text",
+          "sort_order": 5
+        },
+        {
+          "key": "legal_basis",
+          "label": "법적 근거",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "rate_pct",
+          "label": "세율(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 7
+        },
+        {
+          "key": "rate_type",
+          "label": "세율 성격",
+          "data_type": "enum",
+          "enum_options": [
+            "기본세율",
+            "추가",
+            "기본세율 포함 합계",
+            "특혜세율(기본세율 대체)",
+            "면제",
+            "대상 아님"
+          ],
+          "help": "「추가」 는 기본세율 위에 더하고, 「기본세율 포함 합계」 는 그 숫자가 곧 합계다.",
+          "sort_order": 8
+        },
+        {
+          "key": "rate_base",
+          "label": "매기는 기준",
+          "data_type": "text",
+          "sort_order": 9
+        },
+        {
+          "key": "condition",
+          "label": "붙는 조건",
+          "data_type": "text",
+          "sort_order": 10
+        },
+        {
+          "key": "effective_from",
+          "label": "시행일",
+          "data_type": "date",
+          "sort_order": 11
+        },
+        {
+          "key": "effective_to",
+          "label": "종료일",
+          "data_type": "date",
+          "sort_order": 12
+        },
+        {
+          "key": "in_force",
+          "label": "현재 시행",
+          "data_type": "bool",
+          "sort_order": 13
+        },
+        {
+          "key": "stacking_note",
+          "label": "겹침 설명",
+          "data_type": "text_long",
+          "sort_order": 14
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 15
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 16
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 17
+        }
+      ]
+    },
+    {
+      "slug": "tariff_total",
+      "label": "원산지별 합계 관세율",
+      "nav_group_slug": "mfg_ref",
+      "icon": "Landmark",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 23,
+      "description": "수입국 × 원산지 × 제품 × 날짜마다 겹친 관세를 더한 세율. 반덤핑 · 상계관세와 통관 수수료는 뺀 값이다.",
+      "properties": [
+        {
+          "key": "importer",
+          "label": "수입국",
+          "data_type": "text",
+          "sort_order": 1
+        },
+        {
+          "key": "origin",
+          "label": "원산지",
+          "data_type": "text",
+          "help": "ISO 두 글자.",
+          "sort_order": 2
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "합계 관세율",
+          "sort_order": 3
+        },
+        {
+          "key": "hs_code",
+          "label": "HS 코드",
+          "data_type": "text",
+          "sort_order": 4
+        },
+        {
+          "key": "as_of",
+          "label": "기준일",
+          "data_type": "date",
+          "required": true,
+          "sort_order": 5
+        },
+        {
+          "key": "preference",
+          "label": "특혜 원산지",
+          "data_type": "enum",
+          "enum_options": [
+            "해당 없음",
+            "특혜 적용",
+            "특혜 미적용"
+          ],
+          "required": true,
+          "help": "USMCA · 한미 FTA 의 원산지 기준을 채웠는지. 「해당 없음」 은 특혜가 없는 나라거나 특혜가 세율을 바꾸지 않는 품목.",
+          "sort_order": 6
+        },
+        {
+          "key": "metal_case",
+          "label": "금속 중량 비중",
+          "data_type": "enum",
+          "enum_options": [
+            "구분 없음",
+            "15% 이상",
+            "15% 미만"
+          ],
+          "required": true,
+          "help": "2026-04-06 부터 금속 중량이 15% 이상이면 전체 가액에 금속 관세가 붙는다.",
+          "sort_order": 7
+        },
+        {
+          "key": "total_rate_pct",
+          "label": "합계 세율(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "help": "금속 함량에 따라 달라져 하나로 정해지지 않으면 비운다 — 산식은 설명에.",
+          "sort_order": 8
+        },
+        {
+          "key": "ieepa_part_pct",
+          "label": "그중 IEEPA 관세(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "help": "연방대법원 판결로 2026-02-24 에 끝난 몫.",
+          "sort_order": 9
+        },
+        {
+          "key": "total_excl_ieepa_pct",
+          "label": "IEEPA 뺀 합계(%)",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 10
+        },
+        {
+          "key": "separate_ad_note",
+          "label": "따로 붙는 반덤핑",
+          "data_type": "text",
+          "sort_order": 11
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 12
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 13
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 14
+        }
+      ]
+    },
+    {
+      "slug": "recall",
+      "label": "리콜",
+      "nav_group_slug": "mfg_fact",
+      "icon": "TriangleAlert",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 23,
+      "description": "정부 기관이 공고한 리콜. 안전 문제만 잡히며 품질 전체를 말하지 않는다.",
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "inverse_label": "리콜",
+          "sort_order": 1
+        },
+        {
+          "key": "company_name",
+          "label": "공고의 회사명",
+          "data_type": "text",
+          "sort_order": 2
+        },
+        {
+          "key": "brand_names",
+          "label": "브랜드",
+          "data_type": "text",
+          "sort_order": 3
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "리콜",
+          "sort_order": 4
+        },
+        {
+          "key": "product_name",
+          "label": "제품명",
+          "data_type": "text",
+          "sort_order": 5
+        },
+        {
+          "key": "recall_date",
+          "label": "공고일",
+          "data_type": "date",
+          "sort_order": 6
+        },
+        {
+          "key": "units_us",
+          "label": "대수(미국)",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 7
+        },
+        {
+          "key": "units_other",
+          "label": "대수(그 밖)",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 8
+        },
+        {
+          "key": "count_in_total",
+          "label": "합계에 넣음",
+          "data_type": "bool",
+          "help": "뒤의 공고가 앞의 공고 대수를 포함하거나 같은 제품을 다시 알린 줄은 아니오 — 대수를 더할 때 뺀다.",
+          "sort_order": 9
+        },
+        {
+          "key": "hazard",
+          "label": "위험",
+          "data_type": "text_long",
+          "sort_order": 10
+        },
+        {
+          "key": "incidents",
+          "label": "신고 건수",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 11
+        },
+        {
+          "key": "injuries",
+          "label": "부상 건수",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 12
+        },
+        {
+          "key": "manufactured_in",
+          "label": "제조국",
+          "data_type": "text",
+          "sort_order": 13
+        },
+        {
+          "key": "remedy",
+          "label": "조치",
+          "data_type": "text_long",
+          "sort_order": 14
+        },
+        {
+          "key": "relation",
+          "label": "공고에서의 지위",
+          "data_type": "text",
+          "sort_order": 15
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 16
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 17
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 18
+        }
+      ]
+    },
+    {
+      "slug": "model_count",
+      "label": "모델 수",
+      "nav_group_slug": "mfg_fact",
+      "icon": "Boxes",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 24,
+      "description": "공공 인증 목록에서 센 브랜드 묶음별 모델 수 — 품종이 얼마나 많은지의 대용치. 인증받은 모델만 잡힌다.",
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "inverse_label": "모델 수",
+          "sort_order": 1
+        },
+        {
+          "key": "company_name",
+          "label": "회사명",
+          "data_type": "text",
+          "sort_order": 2
+        },
+        {
+          "key": "brands",
+          "label": "브랜드",
+          "data_type": "text",
+          "sort_order": 3
+        },
+        {
+          "key": "market",
+          "label": "시장",
+          "data_type": "text",
+          "sort_order": 4
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "모델 수",
+          "sort_order": 5
+        },
+        {
+          "key": "product_form",
+          "label": "제품 형태",
+          "data_type": "text",
+          "help": "제품군보다 좁은 구분(냉동고, 히트펌프 실외기).",
+          "sort_order": 6
+        },
+        {
+          "key": "period_end",
+          "label": "기준일",
+          "data_type": "date",
+          "help": "지표의 시간축.",
+          "sort_order": 7
+        },
+        {
+          "key": "model_count",
+          "label": "모델 수",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 8
+        },
+        {
+          "key": "spec_count",
+          "label": "규격 수",
+          "data_type": "number",
+          "decimals": 0,
+          "help": "형태 · 용량 · 전력이 모두 같은 모델을 하나로 센 수. 색상 변형을 따로 올리는 회사와 묶어 올리는 회사를 견줄 때는 모델 수보다 이것이 낫다. 규격이 단순한 건조기 · 식기세척기는 지나치게 묶인다.",
+          "sort_order": 9
+        },
+        {
+          "key": "family_count",
+          "label": "계열 수",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 10
+        },
+        {
+          "key": "capacity_unit",
+          "label": "용량 단위",
+          "data_type": "text",
+          "sort_order": 11
+        },
+        {
+          "key": "capacity_min",
+          "label": "용량 최소",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 12
+        },
+        {
+          "key": "capacity_median",
+          "label": "용량 중앙값",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 13
+        },
+        {
+          "key": "capacity_max",
+          "label": "용량 최대",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 14
+        },
+        {
+          "key": "annual_kwh_median",
+          "label": "연간 전력 중앙값(kWh)",
+          "data_type": "number",
+          "decimals": 1,
+          "sort_order": 15
+        },
+        {
+          "key": "std_cost_mean_usd",
+          "label": "라인업 표준원가 평균(USD)",
+          "data_type": "number",
+          "decimals": 1,
+          "help": "정부 기관의 분해 추정 원가(기준 효율, 냉장고 · 세탁기 2022년 · 룸에어컨 2021년 달러)를 그 회사 규격마다 분류 · 용적으로 이어 구한 값. 그 회사의 실제 원가가 아니라 제품의 크기 · 형태만으로 정해지는 업계 표준 원가이며, 판매량으로 가중하지 않았다.",
+          "sort_order": 16
+        },
+        {
+          "key": "std_cost_median_usd",
+          "label": "라인업 표준원가 중앙값(USD)",
+          "data_type": "number",
+          "decimals": 1,
+          "help": "정부 기관의 분해 추정 원가(기준 효율, 냉장고 · 세탁기 2022년 · 룸에어컨 2021년 달러)를 그 회사 규격마다 분류 · 용적으로 이어 구한 값. 그 회사의 실제 원가가 아니라 제품의 크기 · 형태만으로 정해지는 업계 표준 원가이며, 판매량으로 가중하지 않았다.",
+          "sort_order": 17
+        },
+        {
+          "key": "std_cost_specs",
+          "label": "표준원가를 이은 규격 수",
+          "data_type": "number",
+          "decimals": 0,
+          "help": "분류나 용적이 원가표에 이어지지 않은 규격은 뺐다.",
+          "sort_order": 18
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 19
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 20
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 21
+        }
+      ]
+    },
+    {
+      "slug": "plant_case",
+      "label": "공장 개선 사례",
+      "nav_group_slug": "mfg_fact",
+      "icon": "Factory",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 25,
+      "description": "WEF 등대공장 · 회사 발표에 인쇄된 공장 단위 개선 수치와 나라별 로봇 밀도. 잘된 사례만 공개되므로 평균으로 읽지 않는다.",
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "inverse_label": "공장 개선 사례",
+          "sort_order": 1
+        },
+        {
+          "key": "company_name",
+          "label": "회사명",
+          "data_type": "text",
+          "sort_order": 2
+        },
+        {
+          "key": "site_name",
+          "label": "공장",
+          "data_type": "text",
+          "sort_order": 3
+        },
+        {
+          "key": "country",
+          "label": "국가",
+          "data_type": "object_ref",
+          "ref_type_slug": "country",
+          "inverse_label": "공장 개선 사례",
+          "sort_order": 4
+        },
+        {
+          "key": "city",
+          "label": "도시",
+          "data_type": "text",
+          "sort_order": 5
+        },
+        {
+          "key": "product_category",
+          "label": "제품군",
+          "data_type": "object_ref",
+          "ref_type_slug": "product_category",
+          "inverse_label": "공장 개선 사례",
+          "sort_order": 6
+        },
+        {
+          "key": "case_year",
+          "label": "연도",
+          "data_type": "number",
+          "decimals": 0,
+          "sort_order": 7
+        },
+        {
+          "key": "metric",
+          "label": "항목",
+          "data_type": "enum",
+          "enum_options": [
+            "노동생산성",
+            "제조원가",
+            "가공비",
+            "불량률",
+            "리드타임",
+            "에너지",
+            "생산량",
+            "자동화율",
+            "택트타임",
+            "로봇밀도",
+            "설비효율",
+            "기타"
+          ],
+          "required": true,
+          "sort_order": 8
+        },
+        {
+          "key": "value",
+          "label": "값",
+          "data_type": "number",
+          "decimals": 2,
+          "sort_order": 9
+        },
+        {
+          "key": "unit",
+          "label": "단위",
+          "data_type": "text",
+          "sort_order": 10
+        },
+        {
+          "key": "direction",
+          "label": "방향",
+          "data_type": "enum",
+          "enum_options": [
+            "증가",
+            "감소",
+            "수준"
+          ],
+          "sort_order": 11
+        },
+        {
+          "key": "baseline_note",
+          "label": "견준 기준",
+          "data_type": "text",
+          "sort_order": 12
+        },
+        {
+          "key": "claim_by",
+          "label": "밝힌 곳",
+          "data_type": "enum",
+          "enum_options": [
+            "WEF",
+            "회사",
+            "IFR"
+          ],
+          "sort_order": 13
+        },
+        {
+          "key": "quote",
+          "label": "원문",
+          "data_type": "text",
+          "sort_order": 14
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 15
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 16
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 17
+        }
+      ]
     }
   ],
   "relation_types": [
