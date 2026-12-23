@@ -9,6 +9,7 @@
  * 한 줄 더한다. **코어 화면(`modules` · `shared`)은 확장을 import 하지 않는다.**
  */
 
+import type { LucideIcon } from 'lucide-react'
 import { createElement } from 'react'
 import type { RouteObject } from 'react-router-dom'
 
@@ -18,10 +19,20 @@ import type { NavGroup } from '@/shared/layout/navigation'
 
 import { caegroupExtension } from './caegroup'
 import { jajuverifyExtension } from './jajuverify'
+import { mfgcompareExtension } from './mfgcompare'
 import { sampleExtension } from './sample'
 
 export { ExtensionsProvider, useEnabledExtensions, useExtensionsReload } from './EnabledProvider'
 export { ExtensionGate } from './ExtensionGate'
+
+/** 객체 화면의 머리에 다는 링크 — 그 객체를 확장의 화면에서 연다. */
+export interface ObjectLink {
+  /** 어느 타입의 객체에 다는가. */
+  typeSlug: string
+  label: string
+  icon: LucideIcon
+  to: (objectId: string) => string
+}
 
 export interface ExtensionDef {
   /** 백엔드의 이름과 같다(EXTENSIONS 에 적는 값). */
@@ -38,12 +49,15 @@ export interface ExtensionDef {
   nav: NavGroup[]
   /** AppShell 아래 라우트. 경로는 `ext/<이름>/…` 로 시작한다 — 코어 경로와 안 겹치게. */
   routes: RouteObject[]
+  /** 객체 화면에서 이 확장으로 가는 링크 — 확장이 꺼지면 함께 사라진다. */
+  objectLinks?: ObjectLink[]
 }
 
 const REGISTRY: Record<string, ExtensionDef> = {
   [sampleExtension.name]: sampleExtension,
   [caegroupExtension.name]: caegroupExtension,
   [jajuverifyExtension.name]: jajuverifyExtension,
+  [mfgcompareExtension.name]: mfgcompareExtension,
 }
 
 /** 켜져 있는데 화면 쪽 짝이 없는 이름 — 서버 화면이 말한다. */
@@ -57,6 +71,16 @@ export function enabledExtensions(enabled: readonly string[] = ENABLED_EXTENSION
 
 export function extensionNavGroups(enabled?: readonly string[]): NavGroup[] {
   return enabledExtensions(enabled).flatMap((ext) => ext.nav)
+}
+
+/** 이 타입의 객체 화면에 달 링크 — 코어 화면은 확장을 모른 채 여기에 묻는다. */
+export function extensionObjectLinks(
+  typeSlug: string,
+  enabled?: readonly string[],
+): ObjectLink[] {
+  return enabledExtensions(enabled)
+    .flatMap((ext) => ext.objectLinks ?? [])
+    .filter((link) => link.typeSlug === typeSlug)
 }
 
 /**

@@ -8,6 +8,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Bell, BellOff, EyeOff, Pencil, Trash2, Waypoints } from 'lucide-react'
 
+import { extensionObjectLinks, useEnabledExtensions } from '@/extensions'
 import { ObjectActions } from '@/modules/actions/ObjectActions'
 import { AttachmentList } from '@/modules/files/AttachmentList'
 import { flowHint, flowRefusal } from '@/modules/flows/api'
@@ -69,6 +70,7 @@ export default function ObjectProfilePage() {
 function ObjectProfile() {
   const { typeSlug = '', objectId = '' } = useParams()
   const navigate = useNavigate()
+  const enabled = useEnabledExtensions()
   /**
    * 관련 객체 · 롤업 · BOM 전개의 **기준일**(ADR 0039, 빈 글자 = 오늘)과 「지난 · 예정 관계 포함」 —
    * 상세 한 화면이 같은 날을 쓴다(롤업이 다른 날의 트리를 모으면 관련 객체 · 전개와 수가 어긋난다).
@@ -290,6 +292,15 @@ function ObjectProfile() {
         back={{ to: `/o/${typeSlug}`, label: profile.data.type_label }}
         actions={
           <div className="flex gap-2">
+            {/* 이 타입을 다루는 확장의 화면 — 켜진 확장이 낸 것만. */}
+            {extensionObjectLinks(row.type_slug, enabled).map((link) => (
+              <Button key={link.label} asChild size="sm">
+                <Link to={link.to(row.id)}>
+                  <link.icon className="mr-1 size-4" />
+                  {link.label}
+                </Link>
+              </Button>
+            ))}
             {/* **관계 목록은 한 단계만 보여 준다.** 그 너머는 그래프에서 — 누구나.
                 원 표의 객체(부서 등)에서도 출발한다. */}
             <Button asChild size="sm" variant="outline">

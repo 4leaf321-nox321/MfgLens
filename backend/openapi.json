@@ -33420,6 +33420,108 @@
         ]
       }
     },
+    "/api/ext/mfgcompare/benchmarks": {
+      "get": {
+        "tags": [
+          "ext:mfgcompare"
+        ],
+        "summary": "Benchmarks",
+        "description": "비교 과제의 목록 — 질문 · 제품군 · 양편의 비교 대상.",
+        "operationId": "benchmarks_api_ext_mfgcompare_benchmarks_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MfgCasesOut"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "x-sp-scope": [
+          "read"
+        ]
+      }
+    },
+    "/api/ext/mfgcompare/benchmarks/{benchmark_id}": {
+      "get": {
+        "tags": [
+          "ext:mfgcompare"
+        ],
+        "summary": "Benchmark",
+        "description": "비교 과제 하나의 양편 — 1층 결과 · 2층 효율 · 3층 가격 · 공장 원가 구성.\n\n기준 연도를 비우면 실적이 있는 가장 최근 회계연도다. 값마다 근거(`evidence`)의 열쇠가\n붙고, 그 기록은 `records` 에 있다. 빈 값에는 까닭(`missing`)이 붙는다.",
+        "operationId": "benchmark_api_ext_mfgcompare_benchmarks__benchmark_id__get",
+        "parameters": [
+          {
+            "name": "benchmark_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Benchmark Id"
+            }
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 2100,
+                  "minimum": 1990
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "기준 연도",
+              "title": "Year"
+            },
+            "description": "기준 연도"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MfgCompareOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "x-sp-scope": [
+          "read"
+        ]
+      }
+    },
     "/api/ext/sample/ping": {
       "get": {
         "tags": [
@@ -58258,6 +58360,1407 @@
         "additionalProperties": false,
         "type": "object",
         "title": "MetricSpec"
+      },
+      "MfgCaseOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "question": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question"
+          },
+          "products": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Products"
+          },
+          "year_from": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year From"
+          },
+          "year_to": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year To"
+          },
+          "progress": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Progress"
+          },
+          "a": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "A"
+          },
+          "b": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "B"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "question",
+          "products",
+          "year_from",
+          "year_to",
+          "progress",
+          "a",
+          "b"
+        ],
+        "title": "MfgCaseOut",
+        "description": "목록의 비교 과제 하나."
+      },
+      "MfgCasesOut": {
+        "properties": {
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "missing_types": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing Types"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/MfgCaseOut"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ready",
+          "missing_types",
+          "items"
+        ],
+        "title": "MfgCasesOut"
+      },
+      "MfgCompanyOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "short": {
+            "type": "string",
+            "title": "Short"
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B"
+            ],
+            "title": "Side"
+          },
+          "direct": {
+            "type": "boolean",
+            "title": "Direct"
+          },
+          "efficiency": {
+            "$ref": "#/components/schemas/MfgEfficiencyOut"
+          },
+          "profile": {
+            "$ref": "#/components/schemas/MfgProfileOut"
+          },
+          "cost_mix": {
+            "items": {
+              "$ref": "#/components/schemas/MfgCostMixOut"
+            },
+            "type": "array",
+            "title": "Cost Mix"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "short",
+          "side",
+          "direct",
+          "efficiency",
+          "profile",
+          "cost_mix"
+        ],
+        "title": "MfgCompanyOut",
+        "description": "비교 대상이 속한 기업 하나 — 연결 전체의 값."
+      },
+      "MfgCompareOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "question": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question"
+          },
+          "caveat": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Caveat"
+          },
+          "progress": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Progress"
+          },
+          "products": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Products"
+          },
+          "years": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Years"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "notices": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Notices"
+          },
+          "notes": {
+            "additionalProperties": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "type": "object",
+            "title": "Notes"
+          },
+          "highlights": {
+            "items": {
+              "$ref": "#/components/schemas/MfgHighlightOut"
+            },
+            "type": "array",
+            "title": "Highlights"
+          },
+          "parties": {
+            "items": {
+              "$ref": "#/components/schemas/MfgPartyOut"
+            },
+            "type": "array",
+            "title": "Parties"
+          },
+          "companies": {
+            "items": {
+              "$ref": "#/components/schemas/MfgCompanyOut"
+            },
+            "type": "array",
+            "title": "Companies"
+          },
+          "exports": {
+            "$ref": "#/components/schemas/MfgExportsOut"
+          },
+          "tariffs": {
+            "$ref": "#/components/schemas/MfgTariffsOut"
+          },
+          "plants": {
+            "items": {
+              "$ref": "#/components/schemas/MfgPlantOut"
+            },
+            "type": "array",
+            "title": "Plants"
+          },
+          "records": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/MfgRecordOut"
+            },
+            "type": "object",
+            "title": "Records"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "question",
+          "caveat",
+          "progress",
+          "products",
+          "years",
+          "year",
+          "notices",
+          "notes",
+          "highlights",
+          "parties",
+          "companies",
+          "exports",
+          "tariffs",
+          "plants",
+          "records"
+        ],
+        "title": "MfgCompareOut"
+      },
+      "MfgCostMixOut": {
+        "properties": {
+          "basis": {
+            "type": "string",
+            "title": "Basis"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Label"
+          },
+          "parts": {
+            "items": {
+              "$ref": "#/components/schemas/MfgCostPartOut"
+            },
+            "type": "array",
+            "title": "Parts"
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing"
+          },
+          "evidence": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "basis",
+          "label",
+          "parts"
+        ],
+        "title": "MfgCostMixOut"
+      },
+      "MfgCostPartOut": {
+        "properties": {
+          "item": {
+            "type": "string",
+            "title": "Item"
+          },
+          "share": {
+            "type": "number",
+            "title": "Share"
+          },
+          "evidence": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item",
+          "share"
+        ],
+        "title": "MfgCostPartOut"
+      },
+      "MfgEfficiencyOut": {
+        "properties": {
+          "status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status"
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing"
+          },
+          "labour_share": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "per_ppe": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "per_head": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "value_ratio": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "missing",
+          "labour_share",
+          "per_ppe",
+          "per_head",
+          "value_ratio"
+        ],
+        "title": "MfgEfficiencyOut"
+      },
+      "MfgExportCountryOut": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "side": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side"
+          },
+          "per_kg": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "per_unit": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "value_usd_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value Usd M"
+          },
+          "growth": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Growth"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "label",
+          "side",
+          "per_kg",
+          "per_unit"
+        ],
+        "title": "MfgExportCountryOut"
+      },
+      "MfgExportOut": {
+        "properties": {
+          "hs_code": {
+            "type": "string",
+            "title": "Hs Code"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "product": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Product"
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/MfgExportCountryOut"
+            },
+            "type": "array",
+            "title": "Countries"
+          }
+        },
+        "type": "object",
+        "required": [
+          "hs_code",
+          "label",
+          "product",
+          "countries"
+        ],
+        "title": "MfgExportOut"
+      },
+      "MfgExportsOut": {
+        "properties": {
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year"
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "unit"
+            ],
+            "title": "Unit"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/MfgExportOut"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "year",
+          "unit",
+          "items"
+        ],
+        "title": "MfgExportsOut"
+      },
+      "MfgFigureOut": {
+        "properties": {
+          "value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "before": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Before"
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing"
+          },
+          "evidence": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence"
+          }
+        },
+        "type": "object",
+        "title": "MfgFigureOut",
+        "description": "값 하나. `value` 가 비면 `missing` 이 까닭을 말한다."
+      },
+      "MfgHighlightOut": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "enum": [
+              "margin",
+              "labour",
+              "price",
+              "plant"
+            ],
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit"
+          },
+          "digits": {
+            "type": "integer",
+            "title": "Digits"
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          },
+          "a": {
+            "$ref": "#/components/schemas/MfgSpanOut"
+          },
+          "b": {
+            "$ref": "#/components/schemas/MfgSpanOut"
+          }
+        },
+        "type": "object",
+        "required": [
+          "key",
+          "label",
+          "unit",
+          "digits",
+          "detail",
+          "a",
+          "b"
+        ],
+        "title": "MfgHighlightOut",
+        "description": "맨 위의 요약 하나."
+      },
+      "MfgMarginOut": {
+        "properties": {
+          "scope": {
+            "type": "string",
+            "enum": [
+              "own",
+              "bundle",
+              "part"
+            ],
+            "title": "Scope"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "figure": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "revenue_won": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Revenue Won"
+          }
+        },
+        "type": "object",
+        "required": [
+          "scope",
+          "label",
+          "figure"
+        ],
+        "title": "MfgMarginOut",
+        "description": "영업이익률 하나 — 어느 단위의 것인지(`scope`)를 늘 함께 준다."
+      },
+      "MfgOutputOut": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "item": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Item"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "utilization": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "capacity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capacity"
+          },
+          "output": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Output"
+          },
+          "sales": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sales"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "year",
+          "unit",
+          "utilization"
+        ],
+        "title": "MfgOutputOut",
+        "description": "제품 하나의 생산 — 가동률은 인쇄된 값이 먼저이고, 없으면 생산실적 ÷ 생산능력."
+      },
+      "MfgPartyOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "type_slug": {
+            "type": "string",
+            "title": "Type Slug"
+          },
+          "short": {
+            "type": "string",
+            "title": "Short"
+          },
+          "alias": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Alias"
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B"
+            ],
+            "title": "Side"
+          },
+          "role": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Role"
+          },
+          "company_id": {
+            "type": "string",
+            "title": "Company Id"
+          },
+          "margins": {
+            "items": {
+              "$ref": "#/components/schemas/MfgMarginOut"
+            },
+            "type": "array",
+            "title": "Margins"
+          },
+          "quarters": {
+            "items": {
+              "$ref": "#/components/schemas/MfgQuarterOut"
+            },
+            "type": "array",
+            "title": "Quarters"
+          },
+          "quarters_of": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quarters Of"
+          },
+          "outputs": {
+            "items": {
+              "$ref": "#/components/schemas/MfgOutputOut"
+            },
+            "type": "array",
+            "title": "Outputs"
+          },
+          "outputs_missing": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Outputs Missing"
+          },
+          "efficiency": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MfgEfficiencyOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "type_slug",
+          "short",
+          "alias",
+          "side",
+          "role",
+          "company_id",
+          "margins",
+          "quarters",
+          "quarters_of",
+          "outputs",
+          "outputs_missing",
+          "efficiency"
+        ],
+        "title": "MfgPartyOut",
+        "description": "비교 대상 하나 — 기업 또는 사업부문."
+      },
+      "MfgPlantOut": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "company": {
+            "type": "string",
+            "title": "Company"
+          },
+          "side": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          },
+          "product": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Product"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "nonmaterial": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "material": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Material"
+          },
+          "service": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Service"
+          },
+          "labor": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Labor"
+          },
+          "depreciation": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Depreciation"
+          },
+          "other": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Other"
+          },
+          "margin": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Margin"
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Currency"
+          },
+          "unit_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit Cost"
+          },
+          "unit_nonmaterial": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit Nonmaterial"
+          },
+          "units_per_head": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Units Per Head"
+          },
+          "employees": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Employees"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/MfgPlantYearOut"
+            },
+            "type": "array",
+            "title": "History"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "company",
+          "side",
+          "country",
+          "product",
+          "year",
+          "nonmaterial",
+          "history"
+        ],
+        "title": "MfgPlantOut",
+        "description": "공장(생산법인) 하나 — 비중은 영업비용에 대한 %."
+      },
+      "MfgPlantYearOut": {
+        "properties": {
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "nonmaterial": {
+            "type": "number",
+            "title": "Nonmaterial"
+          }
+        },
+        "type": "object",
+        "required": [
+          "year",
+          "nonmaterial"
+        ],
+        "title": "MfgPlantYearOut"
+      },
+      "MfgProfileOut": {
+        "properties": {
+          "cogs": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "sga": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "rnd": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "profit": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "inventory_days": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          },
+          "capex_ratio": {
+            "$ref": "#/components/schemas/MfgFigureOut"
+          }
+        },
+        "type": "object",
+        "required": [
+          "cogs",
+          "sga",
+          "rnd",
+          "profit",
+          "inventory_days",
+          "capex_ratio"
+        ],
+        "title": "MfgProfileOut",
+        "description": "연결 손익의 모양 — 앞의 넷은 매출 100 에 대한 몫이다."
+      },
+      "MfgQuarterOut": {
+        "properties": {
+          "quarter": {
+            "type": "string",
+            "title": "Quarter"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "evidence": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Evidence"
+          }
+        },
+        "type": "object",
+        "required": [
+          "quarter"
+        ],
+        "title": "MfgQuarterOut"
+      },
+      "MfgRecordOut": {
+        "properties": {
+          "type_slug": {
+            "type": "string",
+            "title": "Type Slug"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          },
+          "where": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Where"
+          },
+          "basis": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Basis"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "type_slug",
+          "label"
+        ],
+        "title": "MfgRecordOut",
+        "description": "값의 근거가 된 기록 하나."
+      },
+      "MfgSpanOut": {
+        "properties": {
+          "low": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Low"
+          },
+          "high": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "High"
+          },
+          "known": {
+            "type": "integer",
+            "title": "Known",
+            "default": 0
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "default": 0
+          },
+          "names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Names"
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing"
+          }
+        },
+        "type": "object",
+        "title": "MfgSpanOut",
+        "description": "한 편의 값의 폭 — 값이 있는 대상만."
+      },
+      "MfgTariffOriginOut": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "side": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side"
+          },
+          "rates": {
+            "items": {
+              "$ref": "#/components/schemas/MfgFigureOut"
+            },
+            "type": "array",
+            "title": "Rates"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "label",
+          "side",
+          "rates"
+        ],
+        "title": "MfgTariffOriginOut"
+      },
+      "MfgTariffsOut": {
+        "properties": {
+          "as_of": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          },
+          "rule": {
+            "type": "string",
+            "title": "Rule"
+          },
+          "products": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Products"
+          },
+          "origins": {
+            "items": {
+              "$ref": "#/components/schemas/MfgTariffOriginOut"
+            },
+            "type": "array",
+            "title": "Origins"
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of",
+          "rule",
+          "products",
+          "origins"
+        ],
+        "title": "MfgTariffsOut"
       },
       "MoveFieldOut": {
         "properties": {

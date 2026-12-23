@@ -2917,6 +2917,7 @@
     {
       "segment": null,
       "product_category": "home_appliance",
+      "disclosed_item": "가전 전체 (家用电器)",
       "fiscal_year": 2025,
       "period_kind": "연간",
       "period_end": "2025-12-31",
@@ -2936,6 +2937,7 @@
     {
       "segment": null,
       "product_category": "home_appliance",
+      "disclosed_item": "가전 전체 (家用电器)",
       "fiscal_year": 2024,
       "period_kind": "연간",
       "period_end": "2024-12-31",

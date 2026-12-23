@@ -1001,6 +1001,13 @@
           "sort_order": 22
         },
         {
+          "key": "disclosed_item",
+          "label": "공시 품목",
+          "data_type": "text",
+          "help": "문서가 적은 품목 이름 — 제품군과 범위가 다를 때만 적는다(예: 제품군 「TV」 인데 문서는 「TV, 모니터 등」).",
+          "sort_order": 24
+        },
+        {
           "key": "volume_unit",
           "label": "수량 단위",
           "data_type": "enum",

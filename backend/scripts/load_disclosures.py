@@ -796,6 +796,7 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
                 "company": ckey,
                 "segment": seg,
                 "product_category": product,
+                "disclosed_item": one.get("disclosed_item"),
                 "volume_unit": one.get("volume_unit") or "기타",
                 **_fact(one, first_doc),
                 **{

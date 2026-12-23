@@ -3,7 +3,13 @@
  */
 import { describe, expect, it } from 'vitest'
 
-import { enabledExtensions, extensionNavGroups, extensionRoutes, missingExtensions } from '.'
+import {
+  enabledExtensions,
+  extensionNavGroups,
+  extensionObjectLinks,
+  extensionRoutes,
+  missingExtensions,
+} from '.'
 
 describe('extensions', () => {
   it('켜지 않으면 메뉴가 없다', () => {
@@ -56,6 +62,21 @@ describe('extensions', () => {
       expect(paths).toContain(`ext/jajuverify/meetings/${kind}`)
       expect(paths).toContain(`ext/jajuverify/meetings/${kind}/:meetingId`)
     }
+  })
+
+  it('mfgcompare 는 「제조 경쟁력」 그룹을 내고, 비교 과제의 객체 화면에 링크를 단다', () => {
+    const groups = extensionNavGroups(['mfgcompare'])
+    expect(groups.map((g) => g.title)).toEqual(['제조 경쟁력'])
+    expect(groups[0].items.map((i) => [i.label, i.to])).toEqual([
+      ['경쟁력 비교', '/ext/mfgcompare'],
+    ])
+    const [link, ...others] = extensionObjectLinks('benchmark', ['mfgcompare'])
+    expect(others).toEqual([])
+    expect(link.to('b-1')).toBe('/ext/mfgcompare/b-1')
+    expect(extensionRoutes().map((r) => r.path)).toContain('ext/mfgcompare/:benchmarkId')
+    // 다른 타입의 화면에는 없고, 확장이 꺼지면 비교 과제의 화면에서도 사라진다.
+    expect(extensionObjectLinks('company', ['mfgcompare'])).toEqual([])
+    expect(extensionObjectLinks('benchmark', [])).toEqual([])
   })
 
   it('화면 쪽 짝이 없는 이름은 따로 알린다', () => {

@@ -800,6 +800,7 @@
     {
       "segment": null,
       "product_category": "tv",
+      "disclosed_item": "디스플레이 제품 전체 (显示产品)",
       "fiscal_year": 2025,
       "period_kind": "연간",
       "period_end": "2025-12-31",
@@ -819,6 +820,7 @@
     {
       "segment": null,
       "product_category": "tv",
+      "disclosed_item": "디스플레이 제품 전체 (显示产品)",
       "fiscal_year": 2024,
       "period_kind": "연간",
       "period_end": "2024-12-31",
@@ -839,6 +841,7 @@
     {
       "segment": "hisense_visual_smart_display",
       "product_category": "tv",
+      "disclosed_item": "스마트 디스플레이 단말 (레이저 TV · 상업용 제외)",
       "fiscal_year": 2024,
       "period_kind": "반기",
       "period_end": "2024-06-30",
