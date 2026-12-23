@@ -153,16 +153,16 @@ def test_관계기업은_그룹의_법인으로_세지_않는다() -> None:
     friend = world.entity("friend", world.korea, MAKES, consolidation="관계기업")
     for one in (shop, friend):
         world.money(one, 2025, revenue=100.0)
-    (one,) = network.overview(world).companies
-    assert (one.entities, one.sites, one.partners, one.producing) == (3, 1, 1, 2)
-    assert (one.countries, one.with_revenue, one.with_assets) == (2, 1, 0)
-    assert (one.short, one.home, one.scope, one.listed) == (
+    (seen,) = network.overview(world).companies
+    assert (seen.entities, seen.sites, seen.partners, seen.producing) == (3, 1, 1, 2)
+    assert (seen.countries, seen.with_revenue, seen.with_assets) == (2, 1, 0)
+    assert (seen.short, seen.home, seen.scope, seen.listed) == (
         "국내전자",
         "KR",
         D.WHOLE_LIST,
         3,
     )
-    assert [(at.code, at.count) for at in one.top] == [("KR", 1), ("VN", 1)]
+    assert [(at.code, at.count) for at in seen.top] == [("KR", 1), ("VN", 1)]
 
 
 def test_전체_목록을_실은_회사가_먼저_온다() -> None:
