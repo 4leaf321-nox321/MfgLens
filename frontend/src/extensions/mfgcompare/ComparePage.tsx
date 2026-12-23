@@ -105,7 +105,7 @@ export default function ComparePage() {
         <PageHeader
           title={data?.label ?? '경쟁력 비교'}
           description={data?.question}
-          back={{ to: '/ext/mfgcompare', label: '경쟁력 비교' }}
+          back={{ to: '/ext/mfgcompare/benchmarks', label: '경쟁력 비교' }}
           actions={
             data && (
               <>

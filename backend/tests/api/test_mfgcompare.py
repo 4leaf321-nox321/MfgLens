@@ -1,8 +1,8 @@
-"""확장 `mfgcompare` — 비교 과제를 여는 API.
+"""확장 `mfgcompare` — 비교 과제를 여는 API 와 법인 지도의 API.
 
-셈은 `tests/unit/test_mfgcompare.py` 가 본다. 여기서는 **진짜 정의와 진짜 객체**로 연결을
-본다: 켜야 보인다 · 누구나 읽는다 · 없는 과제와 없는 해를 말한다 · 가려진 값은 「미공시」 가
-아니라 「열람 제한」 이다.
+셈은 `tests/unit/test_mfgcompare.py` · `test_mfgnetwork.py` 가 본다. 여기서는 **진짜 정의와
+진짜 객체**로 연결을 본다: 켜야 보인다 · 누구나 읽는다 · 없는 과제와 없는 해를 말한다 ·
+가려진 값은 「미공시」 가 아니라 「열람 제한」 이다.
 """
 
 from __future__ import annotations
@@ -37,6 +37,7 @@ from tests.api.conftest import Signed
 from tests.api.test_ontology import _make_object
 
 BASE = "/api/ext/mfgcompare/benchmarks"
+NETWORK = "/api/ext/mfgcompare/network"
 ONTOLOGY = Path(D.__file__).parents[4] / "ontology" / f"{DEFAULT_APP_SLUG}-ontology.json"
 
 
@@ -152,7 +153,7 @@ def _fill(one: Study) -> Study:
     one.put(
         D.COMPANY, "rival", "경쟁가전 (RIVAL)", hq_country=ids["CN"], reporting_currency="CNY"
     )
-    one.put(D.COMPANY, "local", "국내전자", hq_country=ids["KR"])
+    one.put(D.COMPANY, "local", "국내전자", hq_country=ids["KR"], reporting_currency="KRW")
     made = [ids["refrigerator"]]
     one.put(D.SEGMENT, "da", "DA 사업부 (생활가전)", company=ids["local"], products=made)
     one.put(D.SEGMENT, "vdda", "VD / 가전", company=ids["local"], products=made)
@@ -347,3 +348,137 @@ def test_켜_둔_동안에는_타입의_이름을_못_바꾼다(
     assert any("mfgcompare" in one for one in tried())
     _toggle(client, admin, False)
     assert not any("mfgcompare" in one for one in tried())
+
+
+# --- 법인 지도 ----------------------------------------------------------------
+
+
+@pytest.fixture
+def abroad(study: Study) -> Study:
+    """국내전자의 하노이 생산법인 하나 — 매출 2조원, 문서 하나."""
+    ids = study.ids
+    study.put(D.COUNTRY, "VN", "베트남", region="동남아")
+    study.put(
+        D.CITY, "hanoi", "하노이", country=ids["VN"], latitude=21.0278, longitude=105.8342
+    )
+    study.put(
+        D.DISCLOSURE,
+        "filing",
+        "국내전자 사업보고서",
+        company=ids["local"],
+        doc_kind="사업보고서",
+        fiscal_year=2025,
+        source_url="https://example.com/filing",
+    )
+    study.put(
+        D.ENTITY,
+        "plant",
+        "국내전자 베트남",
+        group_company=ids["local"],
+        country=ids["VN"],
+        place=ids["hanoi"],
+        place_basis="주소",
+        entity_role=[D.MAKING, "판매"],
+        products=[ids["refrigerator"]],
+        unit_kind=D.LEGAL,
+        consolidation="종속기업",
+        established_on="2008-03-25",
+    )
+    study.put(
+        D.ENTITY_FACTS,
+        "plant-2025",
+        entity=ids["plant"],
+        fiscal_year=2025,
+        period_kind=D.ANNUAL,
+        period_end="2025-12-31",
+        currency="KRW",
+        revenue=2_000_000.0,
+        total_assets=900_000.0,
+        value_basis="공시 원문",
+        source=ids["filing"],
+        source_page="p.12",
+    )
+    return study
+
+
+def _entities(client: TestClient, who: Signed, study: Study, *keys: str) -> dict[str, Any]:
+    asked = "&".join(f"company={study.ids[key]}" for key in keys)
+    got = client.get(f"{NETWORK}/entities?{asked}", headers=who.headers)
+    assert got.status_code == 200, got.text
+    return dict(got.json())
+
+
+def test_법인_지도도_켜고_로그인해야_보인다(client: TestClient, admin: Signed) -> None:
+    assert client.get(NETWORK).status_code == 401
+    _toggle(client, admin, False)
+    assert client.get(NETWORK, headers=admin.headers).status_code == 404
+
+
+def test_법인_지도는_없는_타입의_이름을_말한다(client: TestClient, member: Signed) -> None:
+    body = client.get(NETWORK, headers=member.headers).json()
+    assert (body["ready"], body["missing_types"]) == (False, ["기업", "법인", "국가"])
+    assert body["companies"] == []
+
+
+def test_법인이_있는_기업만_개요에_선다(
+    client: TestClient, member: Signed, abroad: Study
+) -> None:
+    body = client.get(NETWORK, headers=member.headers).json()
+    (one,) = body["companies"]
+    assert (one["short"], one["home"], one["entities"]) == ("국내전자", "KR", 1)
+    assert one["top"] == [{"code": "VN", "count": 1}]
+    assert [at["code"] for at in body["countries"]] == ["VN"]
+    assert {at["label"] for at in body["products"]} == {"생활가전", "냉장고"}
+    assert body["notes"]
+
+
+def test_법인마다_위치와_금액과_근거(
+    client: TestClient, member: Signed, abroad: Study
+) -> None:
+    body = _entities(client, member, abroad, "local", "rival")
+    (one,) = body["entities"]
+    assert (one["label"], one["country"], one["since"]) == ("국내전자 베트남", "VN", 2008)
+    assert (one["year"], one["revenue"], one["assets"], one["net"]) == (
+        2025,
+        20_000.0,
+        9_000.0,
+        None,
+    )
+    assert body["cities"][one["city"]]["label"] == "하노이"
+    assert (body["papers"][one["paper"]]["url"], one["page"]) == (
+        "https://example.com/filing",
+        "p.12",
+    )
+    assert body["hidden"] == []
+
+
+def test_가려진_금액은_미공시와_구별해_말한다(
+    client: TestClient, admin: Signed, member: Signed, abroad: Study
+) -> None:
+    _restrict(client, admin, type_slug=D.ENTITY_FACTS, kind="field", key="revenue")
+    body = _entities(client, member, abroad, "local")
+    assert (body["entities"][0]["revenue"], body["hidden"]) == (None, ["revenue"])
+    assert body["entities"][0]["assets"] == 9_000.0
+    seen = _entities(client, admin, abroad, "local")
+    assert (seen["entities"][0]["revenue"], seen["hidden"]) == (20_000.0, [])
+
+
+def test_볼_수_없는_기업의_법인은_주지_않는다(
+    client: TestClient, admin: Signed, member: Signed, abroad: Study
+) -> None:
+    _restrict(
+        client,
+        admin,
+        type_slug=D.COMPANY,
+        kind="row",
+        key="reporting_currency",
+        values=["KRW"],
+    )
+    assert client.get(NETWORK, headers=member.headers).json()["companies"] == []
+    got = client.get(
+        f"{NETWORK}/entities?company={abroad.ids['local']}", headers=member.headers
+    )
+    assert got.status_code == 404
+    assert got.json()["error"]["code"] == code("MFGCOMPARE", 4)
+    # 어느 기업을 볼지 말하지 않으면 거절한다 — 말없이 전부를 주지 않는다.
+    assert client.get(f"{NETWORK}/entities", headers=admin.headers).status_code == 422

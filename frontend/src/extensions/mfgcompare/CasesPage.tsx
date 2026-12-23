@@ -36,7 +36,7 @@ function CaseCard({ one }: { one: Case }) {
       <div className="space-y-1">
         <h2 className="font-medium">
           {/* 카드 전체가 닿는 자리다 — 링크는 하나만 두어 화면 읽기 프로그램이 두 번 읽지 않게. */}
-          <Link to={`/ext/mfgcompare/${one.id}`} className="after:absolute after:inset-0">
+          <Link to={`/ext/mfgcompare/benchmarks/${one.id}`} className="after:absolute after:inset-0">
             {one.label}
           </Link>
         </h2>

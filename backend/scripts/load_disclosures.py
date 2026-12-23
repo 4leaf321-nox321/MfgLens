@@ -16,6 +16,7 @@ import argparse
 import json
 import re
 import sys
+import zlib
 from pathlib import Path
 from typing import Any
 
@@ -86,6 +87,35 @@ COUNTRIES = {
     "KY": ("케이맨제도", "기타"),
     "VG": ("영국령 버진아일랜드", "기타"),
     "BM": ("버뮤다", "기타"),
+    "PA": ("파나마", "중남미"),
+    "CO": ("콜롬비아", "중남미"),
+    "CL": ("칠레", "중남미"),
+    "PE": ("페루", "중남미"),
+    "VE": ("베네수엘라", "중남미"),
+    "GT": ("과테말라", "중남미"),
+    "HN": ("온두라스", "중남미"),
+    "PR": ("푸에르토리코", "중남미"),
+    "PT": ("포르투갈", "유럽"),
+    "LV": ("라트비아", "유럽"),
+    "EE": ("에스토니아", "유럽"),
+    "LT": ("리투아니아", "유럽"),
+    "LU": ("룩셈부르크", "유럽"),
+    "GR": ("그리스", "유럽"),
+    "BG": ("불가리아", "유럽"),
+    "KZ": ("카자흐스탄", "기타"),
+    "AZ": ("아제르바이잔", "기타"),
+    "UZ": ("우즈베키스탄", "기타"),
+    "BS": ("바하마", "기타"),
+    "WS": ("사모아", "기타"),
+    "JO": ("요르단", "중동 · 아프리카"),
+    "TN": ("튀니지", "중동 · 아프리카"),
+    "KE": ("케냐", "중동 · 아프리카"),
+    "MU": ("모리셔스", "중동 · 아프리카"),
+    "AO": ("앙골라", "중동 · 아프리카"),
+    "LA": ("라오스", "동남아"),
+    "NP": ("네팔", "서남아"),
+    "LK": ("스리랑카", "서남아"),
+    "MO": ("마카오", "중국"),
 }
 BASIS_CODE = {"매출원가 구성": "cogs", "성격별 비용(전체)": "nature"}
 ITEM_CODE = {
@@ -116,6 +146,8 @@ FACT = (
 
 
 DECIMALS = {
+    "latitude": 4,
+    "longitude": 4,
     "avg_per_usd": 4,
     "end_per_usd": 4,
     "share_ratio": 4,
@@ -432,6 +464,7 @@ def read_stats(bundle: Bundle, data: dict[str, Any], customs: set[str]) -> None:
 
 
 REFERENCE = {
+    "city": ("country", "name_en", "latitude", "longitude"),
     "unit_cost": (
         "product_category",
         "row_kind",
@@ -609,6 +642,40 @@ def read_reference(bundle: Bundle, data: dict[str, Any]) -> None:
         )
 
 
+ENTITY_VALUES = (
+    "total_assets",
+    "total_liabilities",
+    "revenue",
+    "operating_profit",
+    "net_income",
+)
+
+
+def _add_entity_financials(
+    bundle: Bundle, one: dict[str, Any], fin: dict[str, Any] | None, first_doc: str | None
+) -> None:
+    """법인 하나의 한 해 재무. 값의 출처가 법인 목록과 다른 문서면 그 문서를 적는다."""
+    if not fin or all(fin.get(name) is None for name in ENTITY_VALUES):
+        return
+    fy = fin["fiscal_year"]
+    bundle.add(
+        "entity_financials",
+        {
+            "key": f"{one['key']}-{fy}",
+            "label": f"{one['label']} {fy}",
+            "entity": one["key"],
+            "fiscal_year": fy,
+            "period_kind": "연간",
+            "currency": fin.get("currency"),
+            "source": one.get("financials_source") or one.get("source") or first_doc,
+            "source_page": one.get("financials_page") or one.get("source_page"),
+            "value_basis": "공시 원문",
+            "note": _note(fin),
+            **{name: fin.get(name) for name in ENTITY_VALUES},
+        },
+    )
+
+
 def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
     company = data["company"]
     ckey, cname = company["key"], company["label"]
@@ -632,6 +699,9 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
                     "reporting_currency",
                     "accounting_standard",
                     "ir_url",
+                    "entity_scope",
+                    "entity_total",
+                    "entity_scope_note",
                 )
             },
             "description": data.get("notes"),
@@ -797,6 +867,7 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
                 "segment": seg,
                 "product_category": product,
                 "disclosed_item": one.get("disclosed_item"),
+                "entity": one.get("entity"),
                 "volume_unit": one.get("volume_unit") or "기타",
                 **_fact(one, first_doc),
                 **{
@@ -856,6 +927,10 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
                         "main_business",
                         "products",
                         "consolidation",
+                        "established_on",
+                        "address",
+                        "place",
+                        "place_basis",
                     )
                 },
                 "unit_kind": one.get("unit_kind") or "법인",
@@ -886,31 +961,29 @@ def read_company(bundle: Bundle, data: dict[str, Any]) -> None:
                     "evidence": evidence[:200] or None,
                 },
             )
-        fin = one.get("financials")
-        if fin and any(
-            fin.get(k) is not None
-            for k in ("total_assets", "total_liabilities", "revenue", "net_income")
-        ):
-            fy = fin.get("fiscal_year")
-            bundle.add(
-                "entity_financials",
-                {
-                    "key": f"{one['key']}-{fy}",
-                    "label": f"{one['label']} {fy}",
-                    "entity": one["key"],
-                    "fiscal_year": fy,
-                    "period_kind": "연간",
-                    "currency": fin.get("currency"),
-                    "source": one.get("source") or first_doc,
-                    "source_page": one.get("source_page"),
-                    "value_basis": "공시 원문",
-                    "note": _note(fin),
-                    **{
-                        k: fin.get(k)
-                        for k in ("total_assets", "total_liabilities", "revenue", "net_income")
-                    },
-                },
-            )
+        for fin in (one.get("financials"), *(one.get("financials_more") or [])):
+            _add_entity_financials(bundle, one, fin, first_doc)
+
+    for one in data.get("entity_changes", []):
+        year, coming = one["year"], one["direction"] == "편입"
+        mark = f"{zlib.crc32(one['name'].encode()):08x}"
+        bundle.add(
+            "entity_change",
+            {
+                "key": f"{ckey}-{year}-{'in' if coming else 'out'}-{mark}",
+                "label": f"{one['name']} {year} {one['direction']}"[:200],
+                "company": ckey,
+                "change_year": year,
+                "period_end": f"{year}-12-31",
+                "direction": one["direction"],
+                "change_kind": one.get("kind"),
+                "entity_name": one["name"],
+                "entity": one.get("entity"),
+                "region": one.get("region"),
+                "source": one.get("source") or first_doc,
+                "source_page": one.get("source_page"),
+            },
+        )
 
     for one in data.get("supplies", []):
         for end, label in (("from", "from_label"), ("to", "to_label")):
@@ -1110,11 +1183,13 @@ def read_efficiency(bundle: Bundle, folder: Path) -> None:
 
 ORDER = (
     "country",
+    "city",
     "product_category",
     "company",
     "segment",
     "disclosure",
     "entity",
+    "entity_change",
     "benchmark",
     "fx_rate",
     "market_stat",
@@ -1125,7 +1200,7 @@ ORDER = (
     "production",
     "cost_breakdown",
     "efficiency",
-    *REFERENCE,
+    *(kind for kind in REFERENCE if kind != "city"),
 )
 LINK_ORDER = ("product_category", "segment", "company", "entity", "benchmark")
 

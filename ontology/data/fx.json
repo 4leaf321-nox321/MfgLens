@@ -107,6 +107,294 @@
       "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
       "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
       "note": "Avg: Federal Reserve G.5A Foreign Exchange Rates (Annual), release of 2026-01-05 (average of daily noon buying rates). Year-end: Federal Reserve H.10 historical daily series, 31-DEC-2025 (https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm). Source quotes USD per EUR (avg 1.1306, year-end 1.1736); converted to EUR per USD by taking the reciprocal, rounded to 6 decimals."
+    },
+    {
+      "currency": "INR",
+      "rate_year": 2024,
+      "avg_per_usd": 83.6566,
+      "end_per_usd": 85.55,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "INR",
+      "rate_year": 2025,
+      "avg_per_usd": 87.1468,
+      "end_per_usd": 89.84,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "MXN",
+      "rate_year": 2024,
+      "avg_per_usd": 18.3062,
+      "end_per_usd": 20.8557,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_mx.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "MXN",
+      "rate_year": 2025,
+      "avg_per_usd": 19.2052,
+      "end_per_usd": 18.0057,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_mx.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "BRL",
+      "rate_year": 2024,
+      "avg_per_usd": 5.3872,
+      "end_per_usd": 6.184,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_bz.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "BRL",
+      "rate_year": 2025,
+      "avg_per_usd": 5.5891,
+      "end_per_usd": 5.477,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_bz.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "THB",
+      "rate_year": 2024,
+      "avg_per_usd": 35.2845,
+      "end_per_usd": 34.32,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_th.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "THB",
+      "rate_year": 2025,
+      "avg_per_usd": 32.8619,
+      "end_per_usd": 31.49,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_th.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "SGD",
+      "rate_year": 2024,
+      "avg_per_usd": 1.3363,
+      "end_per_usd": 1.3662,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_si.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "SGD",
+      "rate_year": 2025,
+      "avg_per_usd": 1.3065,
+      "end_per_usd": 1.2859,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_si.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "MYR",
+      "rate_year": 2024,
+      "avg_per_usd": 4.5747,
+      "end_per_usd": 4.4695,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ma.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "MYR",
+      "rate_year": 2025,
+      "avg_per_usd": 4.2809,
+      "end_per_usd": 4.056,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ma.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "CAD",
+      "rate_year": 2024,
+      "avg_per_usd": 1.3699,
+      "end_per_usd": 1.44,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "CAD",
+      "rate_year": 2025,
+      "avg_per_usd": 1.3973,
+      "end_per_usd": 1.3712,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "ZAR",
+      "rate_year": 2024,
+      "avg_per_usd": 18.3346,
+      "end_per_usd": 18.8792,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_sf.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024."
+    },
+    {
+      "currency": "ZAR",
+      "rate_year": 2025,
+      "avg_per_usd": 17.8782,
+      "end_per_usd": 16.5496,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_sf.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025."
+    },
+    {
+      "currency": "AUD",
+      "rate_year": 2024,
+      "avg_per_usd": 1.5158,
+      "end_per_usd": 1.6168,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024. 원문은 1단위당 달러라 뒤집었다(계산)."
+    },
+    {
+      "currency": "AUD",
+      "rate_year": 2025,
+      "avg_per_usd": 1.5504,
+      "end_per_usd": 1.4995,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025. 원문은 1단위당 달러라 뒤집었다(계산)."
+    },
+    {
+      "currency": "GBP",
+      "rate_year": 2024,
+      "avg_per_usd": 0.7824,
+      "end_per_usd": 0.7987,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2024. 원문은 1단위당 달러라 뒤집었다(계산)."
+    },
+    {
+      "currency": "GBP",
+      "rate_year": 2025,
+      "avg_per_usd": 0.758,
+      "end_per_usd": 0.7437,
+      "rate_source": "https://www.federalreserve.gov/releases/g5a/current/",
+      "end_rate_source": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+      "note": "Avg: Federal Reserve G.5A annual average (release 2026-01-05). Year-end: Federal Reserve H.10, 31-DEC-2025. 원문은 1단위당 달러라 뒤집었다(계산)."
+    },
+    {
+      "currency": "CZK",
+      "rate_year": 2024,
+      "avg_per_usd": 23.2168,
+      "end_per_usd": 23.538,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "CZK",
+      "rate_year": 2025,
+      "avg_per_usd": 21.882,
+      "end_per_usd": 20.101,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
+    },
+    {
+      "currency": "HUF",
+      "rate_year": 2024,
+      "avg_per_usd": 365.6908,
+      "end_per_usd": 395.32,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "HUF",
+      "rate_year": 2025,
+      "avg_per_usd": 353.14,
+      "end_per_usd": 327.22,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
+    },
+    {
+      "currency": "RUB",
+      "rate_year": 2024,
+      "avg_per_usd": 92.5524,
+      "end_per_usd": 108.0,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "RUB",
+      "rate_year": 2025,
+      "avg_per_usd": 83.6525,
+      "end_per_usd": 81.996,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
+    },
+    {
+      "currency": "PHP",
+      "rate_year": 2024,
+      "avg_per_usd": 57.2907,
+      "end_per_usd": 58.025,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "PHP",
+      "rate_year": 2025,
+      "avg_per_usd": 57.5051,
+      "end_per_usd": 58.911,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
+    },
+    {
+      "currency": "SAR",
+      "rate_year": 2024,
+      "avg_per_usd": 3.75,
+      "end_per_usd": 3.75,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "SAR",
+      "rate_year": 2025,
+      "avg_per_usd": 3.75,
+      "end_per_usd": 3.75,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
+    },
+    {
+      "currency": "VND",
+      "rate_year": 2024,
+      "avg_per_usd": 24164.8858,
+      "end_per_usd": 25480.0,
+      "rate_source": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: World Bank PA.NUS.FCRF (updated 2026-12-16). Year-end: US Treasury Reporting Rates of Exchange, 2024-12-31."
+    },
+    {
+      "currency": "VND",
+      "rate_year": 2025,
+      "avg_per_usd": 25998.9,
+      "end_per_usd": 26295.0,
+      "rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "end_rate_source": "https://fiscaldata.treasury.gov/datasets/treasury-reporting-rates-exchange/",
+      "note": "Avg: 2025년 연평균이 세계은행에 아직 없어 미 재무부 분기 말 환율 다섯 개(25,480 · 25,565 · 26,118 · 26,425 · 26,295)로 어림했다(계산). Year-end: US Treasury Reporting Rates of Exchange, 2025-12-31."
     }
   ],
   "gaps": []

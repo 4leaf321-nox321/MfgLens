@@ -77,7 +77,23 @@
             "TWD",
             "HKD",
             "JPY",
-            "EUR"
+            "EUR",
+            "INR",
+            "VND",
+            "MXN",
+            "BRL",
+            "CZK",
+            "THB",
+            "SGD",
+            "MYR",
+            "AUD",
+            "GBP",
+            "HUF",
+            "RUB",
+            "CAD",
+            "ZAR",
+            "PHP",
+            "SAR"
           ],
           "section": "기간",
           "sort_order": 4,
@@ -277,6 +293,34 @@
           "label": "공시 · IR 주소",
           "data_type": "url",
           "sort_order": 9
+        },
+        {
+          "key": "entity_scope",
+          "label": "법인 수록 범위",
+          "data_type": "enum",
+          "enum_options": [
+            "전체 목록",
+            "주요 자회사만",
+            "일부만"
+          ],
+          "section": "법인 자료",
+          "sort_order": 20,
+          "help": "전체 목록 = 공시의 종속기업 목록 전부를 옮겼다. 주요 자회사만 = 문서가 주요 법인만 싣는다. 법인 수를 회사끼리 견줄 때 먼저 본다."
+        },
+        {
+          "key": "entity_total",
+          "label": "공시된 종속기업 수",
+          "data_type": "number",
+          "decimals": 0,
+          "section": "법인 자료",
+          "sort_order": 21
+        },
+        {
+          "key": "entity_scope_note",
+          "label": "수록 범위 설명",
+          "data_type": "text_long",
+          "section": "법인 자료",
+          "sort_order": 22
         }
       ]
     },
@@ -435,7 +479,8 @@
           "key": "established_on",
           "label": "설립일",
           "data_type": "date",
-          "sort_order": 9
+          "sort_order": 9,
+          "help": "월까지만 공시된 곳은 그달 1일로 적었다. 인수한 법인은 그룹에 들어온 해가 아니라 회사가 세워진 해다."
         },
         {
           "key": "listed",
@@ -467,6 +512,37 @@
           ],
           "sort_order": 12,
           "help": "이 줄의 존재를 뒷받침하는 가장 강한 출처. 공시 = 거래소 · 감독기관 제출 문서, 회사 보고서 = 지속가능경영보고서 등, 회사 홈페이지 = 회사 · 계열사 공식 사이트. 공공 통계 = 통계청 · 세관 · 국제기구의 공개 통계."
+        },
+        {
+          "key": "address",
+          "label": "주소",
+          "data_type": "text",
+          "section": "위치",
+          "sort_order": 13,
+          "help": "공시에 적힌 그대로. 대부분 등기 주소라 공장의 자리와 다를 수 있다."
+        },
+        {
+          "key": "place",
+          "label": "지도 위치",
+          "data_type": "object_ref",
+          "ref_type_slug": "city",
+          "inverse_label": "이곳의 법인",
+          "sort_order": 14,
+          "section": "위치"
+        },
+        {
+          "key": "place_basis",
+          "label": "위치의 근거",
+          "data_type": "enum",
+          "enum_options": [
+            "주소",
+            "생산지",
+            "이름",
+            "가까운 도시"
+          ],
+          "section": "위치",
+          "sort_order": 15,
+          "help": "주소 = 공시된 주소의 도시. 생산지 = 문서가 공장이 있다고 적은 곳. 이름 = 법인 이름에 든 지명. 가까운 도시 = 주소의 곳이 도시 목록에 없어 가장 가까운 도시에 놓은 것."
         }
       ]
     },
@@ -837,6 +913,13 @@
           "label": "당기순이익",
           "data_type": "number",
           "unit": "백만",
+          "sort_order": 34
+        },
+        {
+          "key": "operating_profit",
+          "label": "영업이익",
+          "data_type": "number",
+          "unit": "백만",
           "sort_order": 33
         }
       ]
@@ -1062,6 +1145,15 @@
           "decimals": 1,
           "sort_order": 35,
           "help": "전년 대비. 공시가 변동률로만 줄 때."
+        },
+        {
+          "key": "entity",
+          "label": "공장 · 법인",
+          "data_type": "object_ref",
+          "ref_type_slug": "entity",
+          "inverse_label": "생산 수량",
+          "sort_order": 25,
+          "help": "값이 있으면 그 공장 하나의 수치다. 회사 전체의 제품별 줄과 더하지 않는다."
         }
       ]
     },
@@ -1171,7 +1263,23 @@
             "TWD",
             "HKD",
             "JPY",
-            "EUR"
+            "EUR",
+            "INR",
+            "VND",
+            "MXN",
+            "BRL",
+            "CZK",
+            "THB",
+            "SGD",
+            "MYR",
+            "AUD",
+            "GBP",
+            "HUF",
+            "RUB",
+            "CAD",
+            "ZAR",
+            "PHP",
+            "SAR"
           ],
           "sort_order": 1
         },
@@ -2869,6 +2977,168 @@
           "label": "출처 위치",
           "data_type": "text",
           "sort_order": 38
+        }
+      ]
+    },
+    {
+      "slug": "city",
+      "label": "도시",
+      "description": "법인 · 사업장을 지도에 놓는 기준점. 좌표는 도시의 중심이라 건물의 위치가 아니다. 식별자는 GeoNames 번호(`gn-<번호>`)다.",
+      "nav_group_slug": "mfg_ref",
+      "icon": "MapPin",
+      "kind_class": "reference",
+      "key_policy": "required",
+      "sort_order": 5,
+      "properties": [
+        {
+          "key": "country",
+          "label": "국가",
+          "data_type": "object_ref",
+          "ref_type_slug": "country",
+          "inverse_label": "도시",
+          "sort_order": 1,
+          "required": true
+        },
+        {
+          "key": "name_en",
+          "label": "영문 이름",
+          "data_type": "text",
+          "sort_order": 2
+        },
+        {
+          "key": "latitude",
+          "label": "위도",
+          "data_type": "number",
+          "decimals": 4,
+          "min_value": -90,
+          "max_value": 90,
+          "sort_order": 3
+        },
+        {
+          "key": "longitude",
+          "label": "경도",
+          "data_type": "number",
+          "decimals": 4,
+          "min_value": -180,
+          "max_value": 180,
+          "sort_order": 4
+        },
+        {
+          "key": "source_name",
+          "label": "출처",
+          "data_type": "text",
+          "sort_order": 10
+        },
+        {
+          "key": "source_url",
+          "label": "출처 주소",
+          "data_type": "url",
+          "sort_order": 11
+        },
+        {
+          "key": "source_locator",
+          "label": "출처 위치",
+          "data_type": "text",
+          "sort_order": 12
+        }
+      ]
+    },
+    {
+      "slug": "entity_change",
+      "label": "법인 변동",
+      "description": "연결대상에 들어오거나 빠진 법인 한 줄 — 회사가 공시한 변동 표를 옮긴 것이다. 표를 공시하지 않는 회사는 줄이 없다(혼하이 · 중국 기업).",
+      "nav_group_slug": "mfg_fact",
+      "icon": "GitBranch",
+      "usage": "log",
+      "key_policy": "optional",
+      "sort_order": 8,
+      "properties": [
+        {
+          "key": "company",
+          "label": "기업",
+          "data_type": "object_ref",
+          "ref_type_slug": "company",
+          "inverse_label": "법인 변동",
+          "sort_order": 1,
+          "required": true
+        },
+        {
+          "key": "change_year",
+          "label": "연도",
+          "data_type": "number",
+          "required": true,
+          "decimals": 0,
+          "min_value": 1990,
+          "max_value": 2100,
+          "sort_order": 2
+        },
+        {
+          "key": "period_end",
+          "label": "기간 종료일",
+          "data_type": "date",
+          "sort_order": 3
+        },
+        {
+          "key": "direction",
+          "label": "구분",
+          "data_type": "enum",
+          "required": true,
+          "enum_options": [
+            "편입",
+            "제외"
+          ],
+          "sort_order": 4,
+          "help": "편입 = 그해 연결대상에 새로 들어온 법인, 제외 = 빠진 법인."
+        },
+        {
+          "key": "change_kind",
+          "label": "사유",
+          "data_type": "enum",
+          "enum_options": [
+            "설립",
+            "인수 · 지분 취득",
+            "청산",
+            "매각",
+            "합병",
+            "사유 미기재"
+          ],
+          "sort_order": 5,
+          "help": "공시에 적힌 사유. 삼성전자의 2023 · 2024년 표처럼 사유 없이 이름만 있는 해는 「사유 미기재」."
+        },
+        {
+          "key": "entity_name",
+          "label": "공시의 법인명",
+          "data_type": "text",
+          "sort_order": 6
+        },
+        {
+          "key": "entity",
+          "label": "법인",
+          "data_type": "object_ref",
+          "ref_type_slug": "entity",
+          "inverse_label": "연결 변동",
+          "sort_order": 7
+        },
+        {
+          "key": "region",
+          "label": "공시의 지역 구분",
+          "data_type": "text",
+          "sort_order": 8
+        },
+        {
+          "key": "source",
+          "label": "출처 문서",
+          "data_type": "object_ref",
+          "ref_type_slug": "disclosure",
+          "section": "출처",
+          "sort_order": 10
+        },
+        {
+          "key": "source_page",
+          "label": "출처 위치",
+          "data_type": "text",
+          "section": "출처",
+          "sort_order": 11
         }
       ]
     }

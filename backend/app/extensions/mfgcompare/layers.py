@@ -67,6 +67,35 @@ def quarter_of(end: date) -> str:
     return f"{end.year}Q{(end.month - 1) // 3 + 1}"
 
 
+Cells = dict[tuple[str, str], list[Row]]
+
+
+def tariff_cells(rows: Iterable[Row]) -> tuple[str | None, list[str], Cells]:
+    """가장 최근 기준일의 합계 관세율 — (기준일, 제품의 차례, (원산지, 제품)마다의 기록)."""
+    known = [
+        one
+        for one in rows
+        if one.number("total_rate_pct") is not None
+        and one.text("preference") != D.NO_PREFERENCE
+        and one.text("metal_case") != D.LOW_METAL
+    ]
+    latest = max((day for one in known if (day := one.text("as_of"))), default=None)
+    cells: Cells = defaultdict(list)
+    order: dict[str, str] = {}
+    for one in known:
+        origin, product = one.text("origin"), one.ref("product_category")
+        if one.text("as_of") == latest and origin and product:
+            cells[(origin, product)].append(one)
+            order.setdefault(product, one.text("hs_code") or "")
+    return latest, sorted(order, key=lambda one: order[one]), cells
+
+
+def tariff_rate(rows: Iterable[Row]) -> float | None:
+    """한 원산지 · 한 제품의 관세율 — HS 코드마다의 합계를 단순 평균한다."""
+    rates = [value for one in rows if (value := one.number("total_rate_pct")) is not None]
+    return round(sum(rates) / len(rates), 4) if rates else None
+
+
 @dataclass(frozen=True)
 class Party:
     """비교 대상 하나 — 기업 자신이거나 그 기업의 사업부문."""
@@ -185,7 +214,8 @@ class Layers:
         self._outputs = [
             one
             for one in reader.rows(D.OUTPUT, company=owners)
-            if one.text("period_kind") == D.ANNUAL
+            # 공장 하나의 줄은 뺀다 — 회사 전체의 제품별 줄과 두 번 세게 된다.
+            if one.text("period_kind") == D.ANNUAL and one.ref("entity") is None
         ]
         self._efficiency: dict[tuple[str, str | None, int], Row] = {}
         for one in reader.rows(D.EFFICIENCY, company=owners):
@@ -594,22 +624,9 @@ class Layers:
 
     def tariffs(self) -> MfgTariffsOut:
         """미국의 원산지별 합계 관세율 — 기준 연도와 무관하게 가장 최근 기준일의 것."""
-        rows = [
-            one
-            for one in self._reader.rows(D.TARIFF, product_category=self._scope.inside)
-            if one.number("total_rate_pct") is not None
-            and one.text("preference") != D.NO_PREFERENCE
-            and one.text("metal_case") != D.LOW_METAL
-        ]
-        latest = max((day for one in rows if (day := one.text("as_of"))), default=None)
-        cells: dict[tuple[str, str], list[Row]] = defaultdict(list)
-        order: dict[str, str] = {}
-        for one in rows:
-            origin, product = one.text("origin"), one.ref("product_category")
-            if one.text("as_of") == latest and origin and product:
-                cells[(origin, product)].append(one)
-                order.setdefault(product, one.text("hs_code") or "")
-        products = sorted(order, key=lambda one: order[one])
+        latest, products, cells = tariff_cells(
+            self._reader.rows(D.TARIFF, product_category=self._scope.inside)
+        )
         by_code = {one.key: one for one in self._countries.values()}
         origins = []
         for origin in {code for code, _ in cells}:
@@ -631,10 +648,10 @@ class Layers:
         )
 
     def _rate(self, rows: Sequence[Row]) -> MfgFigureOut:
-        rates = [value for one in rows if (value := one.number("total_rate_pct")) is not None]
+        rate = tariff_rate(rows)
         return MfgFigureOut(
-            value=round(sum(rates) / len(rates), 4) if rates else None,
-            missing=None if rates else "이 원산지의 관세율 기록 없음",
+            value=rate,
+            missing=None if rate is not None else "이 원산지의 관세율 기록 없음",
             evidence=self.records.use(*rows),
         )
 

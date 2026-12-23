@@ -33522,6 +33522,95 @@
         ]
       }
     },
+    "/api/ext/mfgcompare/network": {
+      "get": {
+        "tags": [
+          "ext:mfgcompare"
+        ],
+        "summary": "Network Overview",
+        "description": "법인 지도의 바탕 — 회사마다의 법인 수 · 수록 범위와, 나라별 임금 · 전기요금 · 관세.",
+        "operationId": "network_overview_api_ext_mfgcompare_network_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MfgNetworkOut"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "x-sp-scope": [
+          "read"
+        ]
+      }
+    },
+    "/api/ext/mfgcompare/network/entities": {
+      "get": {
+        "tags": [
+          "ext:mfgcompare"
+        ],
+        "summary": "Network Entities",
+        "description": "고른 기업의 법인 · 사업장 — 위치 · 역할 · 제품 · 금액(억원) · 수량과 연결 범위의 변동.\n\n볼 수 없는 기업은 빠진다. 하나도 볼 수 없으면 없다고 답한다.",
+        "operationId": "network_entities_api_ext_mfgcompare_network_entities_get",
+        "parameters": [
+          {
+            "name": "company",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "minItems": 1,
+              "maxItems": 30,
+              "description": "기업의 id",
+              "title": "Company"
+            },
+            "description": "기업의 id"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MfgEntitiesOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "x-sp-scope": [
+          "read"
+        ]
+      }
+    },
     "/api/ext/sample/ping": {
       "get": {
         "tags": [
@@ -58481,6 +58570,41 @@
         ],
         "title": "MfgCasesOut"
       },
+      "MfgCityOut": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          },
+          "lat": {
+            "type": "number",
+            "title": "Lat"
+          },
+          "lon": {
+            "type": "number",
+            "title": "Lon"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "country",
+          "lat",
+          "lon"
+        ],
+        "title": "MfgCityOut"
+      },
       "MfgCompanyOut": {
         "properties": {
           "id": {
@@ -58796,6 +58920,343 @@
         ],
         "title": "MfgEfficiencyOut"
       },
+      "MfgEntitiesOut": {
+        "properties": {
+          "entities": {
+            "items": {
+              "$ref": "#/components/schemas/MfgEntityOut"
+            },
+            "type": "array",
+            "title": "Entities"
+          },
+          "cities": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/MfgCityOut"
+            },
+            "type": "object",
+            "title": "Cities"
+          },
+          "changes": {
+            "items": {
+              "$ref": "#/components/schemas/MfgEntityChangeOut"
+            },
+            "type": "array",
+            "title": "Changes"
+          },
+          "papers": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/MfgPaperOut"
+            },
+            "type": "object",
+            "title": "Papers"
+          },
+          "hidden": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "revenue",
+                "assets",
+                "net"
+              ]
+            },
+            "type": "array",
+            "title": "Hidden"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entities",
+          "cities",
+          "changes",
+          "papers",
+          "hidden"
+        ],
+        "title": "MfgEntitiesOut"
+      },
+      "MfgEntityChangeOut": {
+        "properties": {
+          "company": {
+            "type": "string",
+            "title": "Company"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "direction": {
+            "type": "string",
+            "title": "Direction"
+          },
+          "kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Kind"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "entity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entity"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Region"
+          },
+          "paper": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paper"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "company",
+          "year",
+          "direction",
+          "kind",
+          "name"
+        ],
+        "title": "MfgEntityChangeOut"
+      },
+      "MfgEntityOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "company": {
+            "type": "string",
+            "title": "Company"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "tie": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tie"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          },
+          "city": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "City"
+          },
+          "basis": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Basis"
+          },
+          "roles": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Roles"
+          },
+          "products": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Products"
+          },
+          "since": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Since"
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year"
+          },
+          "revenue": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Revenue"
+          },
+          "before": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Before"
+          },
+          "assets": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assets"
+          },
+          "net": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net"
+          },
+          "made": {
+            "items": {
+              "$ref": "#/components/schemas/MfgMadeOut"
+            },
+            "type": "array",
+            "title": "Made"
+          },
+          "paper": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paper"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "company",
+          "label",
+          "roles",
+          "products"
+        ],
+        "title": "MfgEntityOut"
+      },
       "MfgExportCountryOut": {
         "properties": {
           "code": {
@@ -59030,6 +59491,68 @@
         "title": "MfgHighlightOut",
         "description": "맨 위의 요약 하나."
       },
+      "MfgMadeOut": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "output",
+              "capacity"
+            ],
+            "title": "Kind"
+          },
+          "product": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Product"
+          },
+          "item": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Item"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "value": {
+            "type": "number",
+            "title": "Value"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "product",
+          "year",
+          "value"
+        ],
+        "title": "MfgMadeOut",
+        "description": "그 공장 하나의 수량 — 천 대."
+      },
       "MfgMarginOut": {
         "properties": {
           "scope": {
@@ -59068,6 +59591,265 @@
         ],
         "title": "MfgMarginOut",
         "description": "영업이익률 하나 — 어느 단위의 것인지(`scope`)를 늘 함께 준다."
+      },
+      "MfgNetworkCompanyOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "short": {
+            "type": "string",
+            "title": "Short"
+          },
+          "home": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Home"
+          },
+          "scope": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scope"
+          },
+          "scope_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scope Note"
+          },
+          "listed": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Listed"
+          },
+          "entities": {
+            "type": "integer",
+            "title": "Entities"
+          },
+          "sites": {
+            "type": "integer",
+            "title": "Sites"
+          },
+          "partners": {
+            "type": "integer",
+            "title": "Partners"
+          },
+          "producing": {
+            "type": "integer",
+            "title": "Producing"
+          },
+          "countries": {
+            "type": "integer",
+            "title": "Countries"
+          },
+          "top": {
+            "items": {
+              "$ref": "#/components/schemas/MfgNetworkPlaceOut"
+            },
+            "type": "array",
+            "title": "Top"
+          },
+          "with_revenue": {
+            "type": "integer",
+            "title": "With Revenue"
+          },
+          "with_assets": {
+            "type": "integer",
+            "title": "With Assets"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "key",
+          "label",
+          "short",
+          "home",
+          "scope",
+          "scope_note",
+          "listed",
+          "entities",
+          "sites",
+          "partners",
+          "producing",
+          "countries",
+          "top",
+          "with_revenue",
+          "with_assets"
+        ],
+        "title": "MfgNetworkCompanyOut",
+        "description": "법인이 등록된 기업 하나 — 개요 표의 한 줄."
+      },
+      "MfgNetworkCountryOut": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "region": {
+            "type": "string",
+            "title": "Region"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "label",
+          "region"
+        ],
+        "title": "MfgNetworkCountryOut"
+      },
+      "MfgNetworkOut": {
+        "properties": {
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "missing_types": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing Types"
+          },
+          "notices": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Notices"
+          },
+          "notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Notes"
+          },
+          "companies": {
+            "items": {
+              "$ref": "#/components/schemas/MfgNetworkCompanyOut"
+            },
+            "type": "array",
+            "title": "Companies"
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/MfgNetworkCountryOut"
+            },
+            "type": "array",
+            "title": "Countries"
+          },
+          "products": {
+            "items": {
+              "$ref": "#/components/schemas/MfgNetworkProductOut"
+            },
+            "type": "array",
+            "title": "Products"
+          },
+          "shades": {
+            "items": {
+              "$ref": "#/components/schemas/MfgShadeOut"
+            },
+            "type": "array",
+            "title": "Shades"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ready",
+          "missing_types"
+        ],
+        "title": "MfgNetworkOut"
+      },
+      "MfgNetworkPlaceOut": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "count"
+        ],
+        "title": "MfgNetworkPlaceOut"
+      },
+      "MfgNetworkProductOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Parent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "key",
+          "label",
+          "parent"
+        ],
+        "title": "MfgNetworkProductOut"
       },
       "MfgOutputOut": {
         "properties": {
@@ -59147,6 +59929,31 @@
         ],
         "title": "MfgOutputOut",
         "description": "제품 하나의 생산 — 가동률은 인쇄된 값이 먼저이고, 없으면 생산실적 ÷ 생산능력."
+      },
+      "MfgPaperOut": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "url"
+        ],
+        "title": "MfgPaperOut"
       },
       "MfgPartyOut": {
         "properties": {
@@ -59621,6 +60428,80 @@
         ],
         "title": "MfgRecordOut",
         "description": "값의 근거가 된 기록 하나."
+      },
+      "MfgShadeOut": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "unit": {
+            "type": "string",
+            "title": "Unit"
+          },
+          "digits": {
+            "type": "integer",
+            "title": "Digits"
+          },
+          "cuts": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array",
+            "title": "Cuts"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "values": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/MfgShadeValueOut"
+            },
+            "type": "object",
+            "title": "Values"
+          }
+        },
+        "type": "object",
+        "required": [
+          "key",
+          "label",
+          "unit",
+          "digits",
+          "cuts",
+          "note",
+          "values"
+        ],
+        "title": "MfgShadeOut",
+        "description": "지도의 배경 하나 — 나라마다 값 하나."
+      },
+      "MfgShadeValueOut": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "title": "Value"
+          },
+          "year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Year"
+          }
+        },
+        "type": "object",
+        "required": [
+          "value"
+        ],
+        "title": "MfgShadeValueOut"
       },
       "MfgSpanOut": {
         "properties": {

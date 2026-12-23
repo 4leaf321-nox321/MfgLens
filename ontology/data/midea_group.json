@@ -13,7 +13,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "CNY",
     "accounting_standard": "중국 기업회계준칙",
-    "ir_url": "http://www.midea.com"
+    "ir_url": "http://www.midea.com",
+    "entity_scope": "주요 자회사만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 주요 자회사 35곳에 상장 문서와 홈페이지에서 확인한 생산 법인 · 사업장을 더했다. 회사는 자회사가 600곳을 넘고 주요 생산기지가 65곳(해외 43곳)이라고 밝혔다."
   },
   "disclosures": [
     {
@@ -2968,6 +2971,195 @@
       "value_basis": "공시값으로 계산",
       "note": "투자설명서 표의 'Robotics & Automation (주석 5: 산업용 로봇·AGV만 포함; 설계능력은 각 설비 능력의 합)' 줄, 단위 thousand units. 인쇄값 중국 본토: 설계능력 30 / 생산량 19 / 가동률 61.7%. 그룹 값 = 중국 본토 + 해외 합산(설계능력 30+30, 생산량 19+19), 가동률 = 생산량÷설계능력 재계산. 인쇄 가동률: 본토 61.7%, 해외 63.4%. 설계능력은 주석 1의 가정(계획된 가동일·시간 기준 만가동)에 따른 값. 2024년 1~4월(연간 아님, 본토 설계능력/생산량/가동률): 10/8/76.5% · 해외 10/6/64.9%. 공장별 값은 인쇄되지 않음.",
       "_round5": true
+    },
+    {
+      "segment": null,
+      "product_category": "air_conditioner",
+      "disclosed_item": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 5000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_th_refrigeration_equipment",
+      "scope_key": "plant-th-chonburi",
+      "scope_label": "촌부리 공장",
+      "source": "midea_group-web-news-th-lighthouse",
+      "source_page": "뉴스 본문",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 「2025년 500만 대 초과」 로 적혀 있다. 2026년까지 600만 대로 늘릴 계획이다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "air_conditioner",
+      "disclosed_item": null,
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 600,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_th_rayong_mbt",
+      "scope_key": "plant-th-rayong",
+      "scope_label": "라용 공장",
+      "source": "midea_group-fy2025-ar",
+      "source_page": "第三节 楼宇科技 p.31",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 상업용 공조 제품이며 「최대 60만 대」 로 적혀 있다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "home_appliance",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1300,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_midb_brazil",
+      "scope_key": "plant-br-pouso-alegre",
+      "scope_label": "포수알레그리 공장",
+      "source": "midea_group-web-br-fabricas",
+      "source_page": "기사 본문 (2026-06-08)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 냉장고와 세탁기 등을 합친 설계 능력이다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "components",
+      "disclosed_item": "에어컨 모터",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 2000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_br_welling_motor",
+      "scope_key": "plant-br-welling",
+      "scope_label": "브라질 모터 공장",
+      "source": "midea_group-fy2025-ar",
+      "source_page": "第三节 工业技术 p.29",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 2026년 반기보고서는 300만 대를 예상한다고 적었다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "air_conditioner",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_shaker_sa",
+      "scope_key": "plant-sa-riyadh",
+      "scope_label": "리야드 공장",
+      "source": "midea_group-web-shaker-intro",
+      "source_page": "Company Intro 본문 · Phase I/II",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. 이론 능력으로 적혀 있다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "components",
+      "disclosed_item": "에어컨 압축기",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 5000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_in_industrial_tech",
+      "scope_key": "plant-in-components",
+      "scope_label": "인도 부품 공장",
+      "source": "midea_group-fy2025-ar",
+      "source_page": "第三节 工业技术 p.29",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 「500만 대 돌파」 로 적혀 있다. 같은 기지의 모터 능력은 2026년 반기보고서에 100만 대 초과로 나온다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "kitchen_appliance",
+      "disclosed_item": "식기세척기",
+      "fiscal_year": 2023,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_eg_dishwasher_teda",
+      "scope_key": "plant-eg-dishwasher",
+      "scope_label": "이집트 식기세척기 공장",
+      "source": "midea_group-web-news-eg-2023",
+      "source_page": "뉴스 본문 1~2단락",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 계획한 최대 능력이다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "components",
+      "disclosed_item": "냉장고 압축기",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 8000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_cn_hefei_ref_compressor",
+      "scope_key": "plant-cn-hefei-compressor",
+      "scope_label": "허페이 압축기 공장",
+      "source": "midea_group-fy2025-ar",
+      "source_page": "第三节 工业技术 p.29",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 새 생산라인 두 개가 더할 능력으로, 앞으로 도달할 값이다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "components",
+      "disclosed_item": "에어컨 모터",
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 20000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "midea_group_site_cn_huaian_motor",
+      "scope_key": "plant-cn-huaian-motor",
+      "scope_label": "화이안 모터 공장",
+      "source": "midea_group-fy2026-h1-hk",
+      "source_page": "工业技术 p.35",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 계획 능력이다.",
+      "raw_unit": "units"
     }
   ],
   "cost_breakdown": [
@@ -3570,7 +3762,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 73% + 间接 7% (합 80%), 非同一控制下企业合并. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_wuhu_refrigeration",
@@ -3597,7 +3791,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 93% + 间接 7%, 非同一控制下企业合并. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_gd_hvac",
@@ -3623,7 +3819,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 90% + 间接 10%, 设立. 楼宇科技 소속 여부는 표에 명시 없음(업종 '空调制造'만 인쇄; serves_segments는 사명 기준 추정 연결). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_hefei_refrigerator",
@@ -3649,7 +3847,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 75% + 间接 25%, 非同一控制下企业合并. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_hubei_refrigerator",
@@ -3675,7 +3875,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成(续) p.246",
       "note": "持股 直接 97% + 间接 3%, 设立. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1805540",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_little_swan",
@@ -3701,7 +3903,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 100%, 设立. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1790923",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_kitchen_appliances",
@@ -3727,7 +3931,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 间接 100%, 设立. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_gmcc_zhejiang",
@@ -3754,7 +3960,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成 p.245",
       "note": "持股 直接 100%, 设立. 'GMCC' 영문 약칭은 자회사 표에 인쇄되지 않음(본문은 '美芝' 브랜드). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1799397",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_gmcc_anhui",
@@ -3781,7 +3989,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成(续) p.246",
       "note": "持股 直接 95% + 间接 5%, 设立. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_tlsc",
@@ -3861,7 +4071,9 @@
       "source_page": "附注六(1)(a) 主要子公司的构成(续) p.246",
       "note": "持股 间接 18% (과반 미만이나 主要子公司로 연결), 非同一控制下企业合并. 영문명 Hiconics는 표에 인쇄되지 않음. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用'). [4차 보강] 2025 연차보고서 p.38: '安庆生产基地于2025年6月正式投产运营'. 2026 반기보고서 p.56: 'the Beijing manufacturing base of Hiconics' 및 'Anqing manufacturing base' 생산능력 점진 확대(인버터·배터리팩). 이 법인에 묶인 사업장이라 별도 사업장 레코드는 만들지 않음. 가전이 아닌 전력·신에너지 설비.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1816670",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_wuhu_meizhi_ac",
@@ -3885,7 +4097,9 @@
       "note": "主要经营地 中国,芜湖市 / 注册地 中国,芜湖市, 持股 直接 87% + 间接 13% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 업종이 '空调制造'로만 인쇄되어 가정용/상업용 구분 불가 → serves_segments 비움. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_chongqing_refrigeration",
@@ -3913,7 +4127,9 @@
       "note": "主要经营地 中国,重庆市 / 注册地 中国,重庆市, 持股 直接 95% + 间接 5% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_shunde_washing_appliances",
@@ -3940,7 +4156,9 @@
       "note": "主要经营地 中国,佛山市 / 注册地 中国,佛山市, 持股 直接 75% + 间接 25% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 업종은 '小家电制造'로만 인쇄(세부 품목 미인쇄; 사명으로 품목을 추정하지 않음). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_shunde_electric_heating",
@@ -3967,7 +4185,9 @@
       "note": "主要经营地 中国,佛山市 / 注册地 中国,佛山市, 持股 间接 100%, 设立. 도시는 표의 主要经营地 인쇄값. 업종은 '小家电制造'로만 인쇄(세부 품목 미인쇄; 사명으로 품목을 추정하지 않음). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_wuhu_kitchen_bath",
@@ -3994,7 +4214,9 @@
       "note": "主要经营地 中国,芜湖市 / 注册地 中国,芜湖市, 持股 直接 90% + 间接 10% (합 100%), 同一控制下企业合并. 도시는 표의 主要经营地 인쇄값. 업종은 '小家电制造'로만 인쇄(세부 품목 미인쇄; 사명으로 품목을 추정하지 않음). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_hefei_hvac",
@@ -4019,7 +4241,9 @@
       "note": "主要经营地 中国,合肥市 / 注册地 中国,合肥市, 持股 直接 99% + 间接 1% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 업종이 '空调制造、销售'로만 인쇄되어 가정용/상업용 구분 불가 → serves_segments 비움. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_guangzhou_hualing",
@@ -4047,7 +4271,9 @@
       "note": "主要经营地 中国,广州市 / 注册地 中国,广州市, 持股 直接 75% + 间接 25% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_wuhu_life_appliances",
@@ -4074,7 +4300,9 @@
       "note": "主要经营地 中国,芜湖市 / 注册地 中国,芜湖市, 持股 直接 100%, 设立. 도시는 표의 主要经营地 인쇄값. 업종은 '小家电制造'로만 인쇄(세부 품목 미인쇄). 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_toshiba_consumer_marketing",
@@ -4129,7 +4357,9 @@
       "note": "主要经营地 中国,上海市 / 注册地 中国,上海市, 持股 直接 90% + 间接 10% (합 100%), 设立. 도시는 표의 主要经营地 인쇄값. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_wandong_medical",
@@ -4156,7 +4386,9 @@
       "note": "主要经营地 中国,北京市 / 注册地 中国,北京市, 持股 直接 45%, 非同一控制下企业合并. 도시는 표의 主要经营地 인쇄값. 附注七 分部信息: 医疗器械产品은 '其他分部'에 포함. 지분 45%이나 主要子公司로 연결. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用').",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1816670",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_clou_electronics",
@@ -4183,7 +4415,9 @@
       "note": "主要经营地 中国,深圳市 / 注册地 中国,深圳市, 持股 直接 23%, 非同一控制下企业合并. 도시는 표의 主要经营地 인쇄값. 附注七 分部信息: 储能·智能电网 등은 '其他分部'에 포함. 지분 23%이나 主要子公司로 연결. 본문(第三节 p.38)에 '科陆电子宜春储能基地年产能已达 12GWh', 인도네시아 저장장치 생산기지 건설 착수(초기 계획 3GWh) 기재. 개별 재무수치 미인쇄(第三节 九、主要控股参股公司分析: '不适用'). [4차 보강] 2026 반기보고서 p.56: 'CLOU Electronics has achieved an annual production capacity of 15 GWh at its Yichun manufacturing base and completed the preliminary preparatory work for its energy storage production base in Indonesia'(2025 연차보고서 p.38은 12GWh). 인도네시아 기지는 준비 단계라 등록하지 않음. 2025 연차보고서 p.242: 宜春市科陆储能技术有限公司 등이 盐城科陆储能技术有限公司 설립(업종 미인쇄).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_th_refrigeration_equipment",
@@ -4210,7 +4444,9 @@
       "note": "홈페이지 뉴스(방문일 2026-02-06) 원문: 'Located in Pinthong Industrial Estate 5, Chonburi Province, Midea Residential Air Conditioner's Thailand factory is the company's largest smart manufacturing base in Southeast Asia, covering over 208,000 square meters with an investment of approximately 5 billion Thai baht … The factory plans to increase its annual production capacity to 6 million units by 2026.' 2025-09-16 뉴스(midea_group-web-news-th-lighthouse): 'its production capacity exceeding 5 million air conditioning units in 2025', 직원의 약 97.8%가 동남아 채용, 현지 협력사 691곳. 연결 구분의 근거: 2025 연차보고서 附注三(1)(a) p.181 (a-18) '本公司于泰国的子公司美的(泰国)制冷设备有限公司 …'(태국 BOI 면세) - 영문 사명과 이 중문 사명의 대응은 사명 직역에 따른 것이며 지분율은 미인쇄. 2025 연차보고서 p.14 '美的空调泰国工厂'(2025-09 WEF 등대공장), ESG 2025 보고서 p.27(12MW 태양광)도 같은 공장을 가리킴. 공장별 생산능력은 production 레코드로 내지 않고 여기에만 기재.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1611110",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_site_th_rayong_mbt",
@@ -4237,7 +4473,9 @@
       "note": "2025 연차보고서 p.31 원문: '2025年，依托本地化运营能力，泰国罗勇工厂实现快速投产，主要面向北美市场提供屋顶机、风管机和燃气炉等暖通产品，年产能可达60万台'. 2026 반기보고서(H주) p.46: 'the Rayong plant in Thailand has achieved stable output … annual production capacity of up to 600,000 units'. Midea 태국 사이트 뉴스(2025-07-18, midea_group-web-th-mbt-rayong): CPGC 공단(라용 니콤파타나) 46라이 부지, 투자 2,260백만 바트, 연 600,000대, VRF 등 생산. 운영 법인명은 어느 문서에도 없음.",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1607017",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_toshiba_ha_mfg_thailand",
@@ -4264,7 +4502,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재)의 그룹회사 목록에 '製造会社' 아이콘으로 표시, 주소 '144/1 Moo 5, Bangkadi Industrial Park, Tivanon Rd., T. Bangkadi, A. Muang, PATHUMTHANI 12000, Thailand'. 생산 품목은 페이지에 없음 - products는 사명(家電製造)과 모회사 사업내용('生活家電などの開発、製造、販売')에 따른 home_appliance. 연결 구분 근거: 2025 연차보고서 附注三(1)(a) p.181 (a-18)에 태국 자회사로 '东芝家用电器制造(泰国)有限公司' 기재(일문·중문 사명 대응은 직역 기준). 지분율 미인쇄. 2024-04 Corporate Profile에도 같은 3개 태국 제조회사가 실림.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1607983",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_thai_toshiba_electric_ind",
@@ -4289,7 +4529,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재)에 '製造会社' 아이콘, 주소 '129/1-5 Tivanon Rd., NONTHABURI 11000, Thailand'. 생산 품목 미기재(products 비움). 투자설명서(2024-08-30 기준) Appendix VI p.VI-35: 'Thai Toshiba Electric Industries Co., Ltd.'가 'Member of our Group'으로, 주요주주 'THAI ELECTRIC INDUSTRIES Co., Ltd.'와 함께 인쇄(추출본에서 지분율 열이 어긋나 값은 옮기지 않음). 2025 연차보고서 附注三(1)(a) p.181 (a-18)에 태국 자회사 '泰国东芝电子工业有限公司' 기재. 지분율은 null.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1608133",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_control_component_th",
@@ -4311,7 +4553,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재)에 '製造会社' 아이콘, 주소 '131/2 Bangkadi Industrial Park, Tivaron Road, Tambol Bangkadi, Amphur Muang, Pathumthani 12000,Thailand'. 생산 품목·지분율·연결 구분은 어느 문서에도 인쇄되지 않아 비움(공시에서 이 법인명을 찾지 못함). 2024-04 Corporate Profile에도 제조회사로 실림.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1607983",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_vn_consumer_electric",
@@ -4366,7 +4610,9 @@
       "note": "그룹 홈페이지 뉴스(2023-04-14) 원문: 'Midea's new factory in Brazil, Midea Industria do Brasil (hereinafter referred to as MIDB) … The new MIDB plant in Pouso Alegre, Minas, has an area of more than 70,000 square meters and an annual production capacity of 1.3 million units … covering refrigerators, washing machines and other household appliances.' Midea 브라질 사이트(2026-06-08): 'Pouso Alegre (MG), inaugurada em 2024', 'capacidade projetada de 1,3 milhão de unidades por ano e emprega mais de 1.600 pessoas', 단지 확장 중(냉장고 생산, EPS 공장, Welling 공장, 물류센터). 연결 구분 근거: 2025 연차보고서 附注四(18) 在建工程 p.201-202에 '巴西MIDB工厂项目'가 연결 건설중인자산으로 인쇄. 지분율 미인쇄.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-3452525",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_site_br_manaus",
@@ -4394,7 +4640,9 @@
       "note": "Midea 브라질 사이트(2026-04-29) 원문: 'A Midea Carrier produz ar-condicionado no Polo Industrial de Manaus, em uma unidade com capacidade superior a 3 milhões de aparelhos por ano e quase 2 mil empregos diretos' / 'além de modelos de janela e micro-ondas'. 같은 사이트(2026-06-08): 'A Midea atua no Brasil pela Midea Carrier, joint venture criada em 2011 (51% Midea Group e 49% Carrier) … três fábricas'. 운영 법인명은 이 페이지들에 없음(2025 연차보고서 p.181은 브라질 자회사로 'Springer Carrier Ltda.'를 세율 주석에만 기재 - 공장과의 연결은 미인쇄). 2023-04 그룹 뉴스: 'one in Manaus, which produces household air conditioners and microwave ovens'.",
       "unit_kind": "사업장",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-3663517",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_br_canoas",
@@ -4418,7 +4666,9 @@
       "note": "그룹 홈페이지 뉴스(2023-04-14) 원문: 'Midea currently has two factories in Brazil, one in Manaus, which produces household air conditioners and microwave ovens, and the other in Canoas, which produces commercial air conditioners.' Midea 브라질 사이트(2026-06-08): 'Onde ficam as fábricas da Midea no Brasil? Em Manaus (AM), Canoas (RS) e Pouso Alegre (MG)'; (2026-04-29) 2026년 마나우스·카노아스 공장에 약 R$ 50백만 투자 예정. 생산능력·법인명 미기재.",
       "unit_kind": "사업장",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-3467467",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_br_welling_motor",
@@ -4499,7 +4749,9 @@
       "note": "그룹 홈페이지 뉴스(2023-03-16) 원문: 'Midea also has another supporting factory in October 6th City, Egypt, which produces water heaters with a localization rate of up to 60%.' 2023년 3월 시점 기술, 생산능력·법인명 미기재.",
       "unit_kind": "사업장",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-353219",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_eg_ref_microwave",
@@ -4557,7 +4809,9 @@
       "note": "Midea 글로벌 사이트 원문: 'Midea Shaker Company is collaboration between Midea Residential Air Conditioners (Midea RAC) and Midea Building Technologies (Midea MBT) with Hussein & Al-Hassan G. Shaker Bros. … a joint venture encompassing local manufacturing and sales' / 'Phase I: Lease and upgrade a factory in the Second Industrial City in southern Riyadh … 3 production lines for RAC … and MBT … factory area will be 20,000m2, with a theoretical annual capacity of 500,000 units per year. The total investment is approximately 100 million SAR' / Phase II: 2027년부터 부지 매입·신축 계획. 지분율·연결 근거: 2025 연차보고서 附注五(2)(a) p.242 'Midea Electrics Netherlands B.V.和HUSSEIN & AL-HASSANG.SHAKER BROS.FOR MODERN TRA于本期设立了Midea Shaker Company，分别持股61%和39%'. 가동 근거: 2025 연차보고서 p.31 '稳步推进沙特合资工厂建设…已完成产线建设', 2026 반기보고서 p.25 'completed the construction and commissioning of the Saudi residential air conditioner factory', p.46 'built and operates joint venture plants in Saudi Arabia and a Algeria'(사우디 공장과 이 법인의 연결은 페이지와 공시를 합쳐 읽은 것).",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-108410",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_site_dz_mbt_jv",
@@ -4666,7 +4920,9 @@
       "note": "MBT 공식 뉴스(2022-10-15) 원문: 'Clivet has such main products including chillers, heat pumps, air handling and purification systems. The company's production and operation area in Feltre exceeds 50,000 square meters with over 700 employees' / 'In 2016 MBT acquired 80% stake in Clivet' (현재 지분율은 미확인이라 share_ratio null). 연결 근거: 2025 연차보고서 p.181 (a-12) '本公司于意大利设立的子公司 Clivet S.P.A', 투자설명서 정의 'Clivet S.P.A, a company incorporated in Italy on 1 March 1988 and acquired by us in 2016'. 2025 연차보고서 p.201 'Clivet工厂项目' 건설중인자산, p.30 Clivet과 ARBONIA Climate를 합쳐 MBT Climate 구성, p.46 Clivet 프로젝트로 유럽 첫 등대공장 추진. Clivet 사이트 연혁: 생산 면적 50,000m2.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-3177120",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_toshiba_home_technology",
@@ -4694,7 +4950,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재) '製造会社' 항목, 주소 '〒959-1393 新潟県加茂市大字後須田2570-1'. 사업 문구 '小型家電・電子部品の製造'는 2024-04 Corporate Profile PDF 인쇄값. 지분율·연결 구분은 이 페이지에 없음(2025 연차보고서는 TLSC의 '部分子公司'라고만 하고 개별 명칭을 싣지 않음) → null.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1860341",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_toshiba_battery",
@@ -4718,7 +4976,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재) '製造会社' 항목, 주소 '〒379-0135 群馬県安中市郷原3000-2'. 사업 문구 '電池・応用製品の製造'는 2024-04 Corporate Profile PDF 인쇄값. 가전 완제품이 아니므로 products는 other. 지분율·연결 구분 미인쇄 → null.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1865290",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_toshiba_ha_mfg_nanhai",
@@ -4745,7 +5005,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재)에 '製造会社' 아이콘, 주소 'Keji West Rd Songxia Ind Park Shishan Town Nanhai District Foshan, 528234 China'. 생산 품목은 페이지에 없음(products는 사명 家電製造에 따름). 연결 근거: 2025 연차보고서 附注三 p.178(高新技术企业 15% 세율 자회사 명단)·p.183(先进制造业企业 增值税 加计抵减 대상 자회사 명단)에 '东芝家用电器制造(南海)有限公司'. 지분율 미인쇄.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_hangzhou_toshiba_ha_tech",
@@ -4767,7 +5029,9 @@
       "note": "東芝ライフスタイル 会社概要(2026-07-01 현재)에 '製造会社' 아이콘, 주소 'A-6 Standard Factory Building,Hangzhou Export Processing Zone of Zhejiang,Hangzhou, P.R.China'. 생산 품목·지분율·연결 구분 미인쇄 → 비움.",
       "unit_kind": "법인",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1808926",
+      "place_basis": "주소"
     },
     {
       "key": "midea_group_site_cn_kuka_shunde",
@@ -4794,7 +5058,9 @@
       "note": "투자설명서(최근실무가능일 2024-08-30 기준) p.207 원문: 'KUKA China has established R&D centers in Shunde and Shanghai and large manufacturing bases in Shunde, Kunshan (in Jiangsu Province) and Shanghai. The manufacturing facilities in Shunde are the largest manufacturing base for robot bodies in South China.' 2025 연차보고서 p.36: 순더의 KUKA 산업용 로봇 스마트 제조공장이 工信部 '2025年5G工厂名录'에 포함(H주 영문판 문구 'KUKA's industrial robot smart manufacturing factory in Shunde'). 가전이 아닌 로봇 사업. 법인명은 연결되어 있지 않음(연차보고서 세율 주석에 库卡机器人(广东)有限公司 명칭만 있음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1811103",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_kuka_kunshan",
@@ -4821,7 +5087,9 @@
       "note": "투자설명서(최근실무가능일 2024-08-30 기준) p.207 원문: 'KUKA China has established R&D centers in Shunde and Shanghai and large manufacturing bases in Shunde, Kunshan (in Jiangsu Province) and Shanghai. The manufacturing facilities in Shunde are the largest manufacturing base for robot bodies in South China.' 2026 반기보고서 p.52: 'in April 2026, the KUKA East China Smart Manufacturing Centre was officially established in Kunshan … set up new production lines for light-duty and flexible robots'(2024년 문서가 이미 쿤산 제조기지를 들고 있어 같은 부지의 증설인지 신설인지는 문서로 구분되지 않음). 법인명 미연결(세율 주석에 库卡工业自动化(昆山)有限公司 명칭만 있음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1785623",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_kuka_shanghai",
@@ -4848,7 +5116,9 @@
       "note": "투자설명서(최근실무가능일 2024-08-30 기준) p.207 원문: 'KUKA China has established R&D centers in Shunde and Shanghai and large manufacturing bases in Shunde, Kunshan (in Jiangsu Province) and Shanghai. The manufacturing facilities in Shunde are the largest manufacturing base for robot bodies in South China.' 법인명 미연결(연차보고서 세율 주석에 库卡机器人制造(上海)有限公司 명칭만 있음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1796236",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_anqing_welling_auto",
@@ -4875,7 +5145,9 @@
       "note": "투자설명서(2024-08-30 기준) p.200 원문: 'we commenced operations at our manufacturing base for electric vehicle components in Anqing, Anhui in 2022.' 그룹 홈페이지 뉴스(2023-01-06, midea_group-web-news-anqing-2023): 1기 가동일을 2023-01-06으로 기재하고 목표 생산능력 'the goal of 1 million electric compressors, 1.2 million EPS steering motors, and 200,000 drive motors per year', 'Anqing + Hefei' 2개 생산기지 - 가동 연도가 두 문서에서 다름(2022 vs 2023-01). 2026 반기보고서 p.37: 'Anqing Welling Automotive'의 신에너지차 핵심부품 스마트공장 언급. 법인명(安徽威灵汽车部件 등)은 세율 주석에 명칭만 있어 연결하지 않음.",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1817993",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_hefei_ref_compressor",
@@ -4902,7 +5174,9 @@
       "note": "2025 연차보고서 p.29 원문: '冰箱压缩机合肥新基地的两条变频生产线实现量产，新增年产能将达800万台'. 법인명 미인쇄(환경정보 공개 명단의 安徽美芝制冷设备有限公司와의 연결은 문서에 없음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1808722",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_huaian_motor",
@@ -4929,7 +5203,9 @@
       "note": "2026 반기보고서 p.35 원문: 'the air conditioner motor production line in Huai'an, Jiangsu was officially put into production, with a planned annual capacity of 20 million units'. 법인명 미인쇄(2025 연차보고서 환경정보 공개 명단·세율 주석에 淮安威灵电机制造有限公司 명칭이 있으나 연결은 명시되지 않음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1797873",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_chongqing_chiller",
@@ -4956,7 +5232,9 @@
       "note": "2026 반기보고서 p.46 원문: 'the Chongqing chiller production base has established the industry's largest single-site production capacity for chiller compressors and complete units … annual production capacity has been increased to 8,000 chiller compressor units, 5,000 complete centrifugal chiller units, 2,000 magnetic levitation chiller units for data centers, 1,000 air-cooled magnetic levitation chiller units for data centers and 20,000 energy storage air-conditioning units.' 이미 등록된 重庆美的制冷设备(가정용 에어컨)와는 다른 사업장. 법인명 미인쇄(환경정보 공개 명단의 重庆美的通用制冷设备有限公司와의 연결은 문서에 없음).",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1814906",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_jingzhou_washer",
@@ -4983,7 +5261,9 @@
       "note": "2025 연차보고서 p.14 원문: '2025年8月，美的洗衣机荆州工厂获得…WRCA的“世界卓越的首个多场景覆盖的智能体工厂”认证'; p.36·p.42에도 같은 공장(KUKA 중국의 智能体 협동 생산, 인형로봇 '美罗' 투입). 등록된 湖北美的电冰箱(징저우, 냉장고)와는 품목이 다름. 법인명 미인쇄(세율 주석에 湖北美的洗衣机有限公司 명칭만 있음), 생산능력 미인쇄.",
       "unit_kind": "사업장",
       "source_grade": "공시",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1805540",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_hefei_washer",
@@ -5010,7 +5290,9 @@
       "note": "ESG 2025 보고서 p.5 원문: 'By the end of March 2026, the Hefei Washing Machine Factory obtained ISO14068-1:2023 carbon neutrality certification, becoming the Group's first carbon-neutral factory'; p.74 'Carbon-Neutral Factory certification (Midea Fabric & Floor Care Division Hefei Washing Machine Factory)'. 법인명 미인쇄(연차보고서 세율 주석·환경정보 명단에 合肥美的洗衣机有限公司 명칭만 있음), 생산능력 미인쇄. PDF 쪽 기준.",
       "unit_kind": "사업장",
       "source_grade": "회사 보고서",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1808722",
+      "place_basis": "생산지"
     },
     {
       "key": "midea_group_site_cn_foshan_winone_elevator",
@@ -5037,7 +5319,262 @@
       "note": "그룹 홈페이지 원문: 'WINONE Elevators, a freight elevator brand under Midea Building Technologies, was established in 2002. It operates a specialised production facility covering over 400 mu in Foshan, China'. 2026 반기보고서 p.46: 'Winone Elevator has established five major domestic manufacturing and dispatch bases, with planned annual production capacity exceeding 80,000 units' - 5개 기지의 소재지는 미인쇄라 포산 1곳만 기록. 가전이 아닌 엘리베이터 사업.",
       "unit_kind": "사업장",
       "source_grade": "회사 홈페이지",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1811103",
+      "place_basis": "생산지"
+    },
+    {
+      "key": "midea_group_n909f5001",
+      "label": "메이디 전기(싱가포르) 무역",
+      "local_name": "美的电器(新加坡)贸易有限公司",
+      "country": "SG",
+      "city": "Singapore",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "出口贸易",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.245 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1880252",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_nb00c9c75",
+      "label": "메이디그룹 재무",
+      "local_name": "美的集团财务有限公司",
+      "country": "CN",
+      "city": "Foshan",
+      "entity_role": [
+        "금융"
+      ],
+      "main_business": "金融业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.245 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n6d3b6a56",
+      "label": "포산 순더 메이디 가전실업",
+      "local_name": "佛山市顺德区美的家电实业有限公司",
+      "country": "CN",
+      "city": "Foshan",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "控股投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.245 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n9cd63c33",
+      "label": "메이디 국제지주 (홍콩)",
+      "local_name": "美的国际控股有限公司",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "控股投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.245 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n11b5ba23",
+      "label": "Midea Electric Netherlands (I)",
+      "local_name": "Midea Electric Netherlands (I) B.V.",
+      "country": "NL",
+      "city": null,
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "控股投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.245 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "midea_group_n92b24dd8",
+      "label": "닝보 메이디 연합물자공급",
+      "local_name": "宁波美的联合物资供应有限公司",
+      "country": "CN",
+      "city": "Ningbo",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "批发零售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1799397",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n5960bd19",
+      "label": "안더즈롄 공급망과기 (물류)",
+      "local_name": "安得智联供应链科技股份有限公司",
+      "country": "CN",
+      "city": "Wuhu",
+      "entity_role": [
+        "물류"
+      ],
+      "main_business": "物流",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.53,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1791236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_nd7f996fd",
+      "label": "메이디 창업투자관리",
+      "local_name": "美的创业投资管理有限公司",
+      "country": "CN",
+      "city": "Foshan",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n4f132577",
+      "label": "메이디 혁신투자",
+      "local_name": "美的创新投资有限公司",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n1df54b5a",
+      "label": "Midea Investment Development",
+      "local_name": "Midea Investment Development Company Limited",
+      "country": "VG",
+      "city": "Road Town",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-3577430",
+      "place_basis": "주소"
+    },
+    {
+      "key": "midea_group_n19d6862e",
+      "label": "광둥 메이디 스마트홈 리테일",
+      "local_name": "广东美的智慧家零售有限公司",
+      "country": "CN",
+      "city": "Foshan",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "家电销售",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "midea_group-fy2025-ar",
+      "source_page": "附注六(1)(a) 主要子公司的构成 p.246 (인쇄 쪽)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     }
   ],
   "supplies": [],

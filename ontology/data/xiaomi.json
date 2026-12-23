@@ -12,7 +12,10 @@
   "fiscal_year_end_month": 12,
   "reporting_currency": "CNY",
   "accounting_standard": "IFRS",
-  "ir_url": "https://ir.mi.com"
+  "ir_url": "https://ir.mi.com",
+  "entity_scope": "주요 자회사만",
+  "entity_total": null,
+  "entity_scope_note": "2025년 연차보고서의 주요 자회사 21곳과 공장 사업장이다."
  },
  "disclosures": [
   {
@@ -336,7 +339,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "간접 보유 100%. Principal activities 'Sales of smart hardware'(제조 인쇄 없음). 2023-10-30 설립, 납입자본 RMB20,000,000. 도시는 사명에 포함된 지명. 2024 연차보고서 p.125는 첫 스마트 가전 공장을 우한에서 착공했다고 적으나 공장의 소유 법인은 인쇄되지 않음. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1791247",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_communications",
@@ -443,7 +448,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "간접 보유 100%. 2012-01-09 설립, 납입자본 US$27,000,000. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1816670",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_mobile_software",
@@ -470,7 +477,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "간접 보유 100%. 2012-05-08 설립, 납입자본 RMB1,488,000,000. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1816670",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_shenzhen_it",
@@ -498,7 +507,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "간접 보유 100%. 2019-09-29 설립, 납입자본 RMB650,000,000. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1795565",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_netherlands",
@@ -599,7 +610,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "간접 보유 100%. 2016-12-29 설립. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1809858",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_singapore",
@@ -649,7 +662,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "Controlled structured entity. Effective interest 100%. 2009-06-01 설립. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1816670",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_best_time_intl",
@@ -733,7 +748,9 @@
    "source_page": "Note 11(a) Major subsidiaries and controlled structured entities PDF p.346-348 (인쇄 344-346)",
    "note": "Controlled structured entity. Effective interest 100%. 2013-12-26 설립, 납입자본 RMB2,476,557,552. 도시는 사명에 포함된 지명. 개별 재무수치 미인쇄.",
    "unit_kind": "법인",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1792947",
+   "place_basis": "주소"
   },
   {
    "key": "xiaomi_hubei_yangtze_fund",
@@ -779,7 +796,9 @@
    "source_page": "2024 Annual Report PDF p.114 각주 1; Smart Manufacturing PDF p.122-123",
    "note": "2024 연차보고서 p.114 각주: 'Refers to Xiaomi's smartphone factory in Changping, Beijing.' p.122: 'In 2024, Xiaomi Smart Factory and Xiaomi EV Factory were officially completed and put into operation' / 'This year, Xiaomi Smart Factory officially began production.' 설비 3,064대, SMT 외 공정 자체개발 설비 비중 96.8%, 생산라인 자동화율 81%, 데이터 수집점 64,000개. p.123: UPH가 위탁 공장(subcontracted factories) 최고 수준 대비 70% 높고 공정 전환 시간 10시간(86% 개선). 2025 연차보고서 PDF p.126: 2025년 공정 업그레이드 후 라인 직행률 7.4% 개선, 단일 라인 시간당 생산 650대(UPH). 연간 생산능력·생산 대수·투자액·소유 법인은 어느 문서에도 인쇄되지 않음. 국가는 본문(베이징) 기준.",
    "unit_kind": "사업장",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1816670",
+   "place_basis": "생산지"
   },
   {
    "key": "xiaomi_site_ev_factory",
@@ -830,7 +849,9 @@
    "source_page": "2025 Annual Report PDF p.126-127 (인쇄 124-125); 2024 Annual Report PDF p.125",
    "note": "2025 연차보고서 p.126: 'At the end of 2025, Xiaomi's third self-owned factory -- the Xiaomi Smart Home Appliances Factory -- had commenced operations.' p.127: 'can produce one air conditioner every 6.5 seconds', 직행률 99.8% 초과, 데이터 수집점 120,000개. 소재지는 2024 연차보고서 p.125 'officially broke ground on our first smart home appliance factory in Wuhan'(2024년 착공). 연간 생산능력·생산 대수·소유 법인 미인쇄(6.5초/대는 환산하지 않음).",
    "unit_kind": "사업장",
-   "source_grade": "공시"
+   "source_grade": "공시",
+   "place": "gn-1791247",
+   "place_basis": "생산지"
   }
  ],
  "company_financials": [

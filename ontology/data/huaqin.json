@@ -12,7 +12,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "CNY",
     "accounting_standard": "중국 기업회계준칙",
-    "ir_url": null
+    "ir_url": null,
+    "entity_scope": "일부만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 주요 자회사 표와 홍콩 투자설명서의 제조기지 5곳이다."
   },
   "disclosures": [
     {
@@ -402,7 +405,9 @@
       "source_page": "2025年年度报告 母公司利润表 p.108-109; 员工情况 p.44",
       "note": "母公司 2025년: 营业收入 7,253,129,730.64 元, 净利润 642,314,240.16 元, 在职员工 1,792人. 上海에 본사(홍콩 투자설명서: Stock Code 3296, A주 603296).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_dg_huabei",
@@ -432,7 +437,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 90,000 万元, 持股 直接 72.22% + 间接 27.78% (합 100%), 设立. 2025년(万元): 总资产 2,451,062.79 / 净资产 266,465.12 / 营业收入 5,518,284.28 / 营业利润 718.90 / 净利润 3,433.56. 2024년(2024年年度报告 p.28): 总资产 2,173,721.37 / 净资产 261,246.80 / 营业收入 4,820,715.25 / 净利润 38,572.45. 법인별 제품은 인쇄되지 않아 products·serves_segments는 비움(둥관 제조센터의 제품은 huaqin_site_dongguan 참조). financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1812545",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_nc_huaqin",
@@ -462,7 +469,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 204,100 万元, 持股 100%, 设立. 2025년(万元): 总资产 1,348,041.05 / 净资产 395,267.38 / 营业收入 3,740,634.44 / 营业利润 27,773.04 / 净利润 22,819.43. 2024년: 总资产 1,029,608.80 / 净资产 372,036.03 / 营业收入 3,480,499.21 / 净利润 45,272.34. 법인별 제품은 인쇄되지 않아 products·serves_segments는 비움(난창 제조센터의 제품은 huaqin_site_nanchang 참조). financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_nc_qinsheng",
@@ -492,7 +501,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 100,000 万元, 持股 100%, 设立. 2025년(万元): 总资产 1,158,018.65 / 净资产 143,359.40 / 营业收入 2,554,583.09 / 营业利润 16,579.40 / 净利润 14,269.55. 2024년: 总资产 803,384.24 / 净资产 128,985.95 / 营业收入 2,090,791.29 / 净利润 15,214.63. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_gd_yuantu",
@@ -522,7 +533,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28; 附注十2 p.229-230",
       "note": "注册资本 80,000 万元, 持股 75%, 设立. 2025-04 외부·임직원 지분 플랫폼 증자로 지분 100% → 75% (p.229-230). 2025년(万元): 总资产 681,315.36 / 净资产 97,256.14 / 营业收入 4,178,910.38 / 营业利润 12,746.73 / 净利润 11,109.95. 제품은 법인별로 인쇄되지 않아 products·serves_segments는 비움. 2024年年度报告·2025年半年度报告의 주요 자회사 표에는 같은 등록자본(80,000)의 '广东东勤科技有限公司'(2024년 营业收入 2,502,681.45 万元, 净利润 7,512.35)이 실려 있으나 두 법인의 관계는 문서에 적혀 있지 않음. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1812545",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_gd_puruiyunchuang",
@@ -552,7 +565,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 100,000 万元, 持股 75%, 2025년 设立. 2025년(万元): 总资产 1,007,623.41 / 净资产 102,188.80 / 营业收入 1,284,900.53 / 营业利润 2,108.68 / 净利润 2,185.58. 제품은 인쇄되지 않음. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1812545",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_sh_yuyun",
@@ -582,7 +597,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 50,000 万元, 持股 75%, 设立. 2025년(万元): 总资产 424,419.00 / 净资产 54,779.27 / 营业收入 1,866,664.54 / 营业利润 5,905.53 / 净利润 4,428.35. 업종 표기가 문서마다 다름(연차: 电子设备制造 / 반기: 物料采购与产品销售) — 생산 역할은 연차보고서 표기를 따름. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_hk_telecom",
@@ -611,7 +628,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28; 境外资产情况 p.22",
       "note": "注册资本 78,413.72 万港币, 持股 100%, 非同一控制下企业合并. p.22: '境外接单法人，全资控股，独立核算' — 2025년 营业收入 14,784,969.35 万元(연결 매출의 86%에 해당하는 규모이나 내부거래 포함), 净利润 56,241.66 万元. 营业利润 64,084.38. 2024년: 总资产 2,324,969.75 / 净资产 95,027.44 / 营业收入 11,860,787.32 / 净利润 2,185.54. 境外资产 4,361,425.65 万元(总资产의 45.33%). financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_chuangyi",
@@ -640,7 +659,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 153 万美元, 持股 75%, 设立. 2025년(万元): 总资产 401,034.45 / 净资产 6,855.92 / 营业收入 2,484,892.24 / 营业利润 7,232.88 / 净利润 6,039.46. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_wx_ruiqin",
@@ -669,7 +690,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 10,000 万元, 持股 100%. 2025년(万元): 总资产 206,984.96 / 净资产 192,164.87 / 营业收入 135,339.31 / 营业利润 74,141.49 / 净利润 70,929.73 — 그룹 내 이익이 연구개발 법인에 크게 잡힌다(생산법인 东莞华贝 净利润 3,433.56 万元과 대비). 2024년: 营业收入 85,081.93 / 净利润 35,059.15. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1790923",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_sh_yuantu_info",
@@ -698,7 +721,9 @@
       "source_page": "2025年年度报告 附注十1(1) 企业集团的构成 p.226-229; 第三节 五(一) 主要控股参股公司分析 p.27-28",
       "note": "注册资本 1,000 万元, 持股 75%. 2025년(万元): 总资产 80,011.30 / 净资产 69,148.97 / 营业收入 78,823.79 / 营业利润 51,596.51 / 净利润 51,485.93. financials.total_liabilities = 总资产 − 净资产 (계산; 부채는 표에 인쇄되지 않음).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
     },
     {
       "key": "huaqin_vn_rq",
@@ -856,7 +881,9 @@
       "source_page": "홍콩 투자설명서 Business - Manufacturing Centers p.168-170(인쇄 p.159-161)",
       "note": "Nanchang, Jiangxi, China; 가동 개시 2019; GFA 약 1,054,431 m2; Leased. 설계능력·생산량·가동률('000 units, 2023/2024/2025): 능력 89,276 / 97,240 / 158,130; 생산량 70,817 / 79,166 / 132,714; 가동률 79.3% / 81.4% / 83.9%. 2025년 그룹 생산량의 약 40% (계산: 132,714 ÷ 332,682).",
       "unit_kind": "사업장",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "생산지"
     },
     {
       "key": "huaqin_site_dongguan",
@@ -887,7 +914,9 @@
       "source_page": "홍콩 투자설명서 Business - Manufacturing Centers p.168-170(인쇄 p.159-161)",
       "note": "Dongguan, Guangdong, China; 가동 개시 2011; GFA 약 1,029,160 m2; Owned. 설계능력·생산량·가동률('000 units, 2023/2024/2025): 능력 146,073 / 192,510 / 205,433; 생산량 111,107 / 138,734 / 161,616; 가동률 76.1% / 72.1% / 78.7%. 2025년 그룹 생산량의 약 49% (계산: 161,616 ÷ 332,682).",
       "unit_kind": "사업장",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1812545",
+      "place_basis": "생산지"
     },
     {
       "key": "huaqin_site_vietnam",
@@ -916,7 +945,9 @@
       "source_page": "홍콩 투자설명서 Business - Manufacturing Centers p.168-170(인쇄 p.159-161)",
       "note": "Thai Nguyen, Vietnam; 가동 개시 2024; GFA 약 19,382 m2; Leased. 'our Vietnam and Mexico manufacturing bases primarily served North American market'. 설계능력·생산량·가동률('000 units, 2023/2024/2025): 능력 – / 4,796 / 22,011; 생산량 – / 3,460 / 16,464; 가동률 – / 72.1% / 74.8%.",
       "unit_kind": "사업장",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1566319",
+      "place_basis": "생산지"
     },
     {
       "key": "huaqin_site_india",
@@ -943,7 +974,9 @@
       "source_page": "홍콩 투자설명서 Business - Manufacturing Centers p.168-170(인쇄 p.159-161)",
       "note": "Noida, India; 2024-09 가동 개시; GFA 약 125,029 m2; Leased. 'the India manufacturing base primarily served Indian market'; 2025-12-31 현재 초기 램프업 단계. 설계능력·생산량·가동률('000 units, 2023/2024/2025): 능력 – / 6,760 / 31,614; 생산량 – / 3,990 / 21,124; 가동률 – / 59.0% / 66.8%.",
       "unit_kind": "사업장",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-7279746",
+      "place_basis": "생산지"
     },
     {
       "key": "huaqin_site_mexico",
@@ -970,7 +1003,9 @@
       "source_page": "홍콩 투자설명서 Business - Manufacturing Centers p.168-170(인쇄 p.159-161)",
       "note": "Tijuana, Mexico; 2025-11 인수 완료·가동; GFA 약 73,978 m2; Owned. 2025년 수치는 11~12월만 반영. 설계능력·생산량·가동률('000 units, 2023/2024/2025): 능력 – / – / 1,509; 생산량 – / – / 764; 가동률 – / – / 50.6%. 법인은 PLAMEX SA DE CV(연차보고서)로 보이나 투자설명서 표에는 법인명이 없음.",
       "unit_kind": "사업장",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-3981609",
+      "place_basis": "생산지"
     }
   ],
   "company_financials": [
@@ -2971,6 +3006,226 @@
       "source_page": "招股说明书 第五节 四(一)3 产能·产量·销量 p.250-251(인쇄 1-1-249~250)",
       "value_basis": "공시 원문",
       "note": "IPO 투자설명서 인쇄값(万台): 自产产量 1,135.05, 外协产量 298.64, 总产量 1,433.69, 自有产能 1,200.00, 产能利用率 94.59% (= 自产产量 ÷ 自有产能), 销量 1,432.85 (整机·整机散料·专业制造服务 합계, IDH 제외). output = 总产量(자체+외주) ×10. '其他'(智能穿戴·AIoT产品·服务器 등) 묶음 줄. 품목별 产品销售 销售数量(万台) — 智能穿戴 2020/2021/2022: 1,185.70 / 1,704.36 / 1,564.61; AIoT 198.30 / 372.40 / 233.43; 服务器 48.85 / 34.50 / 65.83 (p.362-365). 기준 연도 밖(2020~2022) 참고 기록."
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2023,
+      "period_kind": "연간",
+      "period_end": "2023-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 89276,
+      "output": 70817,
+      "utilization_pct": 79.3,
+      "entity": "huaqin_site_nanchang",
+      "scope_key": "plant-nanchang",
+      "scope_label": "난창 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 97240,
+      "output": 79166,
+      "utilization_pct": 81.4,
+      "entity": "huaqin_site_nanchang",
+      "scope_key": "plant-nanchang",
+      "scope_label": "난창 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 158130,
+      "output": 132714,
+      "utilization_pct": 83.9,
+      "entity": "huaqin_site_nanchang",
+      "scope_key": "plant-nanchang",
+      "scope_label": "난창 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2023,
+      "period_kind": "연간",
+      "period_end": "2023-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 146073,
+      "output": 111107,
+      "utilization_pct": 76.1,
+      "entity": "huaqin_site_dongguan",
+      "scope_key": "plant-dongguan",
+      "scope_label": "둥관 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 192510,
+      "output": 138734,
+      "utilization_pct": 72.1,
+      "entity": "huaqin_site_dongguan",
+      "scope_key": "plant-dongguan",
+      "scope_label": "둥관 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 205433,
+      "output": 161616,
+      "utilization_pct": 78.7,
+      "entity": "huaqin_site_dongguan",
+      "scope_key": "plant-dongguan",
+      "scope_label": "둥관 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 4796,
+      "output": 3460,
+      "utilization_pct": 72.1,
+      "entity": "huaqin_site_vietnam",
+      "scope_key": "plant-vietnam",
+      "scope_label": "베트남 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 22011,
+      "output": 16464,
+      "utilization_pct": 74.8,
+      "entity": "huaqin_site_vietnam",
+      "scope_key": "plant-vietnam",
+      "scope_label": "베트남 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": "2024-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 6760,
+      "output": 3990,
+      "utilization_pct": 59.0,
+      "entity": "huaqin_site_india",
+      "scope_key": "plant-india",
+      "scope_label": "인도 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 31614,
+      "output": 21124,
+      "utilization_pct": 66.8,
+      "entity": "huaqin_site_india",
+      "scope_key": "plant-india",
+      "scope_label": "인도 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다.",
+      "raw_unit": "'000 units"
+    },
+    {
+      "product_category": "consumer_electronics",
+      "disclosed_item": "공장 합계(스마트폰 · 태블릿 · 웨어러블 · PC · 사물인터넷 기기 등)",
+      "fiscal_year": 2025,
+      "period_kind": "연간",
+      "period_end": "2025-12-31",
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1509,
+      "output": 764,
+      "utilization_pct": 50.6,
+      "entity": "huaqin_site_mexico",
+      "scope_key": "plant-mexico",
+      "scope_label": "멕시코 공장",
+      "source": "huaqin-2026-hk-prospectus",
+      "source_page": "Business - Manufacturing Centers p.168-170 (인쇄 p.159-161)",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 합계라 회사 전체의 제품별 줄과 더하지 않는다. 2025년 11월 인수라 11~12월만 반영됐다.",
+      "raw_unit": "'000 units"
     }
   ],
   "cost_breakdown": [

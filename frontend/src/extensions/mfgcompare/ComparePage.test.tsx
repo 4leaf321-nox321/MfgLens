@@ -146,7 +146,7 @@ function Where() {
   return <output>{pathname + search}</output>
 }
 
-async function show(data: Compare | Error, path = '/ext/mfgcompare/b-1') {
+async function show(data: Compare | Error, path = '/ext/mfgcompare/benchmarks/b-1') {
   if (data instanceof Error) compareApi.open.mockRejectedValue(data)
   else compareApi.open.mockResolvedValue(data)
   const { default: ComparePage } = await import('@/extensions/mfgcompare/ComparePage')
@@ -154,7 +154,7 @@ async function show(data: Compare | Error, path = '/ext/mfgcompare/b-1') {
     <MemoryRouter initialEntries={[path]}>
       <Where />
       <Routes>
-        <Route path="ext/mfgcompare/:benchmarkId" element={<ComparePage />} />
+        <Route path="ext/mfgcompare/benchmarks/:benchmarkId" element={<ComparePage />} />
       </Routes>
     </MemoryRouter>,
   )
@@ -361,7 +361,7 @@ describe('경쟁력 비교 — 화면', () => {
     await userEvent.click(await screen.findByRole('combobox', { name: '기준 연도' }))
     await userEvent.click(await screen.findByRole('option', { name: '2024년 기준' }))
     await waitFor(() => expect(compareApi.open).toHaveBeenLastCalledWith('b-1', '2024'))
-    expect(screen.getByRole('status')).toHaveTextContent('/ext/mfgcompare/b-1?year=2024')
+    expect(screen.getByRole('status')).toHaveTextContent('/ext/mfgcompare/benchmarks/b-1?year=2024')
   })
 
   it('대상이 없으면 무엇을 해야 하는지와 과제로 가는 링크', async () => {

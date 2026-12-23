@@ -74,7 +74,14 @@ def spec(
 
 YEAR, QUARTER = where("period_kind", "eq", "연간"), where("period_kind", "eq", "분기")
 MADE = ("company", "segment", "product_category")
-MADE_ROWS = [YEAR, where("volume_unit", "eq", "천 대"), where("capacity"), where("output")]
+#: 공장 하나의 줄(`entity`)은 뺀다 — 회사 전체의 제품별 줄과 두 번 세게 된다.
+MADE_ROWS = [
+    YEAR,
+    where("volume_unit", "eq", "천 대"),
+    where("capacity"),
+    where("output"),
+    where("entity", "empty"),
+]
 SEG, SEG_ROWS = ("segment",), [where("operating_profit"), where("revenue")]
 CO = ("company",)
 

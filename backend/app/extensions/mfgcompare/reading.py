@@ -87,11 +87,19 @@ class Row:
 class Reader:
     """한 요청의 읽기 — 누가 묻는지를 쥐고, 그 사람이 볼 수 있는 것만 돌려준다."""
 
-    def __init__(self, db: Session, user: User) -> None:
+    def __init__(
+        self,
+        db: Session,
+        user: User,
+        required: tuple[str, ...] = D.REQUIRED,
+        facts: tuple[str, ...] = D.FACTS,
+    ) -> None:
         self._db = db
         self._user = user
+        self._required = required
+        self._kinds = (*required, *facts)
         self._limits = viewlimits.limits_of(user)
-        found = db.scalars(select(ObjectType).where(ObjectType.slug.in_(D.TYPES)))
+        found = db.scalars(select(ObjectType).where(ObjectType.slug.in_(self._kinds)))
         self._types = {one.slug: one for one in found}
 
     def label_of(self, slug: str) -> str:
@@ -100,12 +108,12 @@ class Reader:
 
     def missing(self) -> list[str]:
         """없으면 화면이 서지 않는 타입 중 이 설치에 없는 것의 이름."""
-        return [D.TYPE_LABELS[slug] for slug in D.REQUIRED if slug not in self._types]
+        return [D.TYPE_LABELS[slug] for slug in self._required if slug not in self._types]
 
     def notices(self) -> list[str]:
         """어느 층이 통째로 비는 까닭 — 타입이 없거나, 그 사람에게 가려졌다."""
         told: list[str] = []
-        for slug in D.TYPES:
+        for slug in self._kinds:
             kind = self._types.get(slug)
             if kind is None:
                 told.append(f"「{D.TYPE_LABELS[slug]}」 타입이 정의에 없습니다.")

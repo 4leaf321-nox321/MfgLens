@@ -64,18 +64,23 @@ describe('extensions', () => {
     }
   })
 
-  it('mfgcompare 는 「제조 경쟁력」 그룹을 내고, 비교 과제의 객체 화면에 링크를 단다', () => {
+  it('mfgcompare 는 「제조 경쟁력」 그룹을 내고, 비교 과제와 기업의 객체 화면에 링크를 단다', () => {
     const groups = extensionNavGroups(['mfgcompare'])
     expect(groups.map((g) => g.title)).toEqual(['제조 경쟁력'])
     expect(groups[0].items.map((i) => [i.label, i.to])).toEqual([
-      ['경쟁력 비교', '/ext/mfgcompare'],
+      ['경쟁력 비교', '/ext/mfgcompare/benchmarks'],
+      ['법인 지도', '/ext/mfgcompare/entities'],
     ])
     const [link, ...others] = extensionObjectLinks('benchmark', ['mfgcompare'])
     expect(others).toEqual([])
-    expect(link.to('b-1')).toBe('/ext/mfgcompare/b-1')
-    expect(extensionRoutes().map((r) => r.path)).toContain('ext/mfgcompare/:benchmarkId')
+    expect(link.to('b-1')).toBe('/ext/mfgcompare/benchmarks/b-1')
+    const [map] = extensionObjectLinks('company', ['mfgcompare'])
+    expect(map.to('c-1')).toBe('/ext/mfgcompare/entities?c=c-1')
+    const paths = extensionRoutes().map((r) => r.path)
+    expect(paths).toContain('ext/mfgcompare/benchmarks/:benchmarkId')
+    expect(paths).toContain('ext/mfgcompare/entities')
     // 다른 타입의 화면에는 없고, 확장이 꺼지면 비교 과제의 화면에서도 사라진다.
-    expect(extensionObjectLinks('company', ['mfgcompare'])).toEqual([])
+    expect(extensionObjectLinks('segment', ['mfgcompare'])).toEqual([])
     expect(extensionObjectLinks('benchmark', [])).toEqual([])
   })
 

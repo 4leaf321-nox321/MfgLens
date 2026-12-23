@@ -12,7 +12,10 @@
     "fiscal_year_end_month": 9,
     "reporting_currency": "USD",
     "accounting_standard": "US GAAP",
-    "ir_url": "https://investor.apple.com/"
+    "ir_url": "https://investor.apple.com/",
+    "entity_scope": "일부만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 주요 자회사 목록 가운데 12곳이다. 도시와 업종이 적혀 있지 않고, 생산은 외부 업체가 맡는다."
   },
   "disclosures": [
     {

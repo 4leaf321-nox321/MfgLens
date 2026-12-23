@@ -11,6 +11,8 @@ Exception)가 든다 — 그래프 사본(ADR 0069). 앱이 링크하는 것이 
 | 구성 요소 | 라이선스(대부분) | 전문 · 목록이 있는 자리 |
 | --- | --- | --- |
 | 화면 번들(React · Radix · TanStack · d3 · plotly.js · lucide · Geist 글꼴 …, 약 190개) | MIT · ISC · Apache-2.0 · BSD · 0BSD, 글꼴은 SIL OFL-1.1 | 빌드가 만드는 `frontend/dist/THIRD_PARTY_NOTICES.txt`(이미지 안 `/opt/app/frontend/dist/`) — 번들에 실제로 든 패키지마다 이름 · 판 · 전문 |
+| 법인 지도의 나라 경계선 — world-atlas 2.0.2 를 투영해 좌표를 줄인 것(`frontend/src/extensions/mfgcompare/network/world-110m.json` · `world-50m.json`) | world-atlas ISC, 원자료 Natural Earth 는 퍼블릭 도메인 | 아래 「조건이 붙는 것」 |
+| 도시의 위치 407곳(`ontology/data/ref_city.json`) — GeoNames cities5000 에서 384곳, Wikidata 에서 23곳을 골라 한글 이름을 붙인 것 | GeoNames **CC BY 4.0**, Wikidata CC0 | 아래 「조건이 붙는 것」 · 줄마다의 `source_name` · `source_url` |
 | API 문서 화면(`/api/docs`)의 Swagger UI 5.33.3 — 폐쇄망에서도 뜨게 서버가 직접 준다 | Apache-2.0, 스크립트에 묶인 것은 MIT 등 | `backend/app/static/swagger-ui/` 의 `LICENSE` · `NOTICE` · `swagger-ui-bundle.js.LICENSE.txt`(이미지 안 `/opt/app/backend/app/static/swagger-ui/`) |
 | 백엔드 파이썬(FastAPI · SQLAlchemy · pydantic · numpy · scipy · rdflib · psycopg …, 약 46개) | MIT · BSD · Apache-2.0 · PSF, psycopg 는 LGPL-3.0, certifi 는 MPL-2.0 | 이미지 안 venv 의 `*.dist-info/licenses/` — 휠이 전문을 함께 싣는다 |
 | 밤 그래프 계산의 CPU 엔진 NetworKit 11.3 · tabulate(ADR 0067) | MIT | 이미지 안 venv 의 `*.dist-info/licenses/` |
@@ -36,6 +38,22 @@ Exception)가 든다 — 그래프 사본(ADR 0069). 앱이 링크하는 것이 
 - **GPL · LGPL OS 패키지 · apptainer 부속** — 따로 도는 프로그램을 함께 담은 것(단순 집합)이다. 소스는 Ubuntu 저장소
   (<https://snapshot.ubuntu.com> · `apt-get source <패키지>`)와 Apptainer PPA(<https://launchpad.net/~apptainer>)에 있다 —
   판은 `os-packages.txt` 와 각 .deb 이름에 있다.
+- **GeoNames(CC BY 4.0)** — 출처를 밝히고 고친 것을 밝힌다: <https://www.geonames.org>, 라이선스
+  <https://creativecommons.org/licenses/by/4.0/>. 도시를 골라 한글 이름을 붙였고 좌표는 그대로다. 화면 「법인 지도」 의
+  맨 아래에도 출처를 적는다 — 그 줄을 지우지 않는다.
+- **world-atlas(ISC)** — 아래 고지를 함께 둔다.
+
+  > Copyright 2013-2019 Michael Bostock
+  >
+  > Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+  > granted, provided that the above copyright notice and this permission notice appear in all copies.
+  >
+  > THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+  > IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+  > INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  > ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+  > THIS SOFTWARE.
+
 - **Geist 글꼴(OFL-1.1)** — 소프트웨어와 함께 묶는 것은 되고, 글꼴만 따로 팔지 않는다.
 - **Neo4j 무료판(GPL-3.0)** — 고치지 않고 받은 압축본 그대로(판과 지문을 이미지 정의에 박는다) 따로 도는 프로그램으로
   담는다. 앱은 그것을 링크하지 않고 bolt 포트로 말을 건다(드라이버는 Apache-2.0). GPL-3.0 §6 에 따라 그 판의 소스를

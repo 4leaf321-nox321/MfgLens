@@ -13,7 +13,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "KRW",
     "accounting_standard": "K-IFRS",
-    "ir_url": "https://www.lg.com/global/investor-relations/"
+    "ir_url": "https://www.lg.com/global/investor-relations/",
+    "entity_scope": "전체 목록",
+    "entity_total": 177,
+    "entity_scope_note": "2025년 사업보고서의 연결대상 종속기업 177곳 전부에 주요 관계 · 공동기업과 국내 사업장(이노텍 포함)을 더했다. 국내 공장은 본사 소속이라 법인 수에 잡히지 않는다. 생산 법인에는 온수기 계열(OSO) 16곳이 들어 있다. 보고서가 지주 · 부동산 법인까지 같은 업종으로 적어 실제 공장보다 많이 잡힌다."
   },
   "disclosures": [
     {
@@ -2730,7 +2733,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 미국은 세탁기 생산지로, 주요 해외생산법인 주소에 미국 테네시/헌츠빌이 기재됨. II.4 주요 매출처 Best Buy, HOME DEPOT, LOWE'S. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 6,306,217 / 부채 4,129,685 / 매출 14,741,842 / 당기순손익 502,347. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "111 Sylvan Avenue North Building Englewood Cliffs, New Jersey, U.S.A.",
+      "established_on": "1978-08-01",
+      "place": "gn-5097677",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 6306217,
+          "total_liabilities": 4129685,
+          "revenue": 14741842,
+          "net_income": 502347
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgevh",
@@ -2764,7 +2781,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 베트남은 VS(텔레매틱스, AV, AVN 등) 생산지로만 기재됨. 법인별 생산 품목은 문서에 없음. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 2,233,250 / 부채 1,187,806 / 매출 5,635,680 / 당기순손익 173,872. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Lot CN2, Trang Due Industrial Park, An Phong Ward, Hai Phong City, Vietnam.",
+      "established_on": "2013-09-01",
+      "place": "gn-1581298",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 2233250,
+          "total_liabilities": 1187806,
+          "revenue": 5635680,
+          "net_income": 173872
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgema",
@@ -2797,7 +2828,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 폴란드는 TV 생산지로 기재됨(국가 기준 대응, 법인별 품목은 문서에 없음). 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 1,493,067 / 부채 691,378 / 매출 4,344,440 / 당기순손익 106,909. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "ul. LG Electronics 7, 06-500 Mlawa, Poland",
+      "established_on": "1999-01-01",
+      "place": "gn-764634",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1493067,
+          "total_liabilities": 691378,
+          "revenue": 4344440,
+          "net_income": 106909
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgeil",
@@ -2834,7 +2879,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "지배지분율 2025말 85.0%(2024말 100.0%), 3월 결산이나 보고기간말 직전 12개월 재무제표로 연결. II.3.2 표에서 인도는 냉장고·에어컨 생산지(노이다/푸네). 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 1,732,661 / 부채 833,148 / 매출 3,791,013 / 당기순손익 331,781. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "A-24/6 Mohan Cooperative Industrial Estate, Mathura Road, New Delhi, India",
+      "established_on": "1997-01-01",
+      "place": "gn-1261481",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1732661,
+          "total_liabilities": 833148,
+          "revenue": 3791013,
+          "net_income": 331781
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgeta",
@@ -2868,7 +2927,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 중국은 냉장고·세탁기·에어컨·모니터 생산지. 법인별 품목은 문서에 없어 법인명(Appliances) 기준으로 home_appliance만 표시. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 1,328,970 / 부채 775,085 / 매출 2,419,264 / 당기순손익 109,514. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No.9 Jin Wei Road, Bei Chen Dist, Tianjin, China(P.R.C.)",
+      "established_on": "1995-12-01",
+      "place": "gn-1792947",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1328970,
+          "total_liabilities": 775085,
+          "revenue": 2419264,
+          "net_income": 109514
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgetr",
@@ -2901,7 +2974,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "법인별 품목은 문서에 없음. 법인명(Refrigeration)과 II.3.2 냉장고 생산지 '중국' 기준으로 refrigerator 표시. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 925,719 / 부채 681,461 / 매출 1,642,245 / 당기순손익 34,645. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No.12, Ying Bin Road, Hailing District, Taizhou, Jiangsu, China(P.R.C.)",
+      "established_on": "1995-12-01",
+      "place": "gn-1793505",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 925719,
+          "total_liabilities": 681461,
+          "revenue": 1642245,
+          "net_income": 34645
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgepn",
@@ -2934,7 +3021,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "법인별 품목은 문서에 없어 법인명(Appliances) 기준으로 home_appliance만 표시. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 745,349 / 부채 516,692 / 매출 1,338,589 / 당기순손익 60,901. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "28, Yongfeng Dadao, Qinhuai District, Nanjing, China(P.R.C.)",
+      "established_on": "1995-12-01",
+      "place": "gn-1799962",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 745349,
+          "total_liabilities": 516692,
+          "revenue": 1338589,
+          "net_income": 60901
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgent",
@@ -2965,7 +3066,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "법인별 품목·담당 사업본부는 문서에 없어 serves_segments를 비움. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 737,649 / 부채 435,142 / 매출 1,978,232 / 당기순손익 69,722. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No. 346, Yaoxin Road, Economic & Technical Development Zone, Nanjing, China(P.R.C.)",
+      "established_on": "1997-09-01",
+      "place": "gn-1799962",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 737649,
+          "total_liabilities": 435142,
+          "revenue": 1978232,
+          "net_income": 69722
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgeth",
@@ -3001,7 +3116,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 태국은 세탁기·에어컨 생산지(주요 해외생산법인 주소: 태국 라영). 국가 기준 대응. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 782,635 / 부채 515,699 / 매출 1,802,888 / 당기순손익 70,240. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No.195, One Bangkok Tower 4, Room No. 2301-2314, 23rd Floor, Witthayu Road, Lumpini Sub-district, Pathum Wan District, Bangkok 10330",
+      "established_on": "1997-04-01",
+      "place": "gn-1607017",
+      "place_basis": "생산지",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 782635,
+          "total_liabilities": 515699,
+          "revenue": 1802888,
+          "net_income": 70240
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgein",
@@ -3035,7 +3164,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 인도네시아는 TV 생산지(자카르타/찌까랑). 국가 기준 대응, 다른 품목 생산 여부는 문서에 없음. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 1,199,402 / 부채 538,592 / 매출 3,302,786 / 당기순손익 79,357. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Gandaria 8 office Tower JL. Sultan Iskandar Muda, Kebayoran Lama Jakarta, Indonesia",
+      "established_on": "1990-11-01",
+      "place": "gn-1642911",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1199402,
+          "total_liabilities": 538592,
+          "revenue": 3302786,
+          "net_income": 79357
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgebr",
@@ -3069,7 +3212,21 @@
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "II.3.2 표에서 브라질은 TV 생산지(주요 해외생산법인 주소: 브라질 마나우스). 국가 기준 대응. 요약 재무정보는 내부거래 제거 전, 매출은 중단사업 관련 매출 제외. 전기(2024): 자산 1,659,376 / 부채 433,576 / 매출 1,804,174 / 당기순손익 111,572. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "W-7.777 Av. Dom Pedro I, Buildings 1 and 2, City of Taubate, State of Sao Paulo, Brasil",
+      "established_on": "1996-04-01",
+      "place": "gn-3663517",
+      "place_basis": "생산지",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1659376,
+          "total_liabilities": 433576,
+          "revenue": 1804174,
+          "net_income": 111572
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgers",
@@ -3091,12 +3248,21 @@
         "lg_electronics_ms",
         "lg_electronics_hs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 563306,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황, 1(2) 주요 종속기업의 재무정보; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "연결주석 1(2) 주요 종속기업 재무정보 표에 없음. XII.1의 최근사업연도말(2025.12.31) 자산총액 563,306백만원만 인쇄. II.3.2 표에서 멕시코는 TV·냉장고 생산지이나 레이노사 법인이 어느 품목인지는 문서에 없음. products·serves_segments는 문서가 법인별로 명시한 것이 아니라 생산지 국가/법인명에 근거한 대응임.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Mike Allen 1245 Parque Industrial Reynosa, Reynosa, Tamps., Mexico",
+      "established_on": "2000-06-01",
+      "place": "gn-3520339",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_ace_rna",
@@ -3117,13 +3283,22 @@
       "serves_segments": [
         "lg_electronics_es"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 40843,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '공기조화장치' → II.1의 ES(에어컨, HVAC 등) 사업부문에 대응. XII.1: 설립 1998.11, 최근사업연도말(2025.12.31) 자산총액 40,843백만원, 주요종속회사 해당 없음. 주소: 경기도 화성시 장안면 수정로 299번길 43.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "경기도 화성시 장안면 수정로 299번길 43",
+      "established_on": "1998-11-01",
+      "place": "gn-1843847",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lginnotek",
@@ -3158,7 +3333,21 @@
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 1970.08, 최근사업연도말(2025.12.31) 자산총액 10,190,414백만원, 주요종속회사 해당. 주소: 서울특별시 강서구 마곡중앙10로 30. II.3.2 다 (1) 국내사업장: 구미1·1A·2·3·4공장, 광주공장, 파주공장, 파주C7공장. 요약 재무정보는 엘지이노텍㈜ 개별(내부거래 제거 전); 엘지이노텍과 그 종속기업 합계는 연결주석 1(3). 요약 재무정보는 연결주석 1(2) 주요 종속기업의 재무정보(내부거래 제거 전, 매출은 중단사업 관련 매출 제외). 전기(2024): 자산 9,862,840 / 부채 5,770,110 / 매출 20,841,776 / 당기순손익 290,055.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "서울특별시 강서구 마곡중앙10로 30",
+      "established_on": "1970-08-01",
+      "place": "gn-1835848",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 9862840,
+          "total_liabilities": 5770110,
+          "revenue": 20841776,
+          "net_income": 290055
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgmagna",
@@ -3193,7 +3382,21 @@
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2021.07, 최근사업연도말(2025.12.31) 자산총액 1,389,519백만원, 주요종속회사 해당. 주소: 인천광역시 서구 경명대로 322. II.3.2 다 (1) 국내사업장 '인천 캠퍼스'(인천광역시 서구 경명대로 322번길)와 같은 주소. 요약 재무정보는 연결주석 1(2) 주요 종속기업의 재무정보(내부거래 제거 전, 매출은 중단사업 관련 매출 제외). 전기(2024): 자산 1,457,188 / 부채 758,005 / 매출 443,159 / 당기순손익 -102,003.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "인천광역시 서구 경명대로 322",
+      "established_on": "2021-07-01",
+      "place": "gn-1843564",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1457188,
+          "total_liabilities": 758005,
+          "revenue": 443159,
+          "net_income": -102003
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgeqa",
@@ -3212,13 +3415,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 113885,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 같은 국가에 '전자제품 생산' 종속기업이 8개여서 II.3.2 가 생산지 표(중국: 냉장고·세탁기(HS), 모니터(MS), 텔레매틱스·AV·AVN 등(VS), 에어컨(ES), 카메라모듈(이노텍))만으로 담당 품목·사업부문을 특정할 수 없어 serves_segments 비움. XII.1: 설립 2004.12, 최근사업연도말(2025.12.31) 자산총액 113,885백만원, 주요종속회사 해당. 주소: Zhengyang Road south side, Xiazhuang, Chengyang District, Qingdao, Shandong, China(P.R.C.). XII.1 상호 표기: LG Electronics Air-Conditioning(Shandong) Co., Ltd.(LGEQA). 법인명에 Air-Conditioning이 있으나 업종 문구는 '전자제품'이어서 품목을 특정하지 않음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Zhengyang Road south side, Xiazhuang, Chengyang District, Qingdao, Shandong, China(P.R.C.)",
+      "established_on": "2004-12-01",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgehz",
@@ -3236,13 +3448,22 @@
       "consolidation": "종속기업",
       "share_ratio": 0.8,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 147541,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 같은 국가에 '전자제품 생산' 종속기업이 8개여서 II.3.2 가 생산지 표(중국: 냉장고·세탁기(HS), 모니터(MS), 텔레매틱스·AV·AVN 등(VS), 에어컨(ES), 카메라모듈(이노텍))만으로 담당 품목·사업부문을 특정할 수 없어 serves_segments 비움. XII.1: 설립 1993.10, 최근사업연도말(2025.12.31) 자산총액 147,541백만원, 주요종속회사 해당. 주소: NO.13, Huifeng East 1st Rd, Zhongkai HI-TECH Industry Development Zone, Huizhou, Guangdong, China(P.R.C.). XII.1 상호 표기: LG Electronics Huizhou Ltd.(LGEHZ).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "NO.13, Huifeng East 1st Rd, Zhongkai HI-TECH Industry Development Zone, Huizhou, Guangdong, China(P.R.C.)",
+      "established_on": "1993-10-01",
+      "place": "gn-1806776",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgenv",
@@ -3260,13 +3481,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 247112,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 같은 국가에 '전자제품 생산' 종속기업이 8개여서 II.3.2 가 생산지 표(중국: 냉장고·세탁기(HS), 모니터(MS), 텔레매틱스·AV·AVN 등(VS), 에어컨(ES), 카메라모듈(이노텍))만으로 담당 품목·사업부문을 특정할 수 없어 serves_segments 비움. XII.1: 설립 2016.01, 최근사업연도말(2025.12.31) 자산총액 247,112백만원, 주요종속회사 해당. 주소: No.346, Yaoxin Road, Economic & Technical Development Zone, Nanjing, China(P.R.C.). XII.1 상호 표기: LG Electronics Nanjing Vehicle Components Co.,Ltd.(LGENV). II.3.2 다 (2) 주요 해외생산법인 현황에 '남경(LGENT, LGEPN, LGENV)'로 명시.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No.346, Yaoxin Road, Economic & Technical Development Zone, Nanjing, China(P.R.C.)",
+      "established_on": "2016-01-01",
+      "place": "gn-1799962",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgesy",
@@ -3284,13 +3514,22 @@
       "consolidation": "종속기업",
       "share_ratio": 0.789,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 183290,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 같은 국가에 '전자제품 생산' 종속기업이 8개여서 II.3.2 가 생산지 표(중국: 냉장고·세탁기(HS), 모니터(MS), 텔레매틱스·AV·AVN 등(VS), 에어컨(ES), 카메라모듈(이노텍))만으로 담당 품목·사업부문을 특정할 수 없어 serves_segments 비움. XII.1: 설립 1994.12, 최근사업연도말(2025.12.31) 자산총액 183,290백만원, 주요종속회사 해당. 주소: No. 35, 40 Hunnan Industrial Area Of Nanhu Science and Technology Development Zone, Shenyang City, China(P.R.C.). XII.1 상호 표기: LG Electronics Shenyang Inc.(LGESY).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No. 35, 40 Hunnan Industrial Area Of Nanhu Science and Technology Development Zone, Shenyang City, China(P.R.C.)",
+      "established_on": "1994-12-01",
+      "place": "gn-2034937",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgityt",
@@ -3311,13 +3550,22 @@
       "serves_segments": [
         "lg_electronics_innotek"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 257322,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 2004.08, 최근사업연도말(2025.12.31) 자산총액 257,322백만원, 주요종속회사 해당. 주소: 36# TAIBEI North Road, Development zone, Yantai, Shandong, 264006, China(P.R.C.). II.3.2 가: 카메라모듈 주요 생산지 한국·중국·베트남(법인별 품목은 문서에 없음).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "36# TAIBEI North Road, Development zone, Yantai, Shandong, 264006, China(P.R.C.)",
+      "established_on": "2004-08-01",
+      "place": "gn-1787093",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_zkw_dalian",
@@ -3338,13 +3586,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 302839,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2010.06, 최근사업연도말(2025.12.31) 자산총액 302,839백만원, 주요종속회사 해당. 주소: No.51, Tie Shan Dong San Road, Dalian Economic and Technological Development Zone, Dalian, China(P.R.C.).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "No.51, Tie Shan Dong San Road, Dalian Economic and Technological Development Zone, Dalian, China(P.R.C.)",
+      "established_on": "2010-06-01",
+      "place": "gn-1814087",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgmnp",
@@ -3365,13 +3622,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 373241,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2021.04, 최근사업연도말(2025.12.31) 자산총액 373,241백만원, 주요종속회사 해당. 주소: NO.346,Yaoxin Road Economic & Technical Development Zone Nanjing China. XII.1 상호 표기: LG Magna Nanjing e-Powertrain Vehicle Components Co., Ltd.(LGMNP).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "NO.346,Yaoxin Road Economic & Technical Development Zone Nanjing China",
+      "established_on": "2021-04-01",
+      "place": "gn-1799962",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgitin",
@@ -3392,13 +3658,22 @@
       "serves_segments": [
         "lg_electronics_innotek"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 131517,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 2000.10, 최근사업연도말(2025.12.31) 자산총액 131,517백만원, 주요종속회사 해당. 주소: Bekasi International Estate Block C8 NO.12&12A Lemahabang Bekasi Timur 17550 Jawa Barat, Indonesia.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Bekasi International Estate Block C8 NO.12&12A Lemahabang Bekasi Timur 17550 Jawa Barat, Indonesia",
+      "established_on": "2000-10-01",
+      "place": "gn-1649378",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgitvh",
@@ -3433,7 +3708,21 @@
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 2016.09, 최근사업연도말(2025.12.31) 자산총액 2,651,620백만원, 주요종속회사 해당. 주소: Lot I-4, Trang Due Industrial Park, a part of Dinh Vu - Cat Hai Economic Zone, Hong Phong Commune, An Duong district, Hai Phong City, Vietnam. XII.1 상호 표기: LG Innotek Vietnam Haiphong Co., Ltd.(LGITVH). II.3.2 다 (2)에 '베트남 하이퐁(LGEVH, LGITVH)'로 명시. II.3.2 가: 카메라모듈 주요 생산지 한국·중국·베트남. 요약 재무정보는 연결주석 1(2) 주요 종속기업의 재무정보(내부거래 제거 전, 매출은 중단사업 관련 매출 제외). 전기(2024): 자산 2,021,900 / 부채 798,672 / 매출 5,419,525 / 당기순손익 187,974.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Lot I-4, Trang Due Industrial Park, a part of Dinh Vu - Cat Hai Economic Zone, Hong Phong Commune, An Duong district, Hai Phong City, Vietnam",
+      "established_on": "2016-09-01",
+      "place": "gn-1581298",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 2021900,
+          "total_liabilities": 798672,
+          "revenue": 5419525,
+          "net_income": 187974
+        }
+      ]
     },
     {
       "key": "lg_electronics_lgewr",
@@ -3451,13 +3740,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 333503,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 같은 국가에 '전자제품 생산' 종속기업이 2개여서 II.3.2 가 생산지 표(폴란드: TV(MS))만으로 담당 품목·사업부문을 특정할 수 없어 serves_segments 비움. XII.1: 설립 2005.10, 최근사업연도말(2025.12.31) 자산총액 333,503백만원, 주요종속회사 해당. 주소: ul LG Electronics 1-2, Biskupice Podgorne, 55-040 Kobierzyce, Poland. II.3.2 다 (2)에 '폴란드 므와바/브로츠와프(LGEWR, LGITPO)'로 명시.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "ul LG Electronics 1-2, Biskupice Podgorne, 55-040 Kobierzyce, Poland",
+      "established_on": "2005-10-01",
+      "place": "wd-q983733",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgitpo",
@@ -3478,13 +3776,22 @@
       "serves_segments": [
         "lg_electronics_innotek"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 119678,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 2005.09, 최근사업연도말(2025.12.31) 자산총액 119,678백만원, 주요종속회사 해당. 주소: ul.Seulska 2, Biskupice Podgorne 55-040 Kobierzyce, Poland. XII.1 상호 표기: LG Innotek Poland Sp. z o.o.(LGITPO). II.3.2 다 (2)에 '폴란드 므와바/브로츠와프(LGEWR, LGITPO)'로 명시.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "ul.Seulska 2, Biskupice Podgorne 55-040 Kobierzyce, Poland",
+      "established_on": "2005-09-01",
+      "place": "wd-q983733",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_zkw_lichtsysteme",
@@ -3519,7 +3826,21 @@
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2015.07, 최근사업연도말(2025.12.31) 자산총액 956,366백만원, 주요종속회사 해당. 주소: Scheibbser Str.17, 3250 Wieselburg, Austria. II.3.2 다 (2)에 '오스트리아 비젤버그/비너노이슈타트'가 생산 거점으로 기재. II.3.2 가: VS 주요 생산지에 오스트리아 포함. 요약 재무정보는 연결주석 1(2) 주요 종속기업의 재무정보(내부거래 제거 전, 매출은 중단사업 관련 매출 제외). 전기(2024): 자산 1,080,541 / 부채 620,067 / 매출 824,586 / 당기순손익 12,749.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Scheibbser Str.17, 3250 Wieselburg, Austria",
+      "established_on": "2015-07-01",
+      "place": "wd-q661734",
+      "place_basis": "주소",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 1080541,
+          "total_liabilities": 620067,
+          "revenue": 824586,
+          "net_income": 12749
+        }
+      ]
     },
     {
       "key": "lg_electronics_zkw_slovakia",
@@ -3540,13 +3861,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 552023,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2006.07, 최근사업연도말(2025.12.31) 자산총액 552,023백만원, 주요종속회사 해당. 주소: Bedzianska cesta 679/375, 956 31 Krusovce, Slovakia. II.3.2 다 (2)에 '슬로바키아 크르소비체'가 생산 거점으로 기재.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Bedzianska cesta 679/375, 956 31 Krusovce, Slovakia",
+      "established_on": "2006-07-01",
+      "place": "wd-q764102",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_kes_cz",
@@ -3567,13 +3897,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 75037,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 1992.06, 최근사업연도말(2025.12.31) 자산총액 75,037백만원, 주요종속회사 해당. 주소: Popinecka 983/30 CZ-739 32 Vratimov, Czech Republic.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Popinecka 983/30 CZ-739 32 Vratimov, Czech Republic",
+      "established_on": "1992-06-01",
+      "place": "gn-3062497",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_kes_poland",
@@ -3594,13 +3933,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 196,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2018.06, 최근사업연도말(2025.12.31) 자산총액 196백만원, 주요종속회사 해당 없음. 주소: Pszowska 92, 44-300 Wodzislaw Slaski, Poland.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Pszowska 92, 44-300 Wodzislaw Slaski, Poland",
+      "established_on": "2018-06-01",
+      "place": "gn-3081677",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_ace_rna_hungary",
@@ -3621,13 +3969,22 @@
       "serves_segments": [
         "lg_electronics_es"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4629,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '공기조화장치' → II.1의 ES(에어컨, HVAC 등) 사업부문에 대응. XII.1 주요사업 표기: '공조장치 생산 및 판매'. XII.1: 설립 2022.01, 최근사업연도말(2025.12.31) 자산총액 4,629백만원, 주요종속회사 해당 없음. 주소: 1027 Budapest, Bem Jozsef utca 9, Hungary.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "1027 Budapest, Bem Jozsef utca 9, Hungary",
+      "established_on": "2022-01-01",
+      "place": "gn-3054643",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgmhp",
@@ -3648,13 +4005,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 55081,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1 주요사업 표기: '자동차용 기타 부품 및 액세서리 제조'. XII.1: 설립 2023.07, 최근사업연도말(2025.12.31) 자산총액 55,081백만원, 주요종속회사 해당 없음. 주소: 3526 Miskolc, Arany Janos ter 1. C-D. fszt. Hungary. XII.1 상호 표기: LG Magna e-Powertrain Hungary Ltd.(LGMHP).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "3526 Miskolc, Arany Janos ter 1. C-D. fszt. Hungary",
+      "established_on": "2023-07-01",
+      "place": "gn-717582",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_group",
@@ -3673,14 +4039,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 36203,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 1984.09, 최근사업연도말(2025.12.31) 자산총액 36,203백만원, 주요종속회사 해당 없음. 주소: Industrivein 1, 3300 Hokksund, Norway. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Industrivein 1, 3300 Hokksund, Norway",
+      "established_on": "1984-09-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_technology",
@@ -3699,14 +4074,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 9523,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2005.11, 최근사업연도말(2025.12.31) 자산총액 9,523백만원, 주요종속회사 해당 없음. 주소: Loesmoen 3300 HOKKSUND. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Loesmoen 3300 HOKKSUND",
+      "established_on": "2005-11-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_property",
@@ -3732,7 +4116,11 @@
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Loesmoen Industriomrade 3300 HOKKSUND",
+      "established_on": "1992-07-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_norteam_holding",
@@ -3758,7 +4146,11 @@
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Galtungveien 65, 1651 Sellebakk, Fredrikstad",
+      "established_on": "2022-04-01",
+      "place": "gn-3156529",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_norteam_eiendom",
@@ -3777,14 +4169,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 871,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). 법인명에 Holding/Property/Eiendom/Logistics가 포함되어 실제 제조법인이 아닐 가능성이 있으나 인쇄된 업종대로 수록. XII.1: 설립 2021.06, 최근사업연도말(2025.12.31) 자산총액 871백만원, 주요종속회사 해당 없음. 주소: Galtungveien 65, 1651 Sellebakk, Fredrikstad. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Galtungveien 65, 1651 Sellebakk, Fredrikstad",
+      "established_on": "2021-06-01",
+      "place": "gn-3156529",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_flowform",
@@ -3810,7 +4211,11 @@
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Galtungveien 65, 1651 Sellebakk, Fredrikstad",
+      "established_on": "2021-06-01",
+      "place": "gn-3156529",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_hotwater_as",
@@ -3829,14 +4234,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 41885,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2003.07, 최근사업연도말(2025.12.31) 자산총액 41,885백만원, 주요종속회사 해당 없음. 주소: Loesmoen 3300 HOKKSUND. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Loesmoen 3300 HOKKSUND",
+      "established_on": "2003-07-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_energy",
@@ -3855,14 +4269,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 755,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2020.05, 최근사업연도말(2025.12.31) 자산총액 755백만원, 주요종속회사 해당 없음. 주소: Industriveien 1 3300 HOKKSUND. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Industriveien 1 3300 HOKKSUND",
+      "established_on": "2020-05-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_onetank",
@@ -3881,14 +4304,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 12,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2018.04, 최근사업연도말(2025.12.31) 자산총액 12백만원, 주요종속회사 해당 없음. 주소: Industriveien 1 3300 HOKKSUND. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Industriveien 1 3300 HOKKSUND",
+      "established_on": "2018-04-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_logistics",
@@ -3907,14 +4339,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 8859,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). 법인명에 Holding/Property/Eiendom/Logistics가 포함되어 실제 제조법인이 아닐 가능성이 있으나 인쇄된 업종대로 수록. XII.1: 설립 2023.02, 최근사업연도말(2025.12.31) 자산총액 8,859백만원, 주요종속회사 해당 없음. 주소: Industriveien 1 3300 HOKKSUND. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Industriveien 1 3300 HOKKSUND",
+      "established_on": "2023-02-01",
+      "place": "wd-q1310876",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_hotwater_oy",
@@ -3933,14 +4374,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 526,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2022.02, 최근사업연도말(2025.12.31) 자산총액 526백만원, 주요종속회사 해당 없음. 주소: Niittyvillankuja 4, 01510 Vantaa, Finland. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Niittyvillankuja 4, 01510 Vantaa, Finland",
+      "established_on": "2022-02-01",
+      "place": "gn-632453",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_sweden_holding",
@@ -3966,7 +4416,11 @@
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Stromsbergsgatan 4, 662 34 AMAL",
+      "established_on": "2021-02-01",
+      "place": "gn-2726240",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_hotwater_ab",
@@ -3985,14 +4439,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5610,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2001.08, 최근사업연도말(2025.12.31) 자산총액 5,610백만원, 주요종속회사 해당 없음. 주소: Stromsbergsgatan 4, 662 34 AMAL. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Stromsbergsgatan 4, 662 34 AMAL",
+      "established_on": "2001-08-01",
+      "place": "gn-2726240",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_hotwater_uk",
@@ -4011,14 +4474,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 6249,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 1993.12, 최근사업연도말(2025.12.31) 자산총액 6,249백만원, 주요종속회사 해당 없음. 주소: 1A, The Riverside Business Centre, Lowestoft, Suffolk, England. XII.1 상호 표기: OSO Hotwater(U.K.) Ltd. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "1A, The Riverside Business Centre, Lowestoft, Suffolk, England",
+      "established_on": "1993-12-01",
+      "place": "gn-2643490",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgitmx",
@@ -4039,13 +4511,22 @@
       "serves_segments": [
         "lg_electronics_innotek"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 372282,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "엘지이노텍㈜와 그 종속기업(연결주석 1 (*1)) → 이노텍 보고부문. 지분율 40.8%는 연결회사 유효지분율(사실상 지배력). XII.1: 설립 2013.06, 최근사업연도말(2025.12.31) 자산총액 372,282백만원, 주요종속회사 해당. 주소: Avenida 2 Oriente #4, Nuevo Parque Industrial San Juan, San Juan del Rio, Queretaro C.P. 76806, Mexico. XII.1 상호 표기: LG Innotek Mexico S.A. de C.V.(LGITMX). II.3.2 다 (2)에 '멕시코 … 산후안델리오(LGITMX)'로 명시.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Avenida 2 Oriente #4, Nuevo Parque Industrial San Juan, San Juan del Rio, Queretaro C.P. 76806, Mexico",
+      "established_on": "2013-06-01",
+      "place": "gn-3518692",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_zkw_mexico",
@@ -4066,13 +4547,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 676110,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1: 설립 2014.03, 최근사업연도말(2025.12.31) 자산총액 676,110백만원, 주요종속회사 해당. 주소: Av. Mineral de Penafiel No.1, Parque Industrial Santa Fe IV, Silao, Guanajuato, Mexico. XII.1 상호 표기: ZKW Mexico S.A. de C.V.. II.3.2 다 (2)에 '멕시코 … 실라오'가 생산 거점으로 기재.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Av. Mineral de Penafiel No.1, Parque Industrial Santa Fe IV, Silao, Guanajuato, Mexico",
+      "established_on": "2014-03-01",
+      "place": "gn-3983058",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgmpm",
@@ -4093,13 +4583,22 @@
       "serves_segments": [
         "lg_electronics_vs"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 388666,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '자동차 부품' → II.1의 VS(차량용 부품) 사업부문에 대응. XII.1 주요사업 표기: '자동차부품 제조 및 판매'. XII.1: 설립 2022.02, 최근사업연도말(2025.12.31) 자산총액 388,666백만원, 주요종속회사 해당. 주소: Av. Olimpia 2312 Parque Industrial Santa Maria 2da Etapa, Ramos Arizpe, Coahuila, Mexico. XII.1 상호 표기: LG Magna e-Powertrain Mexico S.A. DE C.V.(LGMPM).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Av. Olimpia 2312 Parque Industrial Santa Maria 2da Etapa, Ramos Arizpe, Coahuila, Mexico",
+      "established_on": "2022-02-01",
+      "place": "gn-3991043",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_ace_rna_us",
@@ -4120,13 +4619,22 @@
       "serves_segments": [
         "lg_electronics_es"
       ],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 24114,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종 '공기조화장치' → II.1의 ES(에어컨, HVAC 등) 사업부문에 대응. XII.1 주요사업 표기: '냉동기, 공조기류 제조'. XII.1: 설립 2023.08, 최근사업연도말(2025.12.31) 자산총액 24,114백만원, 주요종속회사 해당 없음. 주소: 8735 DUNWOODY PLACE STE R, ATLANTA, GA, 30350, USA. XII.1 상호 표기: ACE R&A US INC.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "8735 DUNWOODY PLACE STE R, ATLANTA, GA, 30350, USA",
+      "established_on": "2023-08-01",
+      "place": "gn-4180439",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_canada_holding",
@@ -4145,14 +4653,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 29,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). 법인명에 Holding/Property/Eiendom/Logistics가 포함되어 실제 제조법인이 아닐 가능성이 있으나 인쇄된 업종대로 수록. XII.1: 설립 2023.09, 최근사업연도말(2025.12.31) 자산총액 29백만원, 주요종속회사 해당 없음. 주소: 10 McIlveen Drive, Saint John, New Brunswick, Canada. XII.1 상호 표기: OSO Hotwater Canada Holding Inc. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "10 McIlveen Drive, Saint John, New Brunswick, Canada",
+      "established_on": "2023-09-01",
+      "place": "gn-6138517",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_oso_hotwater_ca",
@@ -4171,14 +4688,23 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1499,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "OSO Group AS 및 그 종속기업(2025-09-30 지분 100% 취득, 연결주석 38) 16개사 모두에 연결주석 1과 XII.1이 동일한 업종 '온수 솔루션 제품 생산 및 판매'를 일괄 기재. 개별 법인의 실제 생산 여부는 문서로 구분되지 않음. 담당 사업본부는 업종 문구에 없어 serves_segments 비움(I.2 연혁에 'OSO社 인수…유럽 HVAC 사업 확대'로만 언급). XII.1: 설립 2023.09, 최근사업연도말(2025.12.31) 자산총액 1,499백만원, 주요종속회사 해당 없음. 주소: 10 McIlveen Drive, Saint John, New Brunswick, Canada. XII.1 상호 표기: OSO Hotwater Inc. 당기 중 신규 연결(2024말 지분율 없음).",
       "_caveat": "group_label",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "10 McIlveen Drive, Saint John, New Brunswick, Canada",
+      "established_on": "2023-09-01",
+      "place": "gn-6138517",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgeeg",
@@ -4197,13 +4723,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 302196,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 소재국이 II.3.2 가 생산능력 표의 주요 생산지에 없어 품목·사업부문을 특정할 수 없음(serves_segments 비움). XII.1: 설립 1990.11, 최근사업연도말(2025.12.31) 자산총액 302,196백만원, 주요종속회사 해당. 주소: Plot N2 Zezenya, Altajamoat Industrial Park, 10th Of Ramadan City, Egypt. II.3.2 다 (2)에 '이집트 텐스오브라마단시티'가 생산 거점으로 기재.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "Plot N2 Zezenya, Altajamoat Industrial Park, 10th Of Ramadan City, Egypt",
+      "established_on": "1990-11-01",
+      "place": "gn-353229",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgesa",
@@ -4222,13 +4757,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 77469,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 소재국이 II.3.2 가 생산능력 표의 주요 생산지에 없어 품목·사업부문을 특정할 수 없음(serves_segments 비움). XII.1: 설립 1996.10, 최근사업연도말(2025.12.31) 자산총액 77,469백만원, 주요종속회사 해당. 주소: 162 Tonetti St, Halfway House, Midrand, South Africa. II.3.2 다 (2)에 '남아프리카 더반'이 생산 거점으로 기재(등기 주소는 Midrand).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "162 Tonetti St, Halfway House, Midrand, South Africa",
+      "established_on": "1996-10-01",
+      "place": "gn-1105776",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgesr",
@@ -4271,13 +4815,22 @@
       "consolidation": "종속기업",
       "share_ratio": 1.0,
       "serves_segments": [],
-      "financials": null,
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1033934,
+        "raw_unit": "백만원"
+      },
       "source": "lg_electronics-2025-ar",
       "source_page": "연결주석 1(1) 연결대상 종속기업 현황; XII.1 연결대상 종속회사 현황(상세); II.3.2 가·다",
       "note": "업종은 '전자제품' 일반 표기. 소재국이 II.3.2 가 생산능력 표의 주요 생산지에 없어 품목·사업부문을 특정할 수 없음(serves_segments 비움). XII.1: 설립 2004.12, 최근사업연도말(2025.12.31) 자산총액 1,033,934백만원, 주요종속회사 해당. 주소: 143160, Russian Federation, Moscow region, Ruza municipal district, territory of Minsk highway, kilometer 86, house 9. XII.1 상호 표기: LG Electronics RUS, LLC(LGERA). II.3.2 다 (2)에 'CIS 루자'가 생산 거점으로 기재.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "address": "143160, Russian Federation, Moscow region, Ruza municipal district, territory of Minsk highway, kilometer 86, house 9",
+      "established_on": "2004-12-01",
+      "place": "gn-500303",
+      "place_basis": "주소"
     },
     {
       "key": "lg_electronics_lgdisplay",
@@ -4310,7 +4863,17 @@
       "note": "연결주석 14 (2) '관계의 성격': 디스플레이 제품의 생산 및 공급. 지분율 36.7% (결산월 12월). 담당 사업본부는 문서에 없어 serves_segments 비움. 요약 재무정보는 연결주석 14 (4) '엘지디스플레이㈜와 그 종속기업'의 조정된 요약 재무정보(연결 기준, 당기순이익은 비지배지분 포함 303,807, 지배기업 소유주지분 226,312). 전기(2024): 자산 32,859,566 / 부채 24,786,759 / 매출 26,615,347 / 당기순손익 (2,409,300). II.3.1에 MS LCD 모듈·VS Display 패널의 주요 매입처로 기재(LG계열).",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "financials_more": [
+        {
+          "fiscal_year": 2024,
+          "currency": "KRW",
+          "total_assets": 32859566,
+          "total_liabilities": 24786759,
+          "revenue": 26615347,
+          "net_income": -2409300
+        }
+      ]
     },
     {
       "key": "lg_electronics_hlds",
@@ -4477,7 +5040,9 @@
         }
       ],
       "note": "표 인쇄 행: 'LG디지털파크 | 경기도 평택시 진위면 엘지로 222' (비고 'LG전자 및 국내자회사'). II.7: '2025년말 기준 LG전자 국내 5개 생산사업장(평택 디지털파크, 평택칠러, 구미 퓨처파크1, 창원 LG스마트파크1, 창원 LG스마트파크2), LG마그나 인천 캠퍼스와 3개 연구소(서초 R&D 캠퍼스, 사이언스파크, 가산 R&D 캠퍼스)는 국제 에너지경영시스템 인증(ISO50001)을 유지'. 사업보고서는 사업장별 품목·사업본부·면적·장부가액·인원·생산능력을 인쇄하지 않음(주요 국내사업장 표의 비고는 'LG전자 및 국내자회사'뿐). products·serves_segments(VS)는 공시가 아니라 회사 뉴스룸(2023-08-08) '평택 LG디지털파크 전장 부품 생산라인 견학 프로그램' 문구와 지속가능경영보고서 p.136 SHEE·품질 인증 현황의 '평택 … IATF 16949'(자동차 품질인증) 표기에 근거한 대응이며, 사업본부를 직접 명시한 문장은 아님. 뉴스룸(2023-01-08, CEO 간담회 기사)에는 '경기도 평택 LG디지털파크 내 (전기차 충전기) 생산라인을 구축' 문구도 있으나 현재 가동 여부는 확인하지 못함. 같은 부지에 생산기술원·러닝센터가 있다고 뉴스룸(2025-06-23, 2023-08-08)이 표기. 지속가능경영보고서 p.39 수자원 리스크 표는 '국내(디지털파크…)'를 생산사업장 30개소에 포함.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1838343",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_pyeongtaek_chiller",
@@ -4520,7 +5085,9 @@
         }
       ],
       "note": "표 인쇄 행: '칠러/ESS사업장 | 경기도 평택시 진위면 가곡리 760'. II.7: '2025년말 기준 LG전자 국내 5개 생산사업장(평택 디지털파크, 평택칠러, 구미 퓨처파크1, 창원 LG스마트파크1, 창원 LG스마트파크2), LG마그나 인천 캠퍼스와 3개 연구소(서초 R&D 캠퍼스, 사이언스파크, 가산 R&D 캠퍼스)는 국제 에너지경영시스템 인증(ISO50001)을 유지'. 사업보고서는 사업장별 품목·사업본부·면적·장부가액·인원·생산능력을 인쇄하지 않음(주요 국내사업장 표의 비고는 'LG전자 및 국내자회사'뿐). 품목·사업본부는 회사 뉴스룸(2025-01-02, ES사업본부 소개 기사): 'LG전자 평택 공장에서는 데이터센터는 물론 대형 상가, 오피스 시설, 발전소 등에 들어가는 다양한 칠러 제품을 생산 … 주요 생산 품목으로는 터보 칠러, 흡수식 칠러, 스크류 칠러 … 평택 공장의 연간 최대 생산량은 칠러 기준으로 1,000대 수준' (같은 문구가 2024-12-02 보도자료에도 있음). 뉴스룸(2026-10-01): '평택과 창원 공장에도 공랭식 칠러 생산라인을 신규 구축 … 올해 말까지 평택과 창원 공장 내에 단계적으로 확대'. 지속가능경영보고서 p.7은 칠러를 ES본부 주요 제품으로 열거. product key는 칠러 전용 키가 없어 ES부문의 air_conditioner(HVAC)로 대응시킨 것이며, 연 1,000대는 II.3.2 에어컨 생산능력(천 대 단위)과 품목이 달라 production 레코드로 만들지 않음. 사업장명에 ESS가 들어 있으나 ESS 생산 여부는 읽은 문서에 없음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1838343",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi",
@@ -4558,7 +5125,9 @@
         }
       ],
       "note": "표 인쇄 행: 'LG퓨처파크 | 경상북도 구미시 수출대로 168'. II.7: '2025년말 기준 LG전자 국내 5개 생산사업장(평택 디지털파크, 평택칠러, 구미 퓨처파크1, 창원 LG스마트파크1, 창원 LG스마트파크2), LG마그나 인천 캠퍼스와 3개 연구소(서초 R&D 캠퍼스, 사이언스파크, 가산 R&D 캠퍼스)는 국제 에너지경영시스템 인증(ISO50001)을 유지'. 사업보고서는 사업장별 품목·사업본부·면적·장부가액·인원·생산능력을 인쇄하지 않음(주요 국내사업장 표의 비고는 'LG전자 및 국내자회사'뿐). II.3.2 가. 생산능력 표는 MS부문 TV의 주요 생산지를 '한국, 멕시코, 폴란드, 브라질, 인도네시아'로 인쇄(사업장명 없음). products·serves_segments(MS)는 회사 뉴스룸(2020-05-20) '글로벌 TV 생산의 마더 팩토리인 구미사업장 … 구미사업장 TV/사이니지 생산라인은 기존 6개에서 4개 라인으로 조절하고 롤러블, 월페이퍼 등 최상위 프리미엄 TV와 의료용 모니터를 전담 생산'에 근거한 대응으로, 2020년 문구이며 현재 라인 수·품목은 확인하지 못함(같은 기사에 태양광 모듈 생산라인 언급도 있으나 현황 미확인). 홈페이지 국내사업장 페이지는 'LG퓨처파크1 : 경상북도 구미시 수출대로 168, LG퓨처파크2 : 경상북도 구미시 산호대로 354-18' 두 주소를 표기하나, 사업보고서가 생산사업장으로 든 것은 퓨처파크1뿐이라 퓨처파크2는 별도 레코드로 만들지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_changwon1",
@@ -4602,7 +5171,9 @@
         }
       ],
       "note": "표 인쇄 행: 'LG스마트파크 | LG스마트파크1 : 경상남도 창원시 성산구 성산패총로 170'. II.7: '2025년말 기준 LG전자 국내 5개 생산사업장(평택 디지털파크, 평택칠러, 구미 퓨처파크1, 창원 LG스마트파크1, 창원 LG스마트파크2), LG마그나 인천 캠퍼스와 3개 연구소(서초 R&D 캠퍼스, 사이언스파크, 가산 R&D 캠퍼스)는 국제 에너지경영시스템 인증(ISO50001)을 유지'. 사업보고서는 사업장별 품목·사업본부·면적·장부가액·인원·생산능력을 인쇄하지 않음(주요 국내사업장 표의 비고는 'LG전자 및 국내자회사'뿐). II.3.2 가. 표는 HS부문 냉장고의 주요 생산지를 '한국, 인도, 중국, 멕시코'로 인쇄(사업장명 없음). 품목·사업본부는 회사 뉴스룸에 근거: (2021-09-16) 'LG스마트파크(경상남도 창원시 성산구 성산패총로 170) … 주방가전을 생산하는 기존 창원1사업장을 친환경 스마트공장으로 전환 … 통합생산동이 최종 완공되면 최대 200만대 수준이던 기존 창원1사업장의 연간 생산능력은 300만대 이상으로'; (2022-03-31) '냉장고를 생산하는 LG스마트파크 … 냉장고 모델 58종을 한 라인에서 동시에 생산'; (2021-12-01) 'LG스마트파크에선 냉장고뿐만 아니라 LG 시그니처 냉장고, 정수기 제품이 … 생산'. 당시 조직은 H&A사업본부(현 HS)로 표기. '200만대→300만대 이상'은 2021년 보도자료의 계획 수치이고 품목 구분·기준연도가 공시 생산능력과 달라 production 레코드로 만들지 않음. 지속가능경영보고서 p.136·p.39는 '창원1'을 국내 생산사업장으로 열거.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1846326",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_changwon2",
@@ -4641,7 +5212,9 @@
         }
       ],
       "note": "표 인쇄 행: 'LG스마트파크 | LG스마트파크2 : 경상남도 창원시 성산구 완암로 84'. II.7: '2025년말 기준 LG전자 국내 5개 생산사업장(평택 디지털파크, 평택칠러, 구미 퓨처파크1, 창원 LG스마트파크1, 창원 LG스마트파크2), LG마그나 인천 캠퍼스와 3개 연구소(서초 R&D 캠퍼스, 사이언스파크, 가산 R&D 캠퍼스)는 국제 에너지경영시스템 인증(ISO50001)을 유지'. 사업보고서는 사업장별 품목·사업본부·면적·장부가액·인원·생산능력을 인쇄하지 않음(주요 국내사업장 표의 비고는 'LG전자 및 국내자회사'뿐). 창원2만을 특정해 생산 품목을 적은 문장은 이번에 연 문서에 없음. 창원 전체(1·2 구분 없음)에 대해서는 II.3.2 가. 표가 세탁기(한국, 중국, 태국, 미국)·에어컨(한국, 인도, 중국, 태국)의 생산지에 한국을 포함하고, 회사 뉴스룸이 '경남 창원의 LG전자 에어컨 생산라인 … 지난 4월부터 풀가동'(2026-05-20), '평택과 창원 공장에도 공랭식 칠러 생산라인을 신규 구축'(2026-10-01)이라고 표기. 뉴스룸(2021-01-20)은 창원2사업장에 세탁기·건조기·스타일러·청소기 등을 시험하는 생활가전 통합시험실(연면적 약 1만8천8백㎡, 약 5백억 원) 구축을 발표(시험시설이며 생산 품목 표기는 아님). 따라서 products·serves_segments는 비워 둠. 지속가능경영보고서 p.136·p.39는 '창원2'를 국내 생산사업장으로 열거.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1846326",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi_innotek1",
@@ -4675,7 +5248,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '구미1공장 | 경상북도 구미시 수출대로7길 50-9' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 구미로 인쇄된 품목: Camera Module(구미, 중국, 베트남), 반도체기판(구미), Tape Substrate(구미), Photomask(구미). 공장(1·1A·2·3·4)별 품목 구분은 인쇄되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi_innotek1a",
@@ -4709,7 +5284,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '구미1A공장 | 경상북도 구미시 수출대로9길 66' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 구미로 인쇄된 품목: Camera Module(구미, 중국, 베트남), 반도체기판(구미), Tape Substrate(구미), Photomask(구미). 공장(1·1A·2·3·4)별 품목 구분은 인쇄되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi_innotek2",
@@ -4743,7 +5320,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '구미2공장 | 경상북도 구미시 옥계2공단로 221' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 구미로 인쇄된 품목: Camera Module(구미, 중국, 베트남), 반도체기판(구미), Tape Substrate(구미), Photomask(구미). 공장(1·1A·2·3·4)별 품목 구분은 인쇄되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi_innotek3",
@@ -4777,7 +5356,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '구미3공장 | 경상북도 구미시 옥계2공단로 174' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 구미로 인쇄된 품목: Camera Module(구미, 중국, 베트남), 반도체기판(구미), Tape Substrate(구미), Photomask(구미). 공장(1·1A·2·3·4)별 품목 구분은 인쇄되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gumi_innotek4",
@@ -4811,7 +5392,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '구미4공장 | 경상북도 구미시 산호대로 77' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 구미로 인쇄된 품목: Camera Module(구미, 중국, 베트남), 반도체기판(구미), Tape Substrate(구미), Photomask(구미). 공장(1·1A·2·3·4)별 품목 구분은 인쇄되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1842225",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_gwangju_innotek",
@@ -4845,7 +5428,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '광주공장 | 광주광역시 광산구 하남산단5번로 26' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 표의 '사업소' 열에서 광주로 인쇄된 품목: 모터/센서(광주, 중국, 멕시코), 차량통신(광주). 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1841811",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_paju_innotek",
@@ -4879,7 +5464,9 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '파주공장 | 경기도 파주시 문산읍 휴암로 570' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 생산능력·생산실적 표의 '사업소' 열에 파주는 나오지 않아, 파주에서 무엇을 생산하는지는 두 문서에서 확인되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1840898",
+      "place_basis": "생산지"
     },
     {
       "key": "lg_electronics_site_kr_paju_innotek_c7",
@@ -4913,7 +5500,3643 @@
         }
       ],
       "note": "LG전자 사업보고서 표 '이노텍' 구분 인쇄 행: '파주C7공장 | 경기도 파주시 월롱면 엘지로 245' (LG이노텍 사업보고서 II.3 라.(1)에 같은 이름·주소로 인쇄). 지배회사 LG전자의 사업장이 아니라 이미 등록된 종속기업 lg_electronics_lginnotek(지배지분 40.8%)의 사업장이므로 consolidation은 '종속기업'으로 두고 owner_entity로 연결함. LG이노텍 사업보고서 II.3 가·나 생산능력·생산실적 표의 '사업소' 열에 파주는 나오지 않아, 파주에서 무엇을 생산하는지는 두 문서에서 확인되지 않음. 면적·장부가액·인원·공장별 생산능력은 두 문서 모두 인쇄하지 않음.",
-      "_round6": true
+      "_round6": true,
+      "place": "gn-1840898",
+      "place_basis": "생산지"
+    },
+    {
+      "key": "lg_electronics_kr11",
+      "label": "㈜하이프라자",
+      "local_name": "㈜하이프라자",
+      "country": "KR",
+      "city": "Seoul",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 도,소매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 994291,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "서울특별시 강서구 마곡중앙5로 18",
+      "established_on": "1997-05-01",
+      "place": "gn-1835848",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr12",
+      "label": "하이엠솔루텍㈜",
+      "local_name": "하이엠솔루텍㈜",
+      "country": "KR",
+      "city": "Seoul",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "기타 일반 기계 및 장비 수리",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 106546,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "서울특별시 강서구 마곡중앙5로 18",
+      "established_on": "2006-01-01",
+      "place": "gn-1835848",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr13",
+      "label": "하이케어솔루션㈜",
+      "local_name": "하이케어솔루션㈜",
+      "country": "KR",
+      "city": "Seoul",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 124743,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "서울특별시 강서구 마곡중앙5로 18",
+      "established_on": "2021-01-01",
+      "place": "gn-1835848",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr14",
+      "label": "㈜하이텔레서비스",
+      "local_name": "㈜하이텔레서비스",
+      "country": "KR",
+      "city": "Seoul",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "콜센터 및 텔레마케팅 서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 41883,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "서울특별시 강서구 마곡중앙5로 18",
+      "established_on": "2009-12-01",
+      "place": "gn-1835848",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr15",
+      "label": "이노위드㈜",
+      "local_name": "이노위드㈜",
+      "country": "KR",
+      "city": "Gwangju",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5512,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "광주광역시 광산구 하남산단5번로 26",
+      "established_on": "2012-05-01",
+      "place": "gn-1841811",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr16",
+      "label": "㈜하누리",
+      "local_name": "㈜하누리",
+      "country": "KR",
+      "city": "Pyeongtaek",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "사업시설 유지관리",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 11008,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "경기도 평택시 진위2산단로 140",
+      "established_on": "2013-02-01",
+      "place": "gn-1838343",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr17",
+      "label": "지케이더블유라이팅시스템즈코리아 주식회사",
+      "local_name": "지케이더블유라이팅시스템즈코리아 주식회사",
+      "country": "KR",
+      "city": "Incheon",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 11553,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「자동차 조명 연구개발」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "인천광역시 서구 경명대로 322번길",
+      "established_on": "2019-07-01",
+      "place": "gn-1843564",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_kr18",
+      "label": "㈜베어로보틱스코리아",
+      "local_name": "㈜베어로보틱스코리아",
+      "country": "KR",
+      "city": "Seoul",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "상업용 로봇 제조 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.61,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 52859,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「상업용 로봇 제조 및 판매」, 상세표 「로봇 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "4F, 39-34, Seongsuil-ro, Seongdong-gu, Seoul, Republic of Korea",
+      "established_on": "2017-09-01",
+      "place": "gn-1835848",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgech",
+      "label": "LGECH (중국)",
+      "local_name": "LG Electronics (China) Co., Ltd.(LGECH)",
+      "country": "CN",
+      "city": "Beijing",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1272041,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1201, F11, Building 1, No.1 of Xidawang Road, Chaoyang District, Beijing, China(P.R.C.)",
+      "established_on": "1995-07-01",
+      "place": "gn-1816670",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgerd",
+      "label": "LGERD (중국)",
+      "local_name": "LG Electronics (China) Research and Development Center Co., Ltd.(LGERD)",
+      "country": "CN",
+      "city": "Beijing",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 15461,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Room 708, Apartment 6/F, No. 1, West Dawang Road, Chaoyang District, Beijing, China(P.R.C.)",
+      "established_on": "2002-12-01",
+      "place": "gn-1816670",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgehk",
+      "label": "LGEHK (홍콩)",
+      "local_name": "LG ELECTRONICS HK LIMITED(LGEHK)",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 44049,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "6F, Manhattan Place, 23 Wang Tai Road, Kowloon Bay, HONG KONG",
+      "established_on": "1995-03-01",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_qinggonglian_electrical_installation_engineering",
+      "label": "QINGGONGLIAN ELECTRICAL INSTALLATION ENGINEERING (중국)",
+      "local_name": "QINGGONGLIAN ELECTRICAL INSTALLATION ENGINEERING CO.,LTD.",
+      "country": "CN",
+      "city": "Tianjin",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "에어컨 설치 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 17916,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "181 Changjiang Rd, Nankai Qu, Tianjin Shi, China(P.R.C.)",
+      "established_on": "2011-05-01",
+      "place": "gn-1792947",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgitsh",
+      "label": "LGITSH (중국)",
+      "local_name": "LG Innotek Trading (Shanghai) Co.,Ltd.(LGITSH)",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전기전자 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [
+        "lg_electronics_innotek"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2653,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Room 1601, Block I, Shanghai Arch, No. 523 Loushanguan Road, Shanghai, 200051, China(P.R.C.)",
+      "established_on": "2012-07-01",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeap",
+      "label": "LGEAP (호주)",
+      "local_name": "LG ELECTRONICS AUSTRALIA PTY LIMITED(LGEAP)",
+      "country": "AU",
+      "city": "Sydney",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 321124,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2 Wonderland Drive Eastern Creek NSW 2766, Australia",
+      "established_on": "1994-05-01",
+      "place": "gn-2147714",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgjl",
+      "label": "LGJL (일본)",
+      "local_name": "LG Japan Lab. Inc.(LGJL)",
+      "country": "JP",
+      "city": "Yokohama",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 35418,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1-2-13, Takashima, Nishi-ku, Yokohama city, Kanagawa, 220-0011, Japan",
+      "established_on": "2010-09-01",
+      "place": "gn-1848354",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgejp",
+      "label": "LGEJP (일본)",
+      "local_name": "LG Electronics Japan, Inc.(LGEJP)",
+      "country": "JP",
+      "city": "Tokyo",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Kyobashi Trust Tower 15F, 2-1-3 Kyobashi, Chuo- ku,Tokyo, Japan",
+      "established_on": "1981-01-01",
+      "place": "gn-1850147",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeml",
+      "label": "LGEML (말레이시아)",
+      "local_name": "LG Electronics (M) Sdn. Bhd(LGEML)",
+      "country": "MY",
+      "city": "Kuala Lumpur",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 243486,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Level 30, Mercu Aspire, No. 3, Jalan Bangsar, KL Eco City, 59200 Kuala Lumpur, Malaysia",
+      "established_on": "2000-02-01",
+      "place": "gn-1735161",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeph",
+      "label": "LGEPH (필리핀)",
+      "local_name": "LG Electronics Philippines Inc.(LGEPH)",
+      "country": "PH",
+      "city": "Pasig City",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 122620,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "15th and 16th Floors, One Paseo Building, Paseo de Arco corner E. Rodriguez Jr. Avenue (C5), ArcoVia City, Barangay Ugong, Pasig City 1604",
+      "established_on": "1988-12-01",
+      "place": "gn-7290466",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgesl",
+      "label": "LGESL (싱가포르)",
+      "local_name": "LG Electronics Singapore Pte.Ltd.(LGESL)",
+      "country": "SG",
+      "city": "Singapore",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 81596,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "8 Temasek Boulevard, # 27-01 Suntec Tower 3, Singapore",
+      "established_on": "2004-12-01",
+      "place": "gn-1880252",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgett",
+      "label": "LGETT (대만)",
+      "local_name": "LG Electronics Taiwan Taipei Co., Ltd.(LGETT)",
+      "country": "TW",
+      "city": "Taipei",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 156605,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "6F, No. 47,Lane 3, Jihu Road, NeiHu District,Taipei City,Taiwan, R.O.C.",
+      "established_on": "2001-11-01",
+      "place": "gn-1668341",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgsi",
+      "label": "LGSI (인도)",
+      "local_name": "LG Soft India Private Limited.(LGSI)",
+      "country": "IN",
+      "city": "Bengaluru",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 108986,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Embassy Tech Square, Marathahalli-Sarjapur Outer Ring Road, Bangalore, Karnataka, India",
+      "established_on": "1998-03-01",
+      "place": "gn-1277333",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_pasig",
+      "label": "LG Electronics Pasig (필리핀)",
+      "local_name": "LG Electronics Pasig Inc.",
+      "country": "PH",
+      "city": "Pasig City",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "부동산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.38,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2171,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "15 Francisco Legaspi Street Maybunga, Pasig City, Philippines",
+      "established_on": "1997-03-01",
+      "place": "gn-7290466",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgittw",
+      "label": "LGITTW (대만)",
+      "local_name": "LG Innotek (Taiwan) Co., Ltd.(LGITTW)",
+      "country": "TW",
+      "city": "Taipei",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전기전자 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [
+        "lg_electronics_innotek"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1444,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "9F.-1~2, No.308, Zhifu Rd., Zhongshan Dist., Taipei City 104, Taiwan(R.O.C.)",
+      "established_on": "2005-11-01",
+      "place": "gn-1668341",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeid",
+      "label": "LGEID (인도네시아)",
+      "local_name": "PT. LG Electronics Service Indonesia(LGEID)",
+      "country": "ID",
+      "city": "Jakarta",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 31127,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Gandaria 8 Office Tower LT 19-D1 Kebayoran Lama Utara, Kebayoran Lama Kota ADM. Jakarta Selatan DKI Jakarta",
+      "established_on": "2014-04-01",
+      "place": "gn-1642911",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_philippines",
+      "label": "HI-M SOLUTEK PHILIPPINES (필리핀)",
+      "local_name": "HI-M SOLUTEK PHILIPPINES INC.",
+      "country": "PH",
+      "city": "Pasig City",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2887,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "15 Francisco Legaspi Street Maybunga, Pasig City, Philippines",
+      "established_on": "2016-06-01",
+      "place": "gn-7290466",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_vietnam",
+      "label": "HI-M SOLUTEK VIETNAM (베트남)",
+      "local_name": "HI-M SOLUTEK VIETNAM CO., LTD.",
+      "country": "VN",
+      "city": "Hanoi",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2259,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Unit O3517, 35th Floor, Keangnam Hanoi Landmark Tower, Plot E6, Cau Giay new urban area, Me Tri ward, Nam Tu Liem district, Hanoi, Vietnam",
+      "established_on": "2017-03-01",
+      "place": "gn-1581130",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_alphonso_labs_private",
+      "label": "Alphonso Labs (인도)",
+      "local_name": "Alphonso Labs Private Limited",
+      "country": "IN",
+      "city": "Bengaluru",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.654,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 11983,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "The Hive, Devasandra Industrial Area, 2nd Stage, K.R.Puram, Hobli, Bangalore, Karnataka, India",
+      "established_on": "2017-07-01",
+      "place": "gn-1277333",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgerc",
+      "label": "LGERC (인도네시아)",
+      "local_name": "PT LGE INDONESIA RESEARCH AND DEVELOPMENT CENTER(LGERC)",
+      "country": "ID",
+      "city": "Cikarang",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 137806,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Jalan Timor Blok E/6, Kawasan Industri MM2100, Desa/Kelurahan Jatiwangi, Kec. Cikarang Barat, Kab. Bekasi, Provinsi Jawa Barat, Indonesia, Kode Pos: 17846",
+      "established_on": "2021-11-01",
+      "place": "gn-1646678",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_cybellum_technologies",
+      "label": "Cybellum Technologies (일본)",
+      "local_name": "Cybellum Technologies Ltd.",
+      "country": "JP",
+      "city": "Tokyo",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "자동차 보안 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.795,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 3340,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「보안 S/W 제품 개발 및 판매」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "8F/13F Pacific Century Place Marunouchi, 1-11-1 Marunouchi, Chiyoda-ku, Tokyo Japan",
+      "established_on": "2021-06-01",
+      "place": "gn-1850147",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgedv",
+      "label": "LGEDV (베트남)",
+      "local_name": "LG Electronics Development Vietnam Company Limited(LGEDV)",
+      "country": "VN",
+      "city": "Hanoi",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 28889,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Floor14th, 17th to 21stOffice Tower, Lotte Mall Hanoi 272Vo Chi Cong, Phu Thuong Ward, Tay Ho District, Hanoi, Vietnam",
+      "established_on": "2022-12-01",
+      "place": "gn-1581130",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_pt_hi_m_solutek_indonesia",
+      "label": "PT HI-M SOLUTEK INDONESIA (인도네시아)",
+      "local_name": "PT HI-M SOLUTEK INDONESIA",
+      "country": "ID",
+      "city": "Jakarta",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4704,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2F, JL.PANGLIMA POLIM RAYA NO 69, MELAWAI, KEBAYORAN, INDONESIA",
+      "established_on": "2022-12-01",
+      "place": "gn-1642911",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_acerna_eco_india_private",
+      "label": "ACERNA ECO INDIA (인도)",
+      "local_name": "ACERNA ECO INDIA PRIVATE LIMITED",
+      "country": "IN",
+      "city": "Chennai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "공기조화장치 생산 및 판매",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "lg_electronics_es"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 282,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「공기조화장치 생산 및 판매」, 상세표 「공조기류 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "NO.115 W-BLOCK, 3RD AVENUE MULLAM, Anna Nagar (Chennai), Egmore Nungambakkam, Chennai- 600040, Tamil Nadu",
+      "established_on": "2025-01-01",
+      "place": "gn-1264527",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_india_private",
+      "label": "Hi-M.Solutek India (인도)",
+      "local_name": "Hi-M.Solutek India Private Limited",
+      "country": "IN",
+      "city": "Greater Noida",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 10333,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Plot No.48 Kasna, Ecotech VI, Kasna, Dadri, Gautam Buddha Nagar-201310, Uttar Pradesh, Indonesia",
+      "established_on": "2023-10-01",
+      "place": "gn-6954929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_bear_robotics_japan",
+      "label": "Bear Robotics Japan (일본)",
+      "local_name": "Bear Robotics Japan LLC",
+      "country": "JP",
+      "city": "Tokyo",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "상업용 로봇 제조 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.61,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1815,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「상업용 로봇 제조 및 판매」, 상세표 「로봇 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "5 Chome-27-5 Sendagaya, Shibuya City, Tokyo",
+      "established_on": "2024-05-01",
+      "place": "gn-1850147",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_bear_robotics",
+      "label": "Bear Robotics Pte (싱가포르)",
+      "local_name": "Bear Robotics Pte, Ltd.",
+      "country": "SG",
+      "city": "Singapore",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "상업용 로봇 제조 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.61,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 449,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「상업용 로봇 제조 및 판매」, 상세표 「로봇 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2 Shenton Way, #18-01, SGX Centre I, Singapore 068804",
+      "established_on": "2022-03-01",
+      "place": "gn-1880252",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgebn",
+      "label": "LGEBN (네덜란드)",
+      "local_name": "LG Electronics Benelux Sales B.V.(LGEBN)",
+      "country": "NL",
+      "city": "Amstelveen",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 146769,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Krijgsman 1, 1186 DM Amstelveen, The Netherlands",
+      "established_on": "2006-01-01",
+      "place": "gn-2759798",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgedg",
+      "label": "LGEDG (독일)",
+      "local_name": "LG Electronics Deutschland GmbH(LGEDG)",
+      "country": "DE",
+      "city": "Eschborn",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 581979,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Alfred-Herrhausen-Allee 3-5, Eschborn, Germany",
+      "established_on": "1980-10-01",
+      "place": "gn-2929134",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgees",
+      "label": "LGEES (스페인)",
+      "local_name": "LG Electronics Espana S.A.(LGEES)",
+      "country": "ES",
+      "city": "Madrid",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 387853,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "C/ Chile No.1 28.290 Las Rozas, Madrid, Spain",
+      "established_on": "1996-01-01",
+      "place": "gn-3117735",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeeh",
+      "label": "LGEEH (네덜란드)",
+      "local_name": "LG Electronics European Holding B.V.(LGEEH)",
+      "country": "NL",
+      "city": "Amstelveen",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "유럽지주회사",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 540199,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Krijgsman 1, 1186 DM Amstelveen, The Netherlands",
+      "established_on": "1998-09-01",
+      "place": "gn-2759798",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgesc",
+      "label": "LGESC (네덜란드)",
+      "local_name": "LG Electronics European Shared Service Center B.V.(LGESC)",
+      "country": "NL",
+      "city": "Amstelveen",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2206812,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Krijgsman 1, 1186 DM Amstelveen, The Netherlands",
+      "established_on": "1998-08-01",
+      "place": "gn-2759798",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgefs",
+      "label": "LGEFS (프랑스)",
+      "local_name": "LG Electronics France S.A.S(LGEFS)",
+      "country": "FR",
+      "city": "Courbevoie",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 396866,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "25 quai du President Paul Doumer - 92400 Courbevoie, France",
+      "established_on": "1990-12-01",
+      "place": "gn-3023141",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgehs",
+      "label": "LGEHS (그리스)",
+      "local_name": "LG ELECTRONICS HELLAS SINGLE MEMBER SA (LGEHS)",
+      "country": "GR",
+      "city": "Athens",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 102049,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Ethnarhou Makariou str., Delta Palaio Faliro, PO Box 77331, 175-01, Faleo Paliro, Athens, Greece",
+      "established_on": "2002-10-01",
+      "place": "gn-264371",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeis",
+      "label": "LGEIS (이탈리아)",
+      "local_name": "LG Electronics Italia S.P.A.(LGEIS)",
+      "country": "IT",
+      "city": "Milan",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 355963,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Via Aldo Rossi 4 - 20149 Milano, Italia",
+      "established_on": "1996-01-01",
+      "place": "gn-3173435",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgela",
+      "label": "LGELA (라트비아)",
+      "local_name": "LG Electronics Latvia LTD.(LGELA)",
+      "country": "LV",
+      "city": "Riga",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 65306,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Gustava Zemgala gatve 74A, \"Henrihs\", Riga, LV-1039, Latvia",
+      "established_on": "2006-06-01",
+      "place": "gn-456172",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgemk",
+      "label": "LGEMK (헝가리)",
+      "local_name": "LG Electronics Magyar K.F.T.(LGEMK)",
+      "country": "HU",
+      "city": "Budapest",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 215837,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "H-1097, Budapest Konyves Kalman krt 3/a, Hungary",
+      "established_on": "1992-09-01",
+      "place": "gn-3054643",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgesw",
+      "label": "LGESW (스웨덴)",
+      "local_name": "LG Electronics Nordic AB(LGESW)",
+      "country": "SE",
+      "city": "Kista",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 141435,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Esbogatan 18, Akalla, Kista, Sweden",
+      "established_on": "1999-10-01",
+      "place": "gn-2700791",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgepl",
+      "label": "LGEPL (폴란드)",
+      "local_name": "LG Electronics Polska Sp. Z.O.O(LGEPL)",
+      "country": "PL",
+      "city": "Warsaw",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 258953,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Woloska ST 22, 02-675 Warsaw, Poland",
+      "established_on": "1997-05-01",
+      "place": "gn-756135",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgept",
+      "label": "LGEPT (포르투갈)",
+      "local_name": "LG Electronics Portugal S.A.(LGEPT)",
+      "country": "PT",
+      "city": "Porto Salvo",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 117026,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Tagus Park, Av. Jacques Delors, no. 3, Edificio Inovacao I, corpo 1, 2740-122 Porto Salvo, Portugal",
+      "established_on": "2003-04-01",
+      "place": "gn-2264403",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeuk",
+      "label": "LGEUK (영국)",
+      "local_name": "LG Electronics U.K. LTD.(LGEUK)",
+      "country": "GB",
+      "city": "Weybridge",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 538088,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Velocity 2, Brooklands, Weybridge, KT13 0SL, United Kingdom",
+      "established_on": "1987-07-01",
+      "place": "gn-2634204",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgefl",
+      "label": "LGEFL (핀란드)",
+      "local_name": "LG Electronics Finland Lab Oy(LGEFL)",
+      "country": "FI",
+      "city": "Turku",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 9608,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Tykistokatu 4, 6F, 20520 Turku, Finland",
+      "established_on": "2015-06-01",
+      "place": "gn-633679",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgevg",
+      "label": "LGEVG (독일)",
+      "local_name": "LG Electronics Vehicle Components Europe GmbH (LGEVG)",
+      "country": "DE",
+      "city": "Eschborn",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "자동차 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "lg_electronics_vs"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1237025,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Frankfurter Straße 102-110, 65760 Eschborn, Germany",
+      "established_on": "2021-12-01",
+      "place": "gn-2929134",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_holding",
+      "label": "ZKW Holding (오스트리아)",
+      "local_name": "ZKW Holding GmbH",
+      "country": "AT",
+      "city": "Wieselburg",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "지주회사",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 123942,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Rottenhauser Str.8, 3250 Wieselburg, Austria",
+      "established_on": "2015-09-01",
+      "place": "wd-q661734",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_group",
+      "label": "ZKW Group (오스트리아)",
+      "local_name": "ZKW Group GmbH",
+      "country": "AT",
+      "city": "Wieselburg",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1988142,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Rottenhauser Str.8, 3250 Wieselburg, Austria",
+      "established_on": "1982-02-01",
+      "place": "wd-q661734",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_austria_immobilien_holding",
+      "label": "ZKW Austria Immobilien Holding (오스트리아)",
+      "local_name": "ZKW Austria Immobilien Holding GmbH",
+      "country": "AT",
+      "city": "Wieselburg",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "지주회사",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5719,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Rottenhauser Str.8, 3250 Wieselburg, Austria",
+      "established_on": "2016-10-01",
+      "place": "wd-q661734",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_austria_immobilien",
+      "label": "ZKW Austria Immobilien (오스트리아)",
+      "local_name": "ZKW Austria Immobilien GmbH",
+      "country": "AT",
+      "city": "Wieselburg",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "부동산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 99985,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Rottenhauser Str.8, 3250 Wieselburg, Austria",
+      "established_on": "2015-07-01",
+      "place": "wd-q661734",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_automotive_engineering_cz_s_r_o",
+      "label": "ZKW Automotive Engineering CZ s.r.o (체코)",
+      "local_name": "ZKW Automotive Engineering CZ s.r.o.",
+      "country": "CZ",
+      "city": "Olomouc",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5249,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「자동차 설계 엔지니어링」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Okruzni 1300/19, Nova Ulice, 779 00 Olomouc, Czech republic",
+      "established_on": "2021-02-01",
+      "place": "gn-3069011",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_poland",
+      "label": "HI-M SOLUTEK POLAND (폴란드)",
+      "local_name": "HI-M SOLUTEK POLAND Sp. z o.o.",
+      "country": "PL",
+      "city": "Opole",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4808,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「에어컨 서비스」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Katowicka 16/3 Opole 45-061, Poland",
+      "established_on": "2021-06-01",
+      "place": "gn-3090048",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_alphonso_uk",
+      "label": "Alphonso UK (영국)",
+      "local_name": "Alphonso UK Limited",
+      "country": "GB",
+      "city": "London",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "광고",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.654,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5634,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「마케팅」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "The Broadgate Tower, Third fl. 20 Primrose St. Londong, United Kingdom EC2A 2RS",
+      "established_on": "2022-02-01",
+      "place": "gn-2643743",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_germany",
+      "label": "Hi-M. Solutek Germany (독일)",
+      "local_name": "Hi-M. Solutek Germany GmbH",
+      "country": "DE",
+      "city": "Eschborn",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 15186,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Alfred-Herrhausen-Allee 3-5, 65760 Eschborn, Germany",
+      "established_on": "2023-09-01",
+      "place": "gn-2929134",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeck",
+      "label": "LGECK (체코)",
+      "local_name": "LG ELECTRONICS CZ, s.r.o.(LGECK)",
+      "country": "CZ",
+      "city": "Prague",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 105575,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Ceskomoravska 2420/15, 190 00 Praha 9, Czech",
+      "established_on": "2025-01-01",
+      "place": "gn-3067696",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_athom_holding",
+      "label": "Athom Holding (네덜란드)",
+      "local_name": "Athom Holding B.V.",
+      "country": "NL",
+      "city": "Enschede",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "스마트홈 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 15987,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「스마트홈 솔루션 개발 및 판매」, 상세표 「가전제품 제조, 소프트웨어 개발, 생산 및 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Oude Markt 9b, 7511 GA Enschede, Netherlands",
+      "established_on": "2014-07-01",
+      "place": "gn-2756071",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_athom",
+      "label": "Athom (네덜란드)",
+      "local_name": "Athom B.V.",
+      "country": "NL",
+      "city": "Enschede",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "스마트홈 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 9972,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「스마트홈 솔루션 개발 및 판매」, 상세표 「소프트웨어 개발, 생산 및 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Oude Markt 9b, 7511 GA Enschede, Netherlands",
+      "established_on": "2014-07-01",
+      "place": "gn-2756071",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_bear_robotics_ireland",
+      "label": "Bear Robotics Ireland (아일랜드)",
+      "local_name": "Bear Robotics Ireland Limited",
+      "country": "IE",
+      "city": "Dublin",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "상업용 로봇 제조 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.61,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1516,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「상업용 로봇 제조 및 판매」, 상세표 「로봇 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "70 SIR JOHN ROGERSONS QUAY DUBLIN",
+      "established_on": "2022-07-01",
+      "place": "gn-2964574",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeai",
+      "label": "LGEAI (미국)",
+      "local_name": "LG Electronics Alabama Inc.(LGEAI)",
+      "country": "US",
+      "city": "Huntsville",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 198519,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "201 James Record Road, Huntsville, AL 35824, U.S.A.",
+      "established_on": "1981-04-01",
+      "place": "gn-4068590",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeci",
+      "label": "LGECI (캐나다)",
+      "local_name": "LG Electronics Canada, Inc.(LGECI)",
+      "country": "CA",
+      "city": "Toronto",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 393353,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "20 Norelco Drive, North York, Ontario M9L 2X6, Canada",
+      "established_on": "1986-10-01",
+      "place": "gn-6167865",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgems",
+      "label": "LGEMS (멕시코)",
+      "local_name": "LG Electronics Mexico S.A. DE C.V.(LGEMS)",
+      "country": "MX",
+      "city": "Tlalnepantla",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 748254,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Sor Juana Ines De La Cruz No.555, San Lorenzo, Tlalnepantla, Estado De Mexico, Mexico",
+      "established_on": "1993-08-01",
+      "place": "gn-3515431",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zenith_electronics_zenith",
+      "label": "Zenith Electronics LLC.(Zenith) (미국)",
+      "local_name": "Zenith Electronics LLC.(Zenith)",
+      "country": "US",
+      "city": "Lincolnshire",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1933245,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2000 Millbrook Drive, Lincolnshire, IL, U.S.A.",
+      "established_on": "1918-12-01",
+      "place": "gn-4899983",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgitus",
+      "label": "LGITUS (미국)",
+      "local_name": "LG Innotek USA, Inc.(LGITUS)",
+      "country": "US",
+      "city": "San Jose",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전기전자 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [
+        "lg_electronics_innotek"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 37622,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2540 N 1st Street, Suite 400, San Jose, CA 95131, U.S.A.",
+      "established_on": "1994-11-01",
+      "place": "gn-5392171",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgevu",
+      "label": "LGEVU (미국)",
+      "local_name": "LG Electronics Vehicle Components U.S.A., LLC. (LGEVU)",
+      "country": "US",
+      "city": "Troy",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "자동차 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "lg_electronics_vs"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 338476,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「자동차 부품 판매」, 상세표 「자동차 부품 생산 및 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1835 Technology Dr, Troy, Michigan 48083, U.S.A.",
+      "established_on": "2017-08-01",
+      "place": "gn-5012639",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeus_power",
+      "label": "LGEUS Power (미국)",
+      "local_name": "LGEUS Power, LLC.",
+      "country": "US",
+      "city": "Englewood Cliffs",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "태양광발전사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 14333,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "111 Sylvan Avenue North Building Englewood Cliffs, New Jersey, U.S.A.",
+      "established_on": "2017-08-01",
+      "place": "gn-5097677",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_fund_i",
+      "label": "LG Electronics Fund I (미국)",
+      "local_name": "LG Electronics Fund I LLC.",
+      "country": "US",
+      "city": null,
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "lg_electronics_lg_technology_ventures",
+      "label": "LG Technology Ventures (미국)",
+      "local_name": "LG Technology Ventures LLC.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 26369,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "251 Little Falls Drive, Wilmington, DE, U.S.A.",
+      "established_on": "2018-05-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_lighting_systems_usa",
+      "label": "ZKW Lighting Systems USA (미국)",
+      "local_name": "ZKW Lighting Systems USA, Inc.",
+      "country": "US",
+      "city": "Troy",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "자동차 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [
+        "lg_electronics_vs"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 11580,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "100 West Big Beaver Road Suite 300 Troy, Michigan, U.S.A.",
+      "established_on": "2013-10-01",
+      "place": "gn-5012639",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_zkw_mexico_inmobiliaria_de_c_v",
+      "label": "ZKW Mexico Inmobiliaria (멕시코)",
+      "local_name": "ZKW Mexico Inmobiliaria, S.A. de C.V.",
+      "country": "MX",
+      "city": "Silao de la Victoria",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "부동산",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 111406,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Mineral de Penafiel No.1, Parque Industrial Santa Fe IV, Silao, Guanajuato, Mexico",
+      "established_on": "2014-03-01",
+      "place": "gn-3983058",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_magna_e_powertrain_usa",
+      "label": "LG Magna e-Powertrain USA (미국)",
+      "local_name": "LG Magna e-Powertrain USA Inc.",
+      "country": "US",
+      "city": "Troy",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "자동차 부품 판매",
+      "products": [
+        "components"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [
+        "lg_electronics_vs"
+      ],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 223456,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1835 Technology Drive, Troy, Michigan 48083, USA",
+      "established_on": "2021-04-01",
+      "place": "gn-5012639",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_alphonso",
+      "label": "Alphonso (미국)",
+      "local_name": "Alphonso Inc.",
+      "country": "US",
+      "city": "Mountain View",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "광고",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.654,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 803664,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "211 Hope Street Suite 390905 Mountain View, CA 94041, U.S.A.",
+      "established_on": "2013-01-01",
+      "place": "gn-5375480",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_innotek_fund_i",
+      "label": "LG Innotek Fund I (미국)",
+      "local_name": "LG Innotek Fund I LLC.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 136816,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「벤처투자」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "251 Little Falls Drive, City of Wilmington, County of New Castle, 19808",
+      "established_on": "2021-06-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_innotek_fund",
+      "label": "LG Innotek Fund Ⅱ (미국)",
+      "local_name": "LG Innotek Fund Ⅱ LLC.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.408,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 13317,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「벤처투자」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "251 Little Falls Drive, City of Wilmington, County of New Castle, 19808",
+      "established_on": "2024-07-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_cybellum_technologies_usa",
+      "label": "Cybellum Technologies USA (미국)",
+      "local_name": "Cybellum Technologies USA, Inc.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "자동차 보안 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.795,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 865,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「보안 S/W 제품 개발 및 판매」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "108 W. 13th Street, Suite 100 Wilmington, DE 19801 U.S.A.",
+      "established_on": "2021-03-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_fund",
+      "label": "LG Electronics Fund Ⅱ (미국)",
+      "local_name": "LG Electronics Fund Ⅱ LLC.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 31046,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "251 Little Falls Drive, Wilmington, DE, U.S.A.",
+      "established_on": "2022-02-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_mexico",
+      "label": "HI-M SOLUTEK MEXICO (멕시코)",
+      "local_name": "HI-M SOLUTEK MEXICO S DE RL DE CV.",
+      "country": "MX",
+      "city": "Ciudad Apodaca",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 6332,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Miguel Aleman KM 14.2-115, EJIDO MEZQUITAL, 66630 Cd Apodaca, N.L., Mexico",
+      "established_on": "2022-02-01",
+      "place": "gn-4018390",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_primefocus_health",
+      "label": "Primefocus Health (미국)",
+      "local_name": "Primefocus Health, Inc.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.54,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2843,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「헬스케어 투자」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1209 Orange Street-Corporation Trust Center, City of Wilmington, Country of New Castle, 19801 USA",
+      "established_on": "2023-11-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_us",
+      "label": "Hi-M.SOLUTEK US (미국)",
+      "local_name": "Hi-M.SOLUTEK US INC.",
+      "country": "US",
+      "city": "Alpharetta",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 4009,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "4625 Alexander Dr. # 215, Alpharetta, GA 30022, USA",
+      "established_on": "2023-12-01",
+      "place": "gn-4179574",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_athom_2",
+      "label": "Athom (미국)",
+      "local_name": "Athom Inc.",
+      "country": "US",
+      "city": "New York City",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "스마트홈 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1134,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「스마트홈 솔루션 개발 및 판매」, 상세표 「소프트웨어 개발, 생산 및 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "228 East 45th Street, Suite 9E New York, NY 10017 USA",
+      "established_on": "2023-02-01",
+      "place": "gn-5128581",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgear",
+      "label": "LGEAR (아르헨티나)",
+      "local_name": "LG Electronics Argentina S.A.(LGEAR)",
+      "country": "AR",
+      "city": "Buenos Aires",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 20857,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Juramento 1775, Piso 13, Ciudad Autonoma de Buenos Aires, Argentina.",
+      "established_on": "2000-07-01",
+      "place": "gn-3435910",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgecb",
+      "label": "LGECB (콜롬비아)",
+      "local_name": "LG Electronics Colombia Limitada(LGECB)",
+      "country": "CO",
+      "city": "Bogota",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 206346,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Carrera 11 No. 94A-34, Piso 8, Bogota, Cundinamarca, Colombia",
+      "established_on": "1999-11-01",
+      "place": "gn-3688689",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_brazil_ltda",
+      "label": "Hi-M.Solutek Brazil Ltda (브라질)",
+      "local_name": "Hi-M.Solutek Brazil Ltda.",
+      "country": "BR",
+      "city": "Sao Paulo",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2461,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「상업용 에어컨 SVC 및 유지보수」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "City of Sao Paulo, State of Sao Paulo, at Rua Antonio Nagib Ibrahim, n.o 350, Mezanino, Agua Branca, ZIP code: 05.036-060",
+      "established_on": "2024-09-01",
+      "place": "gn-3448439",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_alphonso_brazil_ltda",
+      "label": "ALPHONSO BRAZIL LTDA (브라질)",
+      "local_name": "ALPHONSO BRAZIL LTDA.",
+      "country": "BR",
+      "city": "Sao Paulo",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "광고",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.654,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 882,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Dr. Chucri Zaidan, 940, 16th floor, Vila Cordeiro, Sao Paulo, SP, Brazil.",
+      "established_on": "2025-03-01",
+      "place": "gn-3448439",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_honduras_s_de_r_l",
+      "label": "LG Electronics Honduras S.de R.L (온두라스)",
+      "local_name": "LG Electronics Honduras S.de R.L.",
+      "country": "HN",
+      "city": "Tegucigalpa",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.2,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Tegucigalpa, Department of Francisco Morazan, Honduras",
+      "established_on": "2000-11-01",
+      "place": "gn-3600949",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgecl",
+      "label": "LGECL (칠레)",
+      "local_name": "LG Electronics Inc Chile Limitada(LGECL)",
+      "country": "CL",
+      "city": "Santiago",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 90320,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Isidora Goyenechea 2800, Piso 10 edificio, Las Condes, Santiago, Chile",
+      "established_on": "2003-10-01",
+      "place": "gn-3871336",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeps",
+      "label": "LGEPS (파나마)",
+      "local_name": "LG Electronics Panama, S.A.(LGEPS)",
+      "country": "PA",
+      "city": "Panama City",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 155115,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Aquilino de la Guardia Street and 48 East Street, Marbella, Panama City, Republic of Panama",
+      "established_on": "1981-07-01",
+      "place": "gn-3703443",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgepr",
+      "label": "LGEPR (페루)",
+      "local_name": "LG Electronics Peru S.A.(LGEPR)",
+      "country": "PE",
+      "city": "Lima",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 152286,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Republica de Colombia No.791 Piso 12 , San Isidro, Lima, Peru",
+      "established_on": "1997-09-01",
+      "place": "gn-3936456",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgevz",
+      "label": "LGEVZ (베네수엘라)",
+      "local_name": "LG Electronics Venezuela, S.A.(LGEVZ)",
+      "country": "VE",
+      "city": "Caracas",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Francisco de Miranda, Edif. Parque Avila, piso 10, Los Palos Grandes, Caracas, Venezuela",
+      "established_on": "2009-07-01",
+      "place": "gn-3646738",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_consulting",
+      "label": "LG Consulting (파나마)",
+      "local_name": "LG Consulting Corp.",
+      "country": "PA",
+      "city": "Panama City",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2821,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Aquilino de la Guardia Street and 48 East Street, Marbella, Panama City, Republic of Panama",
+      "established_on": "2006-07-01",
+      "place": "gn-3703443",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_guatemala",
+      "label": "LG Electronics Guatemala, S.A (과테말라)",
+      "local_name": "LG Electronics Guatemala, S.A.",
+      "country": "GT",
+      "city": "Guatemala City",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 5260,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Boulevard Los Proceres 24-69 zona 10, Edificio Empresarial Zona Pradera, Torre II, nivel 12, Guatemala, Guatemala",
+      "established_on": "2000-10-01",
+      "place": "gn-3598132",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_bear_robotics_2",
+      "label": "Bear Robotics (미국)",
+      "local_name": "Bear Robotics, Inc.",
+      "country": "US",
+      "city": "Redwood City",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "상업용 로봇 제조 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.61,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 281097,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「상업용 로봇 제조 및 판매」, 상세표 「로봇 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "785 Broadway St, Redwood City, CA 94063, USA",
+      "established_on": "2017-05-01",
+      "place": "gn-5386834",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_reliefai",
+      "label": "ReliefAI (미국)",
+      "local_name": "ReliefAI, Inc.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.54,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「헬스케어」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1209 Orange Street-Corporation Trust Center, City of Wilmington, Country of New Castle, 19801",
+      "established_on": "2025-06-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_pado_ai_orchestration",
+      "label": "Pado AI Orchestration (미국)",
+      "local_name": "Pado AI Orchestration, Inc.",
+      "country": "US",
+      "city": "Wilmington",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.54,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「클린테크 신사업 목적」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "1209 Orange Street-Corporation Trust Center, City of Wilmington, Country of New Castle, 19801",
+      "established_on": "2023-11-01",
+      "place": "gn-4145381",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_alphonso_mexico",
+      "label": "ALPHONSO MEXICO (멕시코)",
+      "local_name": "ALPHONSO MEXICO, S. de R.L. de C.V.",
+      "country": "MX",
+      "city": "Tlalnepantla",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "광고",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.654,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「멕시코 로컬 광고 영업 활동」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Av. Dr. Gustavo Baz 2160, La Loma, 54060 Tlalnepantla, Mex., Mexico",
+      "established_on": "2025-10-01",
+      "place": "gn-3515431",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_onvibe",
+      "label": "ONVIBE (미국)",
+      "local_name": "ONVIBE, INC.",
+      "country": "US",
+      "city": "Santa Clara",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.54,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「AI 활용 컨텐츠 신사업 목적」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "5150 Great America Pkwy, Santa Clara, CA 95054",
+      "established_on": "2025-10-01",
+      "place": "gn-5393015",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_elevai",
+      "label": "ELEVAI (미국)",
+      "local_name": "ELEVAI, INC.",
+      "country": "US",
+      "city": "Santa Clara",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "신기술사업 투자",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.54,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「헬스케어 신사업 목적」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "5150 Great America Pkwy, Santa Clara, CA 95054",
+      "established_on": "2025-07-01",
+      "place": "gn-5393015",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeao",
+      "label": "LGEAO (앙골라)",
+      "local_name": "LG Electronics Angola Limitada(LGEAO)",
+      "country": "AO",
+      "city": "Luanda",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "전자제품 판매 및 서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 637,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Rua Antero de Quental , No. 106/108, Bairro Vila Alice, Municipio do Rangel, Luanda, Angola.",
+      "established_on": "2011-12-01",
+      "place": "gn-2240449",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgelf",
+      "label": "LGELF (요르단)",
+      "local_name": "LG Electronics Levant - Jordan(LGELF)",
+      "country": "JO",
+      "city": "Amman",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 110759,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Abdali Project, Rafik al Hariri Avenue, The Boulevard, the Central Square 5F, Amman, Jordan",
+      "established_on": "2008-09-01",
+      "place": "gn-250441",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeaf",
+      "label": "LGEAF (아랍에미리트)",
+      "local_name": "LG Electronics Africa Logistics FZE(LGEAF)",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 159334,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "P.O. Box 261893, Jebel Ali, Dubai, U.A.E.",
+      "established_on": "2006-12-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeas",
+      "label": "LGEAS (알제리)",
+      "local_name": "LG Electronics Algerie EURL(LGEAS)",
+      "country": "DZ",
+      "city": "Algiers",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 생산 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 133399,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "두 목록의 업종이 다르다 — 연결주석 「전자제품 생산 및 판매」, 상세표 「전자제품 판매」. 생산은 두 곳이 함께 적은 때만 센다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "98, Rue Mohamed Boudiaf , Cheraga , Algiers, Algeria",
+      "established_on": "2010-02-01",
+      "place": "gn-2507480",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgedf",
+      "label": "LGEDF (아랍에미리트)",
+      "local_name": "LG Electronics Dubai FZE(LGEDF)",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 70390,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "P.O. Box 263041, Jebel Ali, Dubai, U.A.E.",
+      "established_on": "2009-12-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgegf",
+      "label": "LGEGF (아랍에미리트)",
+      "local_name": "LG Electronics Gulf FZE(LGEGF)",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 131599,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Plot No. B34BS12, P.O. Box 61445, Jebel Ali, Dubai, U.A.E.",
+      "established_on": "1996-10-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeme",
+      "label": "LGEME (아랍에미리트)",
+      "local_name": "LG Electronics Middle East Company FZCO(LGEME)",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 26688,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "9WA, 108 1st Floor Dubai Airport Free Zone (DAFZA)",
+      "established_on": "1991-01-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgemc",
+      "label": "LGEMC (모로코)",
+      "local_name": "LG Electronics Morocco S.A.R.L.(LGEMC)",
+      "country": "MA",
+      "city": "Casablanca",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 59059,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "HARMONY BUSINESS CIL RUE RISTINGA ET LARACHE CIL LOT 10 11 ET 12 IM MIMOUNA ETG 1 ET 2, CASABLANCA",
+      "established_on": "2000-07-01",
+      "place": "gn-2553604",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeni",
+      "label": "LGENI (나이지리아)",
+      "local_name": "LG Electronics Nigeria Limited(LGENI)",
+      "country": "NG",
+      "city": "Lagos",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1736,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "CBC Towers, 11 Olubunmi Owa Street, Off Admiralty Road, Lekki Phase 1, Lagos. Nigeria",
+      "established_on": "2004-03-01",
+      "place": "gn-2332459",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgenaf_service",
+      "label": "LGENAF Service Company (튀니지)",
+      "local_name": "LGENAF Service Company SARL",
+      "country": "TN",
+      "city": "Tunis",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 987,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Immeuble Zemni 3rd Floor, Les Jardins du Lac 2, 1053 Tunis, Tunisia",
+      "established_on": "1997-06-01",
+      "place": "gn-2464470",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeot",
+      "label": "LGEOT (아랍에미리트)",
+      "local_name": "LG Electronics Overseas Trading FZE(LGEOT)",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1040,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Plot Number B34BS12 P.O. BOX 261561, Jebel Ali, Dubai, U.A.E.",
+      "established_on": "2005-10-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgetk",
+      "label": "LGETK (튀르키예)",
+      "local_name": "LG Electronics Ticaret A.S.(LGETK)",
+      "country": "TR",
+      "city": "Istanbul",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 171926,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Kaptanpasa Mah. Piyalepasa Bulvari No. 73, Ortadogu Plaza Kat 7, Okmeydani Sisli, Istanbul, Turkiye",
+      "established_on": "2008-02-01",
+      "place": "gn-745044",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lg_electronics_saudi_arabia",
+      "label": "LG Electronics Saudi Arabia (사우디아라비아)",
+      "local_name": "LG Electronics Saudi Arabia LLC.",
+      "country": "SA",
+      "city": "Riyadh",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 102853,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "RASA6360, 6360 Al Thumamah Branch, 3307 Al Sahafah Dist. Postal code 13315, Riyadh, Kingdom of Saudi Arabia",
+      "established_on": "2012-04-01",
+      "place": "gn-108410",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek_hvac_service_and_maintenance",
+      "label": "HI M SOLUTEK HVAC SERVICE AND MAINTENANCE (아랍에미리트)",
+      "local_name": "HI M SOLUTEK HVAC SERVICE AND MAINTENANCE LLC.",
+      "country": "AE",
+      "city": "Dubai",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 12461,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "P.O. Box No: 118662, No: 56, Sheikh Saeed Al Maktoum Complex, Industrial - 1, Jebel Ali, Dubai, U.A.E.",
+      "established_on": "2016-03-01",
+      "place": "gn-292223",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_hi_m_solutek",
+      "label": "HI-M.SOLUTEK (이집트)",
+      "local_name": "HI-M.SOLUTEK LLC.",
+      "country": "EG",
+      "city": "Cairo",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "서비스",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 1507,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「에어컨 서비스」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Block 2-Exhibition Region-Ring Road-el Tagamoa- New Cairo-CAIRO. Egypt",
+      "established_on": "2021-05-01",
+      "place": "gn-360630",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_cybellum_technologies_2",
+      "label": "Cybellum Technologies (이스라엘)",
+      "local_name": "Cybellum Technologies Ltd.",
+      "country": "IL",
+      "city": "Tel Aviv",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "자동차 보안 솔루션 개발 및 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.795,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 13057,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「보안 S/W 제품 개발 및 판매」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "3 Aminadav St.,Tel Aviv-Yafo, 6706703, Israel",
+      "established_on": "2016-01-01",
+      "place": "gn-293397",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgesq",
+      "label": "LGESQ (사우디아라비아)",
+      "local_name": "LG Electronics Middle East & Africa Regional Headquarter(LGESQ)",
+      "country": "SA",
+      "city": "Riyadh",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 2557,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「Regional Headquarter」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "RASA6360, 6360 Al Thumamah Branch, 3307 Al Sahafah Dist., 13315, Riyadh, Kingdom of Saudi Arabia",
+      "established_on": "2023-11-01",
+      "place": "gn-108410",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeak",
+      "label": "LGEAK (카자흐스탄)",
+      "local_name": "LG Electronics Almaty Kazakhstan Limited Liability Partnership(LGEAK)",
+      "country": "KZ",
+      "city": "Almaty",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 160282,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "Business Center \"Baykonyr\", 42 Abay Avenue, Fl.10-13, Almaty, Kazakstan",
+      "established_on": "1997-10-01",
+      "place": "gn-1526384",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeuz",
+      "label": "LGEUZ (우즈베키스탄)",
+      "local_name": "\"LG ELECTRONICS UZBEKISTAN\" FE LLC(LGEUZ)",
+      "country": "UZ",
+      "city": "Tashkent",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "용역서비스",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "상세표(XII.1)의 업종은 「마케팅」.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "12A, Turkiston street, Tashkent, Mirabad district, the Republic of Uzbekistan",
+      "established_on": "2025-01-01",
+      "place": "gn-1512569",
+      "place_basis": "주소"
+    },
+    {
+      "key": "lg_electronics_lgeur",
+      "label": "LGEUR (우크라이나)",
+      "local_name": "LG Electronics Ukraine(LGEUR)",
+      "country": "UA",
+      "city": "Kyiv",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "전자제품 판매",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": {
+        "fiscal_year": 2025,
+        "currency": "KRW",
+        "total_assets": 3267,
+        "raw_unit": "백만원"
+      },
+      "source": "lg_electronics-2025-ar",
+      "source_page": "연결주석 1 연결대상 종속기업 현황(업종·지분율); XII.1 연결대상 종속회사 현황(상세)(설립일·주소·주요사업·자산총액)",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "address": "2 (Lit. A) Mechnikova Str., Kyiv, 01601, Ukraine",
+      "established_on": "1998-06-01",
+      "place": "gn-703448",
+      "place_basis": "주소"
     }
   ],
   "supplies": [
@@ -5112,5 +9335,337 @@
       "capex": "II.3.2 라. 투자 현황·계획은 사업부문별 금액만 인쇄(2025년 합계 31,565억원, 2026년 계획 40,453억원); 국내/해외 구분 없음."
     },
     "coverage_comment": "사업보고서가 생산사업장으로 명시한 LG전자 국내 5곳은 모두 등록. 인천 캠퍼스는 문서가 'LG마그나 인천 캠퍼스'로 적은, 이미 등록된 법인 lg_electronics_lgmagna(인천)의 사업장이라 새 레코드를 만들지 않음. 이노텍 공장 8곳은 종속기업 사업장으로 등록(원하지 않으면 owner_entity가 있는 8건을 빼면 됨)."
-  }
+  },
+  "entity_changes": [
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "LG ELECTRONICS CZ, s.r.o.",
+      "region": null,
+      "entity": "lg_electronics_lgeck",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "LG ELECTRONICS UZBEKISTAN FE LLC",
+      "region": null,
+      "entity": "lg_electronics_lgeuz",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ACERNA ECO INDIA PRIVATE LIMITED",
+      "region": null,
+      "entity": "lg_electronics_acerna_eco_india_private",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ALPHONSO BRAZIL LTDA",
+      "region": null,
+      "entity": "lg_electronics_alphonso_brazil_ltda",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Bear Robotics Inc.",
+      "region": null,
+      "entity": "lg_electronics_bear_robotics_2",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Bear Robotics Ireland Limited",
+      "region": null,
+      "entity": "lg_electronics_bear_robotics_ireland",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Bear Robotics Japan LLC",
+      "region": null,
+      "entity": "lg_electronics_bear_robotics_japan",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Bear Robotics Korea, Inc.",
+      "region": null,
+      "entity": "lg_electronics_kr18",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Bear Robotics Pte. Ltd",
+      "region": null,
+      "entity": "lg_electronics_bear_robotics",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ReliefAI, Inc.",
+      "region": null,
+      "entity": "lg_electronics_reliefai",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Group AS",
+      "region": null,
+      "entity": "lg_electronics_oso_group",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Technology AS",
+      "region": null,
+      "entity": "lg_electronics_oso_technology",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Property AS",
+      "region": null,
+      "entity": "lg_electronics_oso_property",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Logistics AS",
+      "region": null,
+      "entity": "lg_electronics_oso_logistics",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Onetank AS",
+      "region": null,
+      "entity": "lg_electronics_oso_onetank",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Energy AS",
+      "region": null,
+      "entity": "lg_electronics_oso_energy",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater AS",
+      "region": null,
+      "entity": "lg_electronics_oso_hotwater_as",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OM BE Norteam Holding AS",
+      "region": null,
+      "entity": "lg_electronics_oso_norteam_holding",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "Norteam Eiendom AS",
+      "region": null,
+      "entity": "lg_electronics_oso_norteam_eiendom",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "FlowForm AS",
+      "region": null,
+      "entity": "lg_electronics_oso_flowform",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater Sweden Holding AB",
+      "region": null,
+      "entity": "lg_electronics_oso_sweden_holding",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater AB",
+      "region": null,
+      "entity": "lg_electronics_oso_hotwater_ab",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater Oy",
+      "region": null,
+      "entity": "lg_electronics_oso_hotwater_oy",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater(U.K.) Ltd",
+      "region": null,
+      "entity": "lg_electronics_oso_hotwater_uk",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater Canada Holding Inc",
+      "region": null,
+      "entity": "lg_electronics_oso_canada_holding",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "인수 · 지분 취득",
+      "name": "OSO Hotwater Inc",
+      "region": null,
+      "entity": "lg_electronics_oso_hotwater_ca",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ALPHONSO MEXICO, S. de R.L. de C.V.",
+      "region": null,
+      "entity": "lg_electronics_alphonso_mexico",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ELEVAI, INC.",
+      "region": null,
+      "entity": "lg_electronics_elevai",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "편입",
+      "kind": "설립",
+      "name": "ONVIBE, INC.",
+      "region": null,
+      "entity": "lg_electronics_onvibe",
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "제외",
+      "kind": "합병",
+      "name": "LG Electronics New Jersey, LLC.",
+      "region": null,
+      "entity": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "제외",
+      "kind": "청산",
+      "name": "Alphonso Hellas S.A.",
+      "region": null,
+      "entity": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "제외",
+      "kind": "청산",
+      "name": "㈜하이비차저",
+      "region": null,
+      "entity": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    },
+    {
+      "year": 2025,
+      "direction": "제외",
+      "kind": "매각",
+      "name": "LG Electronics (Qinhuangdao) Co.,LTD.",
+      "region": null,
+      "entity": null,
+      "source": "lg_electronics-2025-ar",
+      "source_page": "I.1 회사의 개요 연결대상회사의 변동내용"
+    }
+  ]
 }

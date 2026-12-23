@@ -22,8 +22,13 @@ TRADE = "market_stat"
 TARIFF = "tariff_total"
 PLANT = "plant_account"
 FX = "fx_rate"
+ENTITY = "entity"
+ENTITY_FACTS = "entity_financials"
+ENTITY_CHANGE = "entity_change"
+CITY = "city"
+FACTOR = "country_indicator"
 
-#: 하나라도 없으면 화면이 서지 않는 타입.
+#: 하나라도 없으면 비교 화면이 서지 않는 타입.
 REQUIRED = (BENCHMARK, COMPANY, SEGMENT, PRODUCT)
 
 #: 없으면 그 층만 비는 타입.
@@ -40,7 +45,24 @@ FACTS = (
     PLANT,
     FX,
 )
-TYPES = (*REQUIRED, *FACTS)
+
+#: 법인 지도 — 앞의 셋이 없으면 화면이 서지 않고, 뒤의 것이 없으면 그 값만 빈다.
+NETWORK_REQUIRED = (COMPANY, ENTITY, COUNTRY)
+NETWORK_FACTS = (
+    PRODUCT,
+    DISCLOSURE,
+    CITY,
+    ENTITY_FACTS,
+    ENTITY_CHANGE,
+    OUTPUT,
+    PLANT,
+    FACTOR,
+    TARIFF,
+    FX,
+)
+
+#: 이 확장이 slug 를 쥔 타입 전부 — 두 화면이 함께 쓰는 것이 많아 한 번씩만.
+TYPES = tuple(dict.fromkeys((*REQUIRED, *FACTS, *NETWORK_REQUIRED, *NETWORK_FACTS)))
 
 #: 타입이 아예 없을 때 쓰는 이름 — 있으면 정의의 이름을 쓴다.
 TYPE_LABELS = {
@@ -59,6 +81,11 @@ TYPE_LABELS = {
     TARIFF: "원산지별 합계 관세율",
     PLANT: "공장 재무 · 원가 구성",
     FX: "환율",
+    ENTITY: "법인",
+    ENTITY_FACTS: "법인 요약 재무",
+    ENTITY_CHANGE: "법인 변동",
+    CITY: "도시",
+    FACTOR: "국가 생산요소 지표",
 }
 
 SIDE_RELATION = "benchmark_side"
@@ -71,6 +98,13 @@ REPORTED = "보고부문"
 EXPORT = "수출"
 NO_PREFERENCE = "특혜 미적용"
 LOW_METAL = "15% 미만"
+MAKING = "생산"
+LEGAL = "법인"
+PARTNERS = ("관계기업", "공동기업")
+WHOLE_LIST = "전체 목록"
+HEADLINE = "대표"
+THOUSANDS = "천 대"
+WAGE, POWER = "제조업 월평균 임금", "산업용 전기요금"
 
 # --- 빈 값의 까닭 ------------------------------------------------------------
 UNDISCLOSED = "미공시"
@@ -135,6 +169,20 @@ NOTES: dict[str, list[str]] = {
         "재료를 싸게 사면 재료 외 비용의 비중은 커집니다. 비중이 낮다고 곧 싸게 만드는 "
         "것은 아닙니다.",
         "만드는 제품과 작업 범위(조립만 · 부품까지)가 공장마다 다릅니다.",
+    ],
+    "network": [
+        "법인 수는 공장 수가 아닙니다. 한 법인이 공장을 여러 곳 두기도 하고, 본사의 국내 "
+        "공장은 법인이 아니라 사업장으로 등록돼 있습니다.",
+        "회사마다 수록 범위가 다릅니다. 법인 수는 「전체 목록」 인 회사끼리만 견줄 수 "
+        "있습니다.",
+        "법인의 매출에는 그룹 안의 거래가 들어 있습니다. 법인을 더한 값은 연결 매출보다 클 "
+        "수 있습니다.",
+        "관계 · 공동기업은 연결 실적에 들지 않아 처음에는 제외합니다. 포함하면 그 회사의 "
+        "매출 전부가 더해집니다.",
+        "순이익률은 그룹 안에서 정한 거래 가격의 영향을 받습니다. 낮다고 곧 제조가 뒤지는 "
+        "것은 아닙니다.",
+        "위치는 대부분 등기 주소의 도시입니다. 공장의 자리와 다를 수 있습니다.",
+        "설립 시기는 회사가 세워진 해입니다. 인수한 법인은 그룹에 들어온 해와 다릅니다.",
     ],
     "cost_mix": [
         "「매출원가」 와 「전체 비용」 은 분모가 달라 서로 견줄 수 없습니다.",

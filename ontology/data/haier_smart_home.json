@@ -13,7 +13,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "CNY",
     "accounting_standard": "중국 기업회계준칙",
-    "ir_url": "https://smart-home.haier.com/cn/"
+    "ir_url": "https://smart-home.haier.com/cn/",
+    "entity_scope": "주요 자회사만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 자회사 표 129곳과 관계기업 일부다. 해외 사업은 지주회사 6줄로만 인쇄돼 있어 해외 공장과 판매법인은 홈페이지에서 확인된 곳만 있다. 회사는 해외 공장이 60곳을 넘는다고 밝혔다."
   },
   "disclosures": [
     {
@@ -3338,6 +3341,216 @@
       "scope_key": "site-th-chonburi-ac",
       "scope_label": "촌부리(태국) 에어컨 공장 — WHA ESIE 3 (법인 미확인)",
       "_round5": true
+    },
+    {
+      "segment": null,
+      "product_category": "home_appliance",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 2000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_pk_lahore_industrial_park",
+      "scope_key": "plant-pk-lahore",
+      "scope_label": "라호르 공장",
+      "source": "haier_smart_home-web-pk-corp",
+      "source_page": "About Haier — Haier Pakistan",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. 제품을 모두 합친 설계 능력이다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "air_conditioner",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_greater_noida",
+      "scope_key": "plant-in-noida",
+      "scope_label": "그레이터노이다 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. 2025년 3월 보도자료는 에어컨 능력을 150만 대로 적었다.",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "refrigerator",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 2000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_greater_noida",
+      "scope_key": "plant-in-noida",
+      "scope_label": "그레이터노이다 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "washer",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1000,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_greater_noida",
+      "scope_key": "plant-in-noida",
+      "scope_label": "그레이터노이다 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "refrigerator",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 1800,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_pune_ranjangaon",
+      "scope_key": "plant-in-pune",
+      "scope_label": "푸네 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "washer",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_pune_ranjangaon",
+      "scope_key": "plant-in-pune",
+      "scope_label": "푸네 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "air_conditioner",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_pune_ranjangaon",
+      "scope_key": "plant-in-pune",
+      "scope_label": "푸네 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "tv",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_pune_ranjangaon",
+      "scope_key": "plant-in-pune",
+      "scope_label": "푸네 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "water_heater",
+      "disclosed_item": null,
+      "fiscal_year": 2026,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 500,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_in_pune_ranjangaon",
+      "scope_key": "plant-in-pune",
+      "scope_label": "푸네 공장",
+      "source": "haier_smart_home-web-in-corp",
+      "source_page": "Haier India Corporate Office — Haier India Manufacturing",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 연도가 인쇄돼 있지 않아 열람한 해(2026)로 적었다. ",
+      "raw_unit": "units"
+    },
+    {
+      "segment": null,
+      "product_category": "home_appliance",
+      "disclosed_item": null,
+      "fiscal_year": 2024,
+      "period_kind": "연간",
+      "period_end": null,
+      "currency": "CNY",
+      "volume_unit": "천 대",
+      "capacity": 200,
+      "output": null,
+      "utilization_pct": null,
+      "entity": "haier_smart_home_site_eg_10th_of_ramadan_ecopark",
+      "scope_key": "plant-eg-ramadan",
+      "scope_label": "이집트 공장",
+      "source": "haier_smart_home-fy2024-ar-h",
+      "source_page": "주주서한 PDF p.8",
+      "value_basis": "공시 원문",
+      "note": "공장 하나의 연간 생산능력이라 회사 전체의 제품별 줄과 더하지 않는다. 1단계가 가동을 시작할 때의 능력이며 「20만 대 초과」 로 적혀 있다. 회사 홈페이지는 설계 능력을 「150만 대 초과」 로 적는다.",
+      "raw_unit": "units"
     }
   ],
   "cost_breakdown": [
@@ -3806,7 +4019,9 @@
       "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
       "note": "主要经营地/注册地 青岛高科园, 同一控制合并, 持股·表决权比例 92.37%. 문서에 개별 재무수치 없음 (重要的非全资子公司: 不适用).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_hf_aircon",
@@ -3832,7 +4047,9 @@
       "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
       "note": "合肥海尔工业园, 同一控制合并. 문서에 개별 재무수치 없음 (重要的非全资子公司: 不适用).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_refrigerator",
@@ -3857,7 +4074,9 @@
       "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
       "note": "青岛高科园, 取得方式 设立, 持股·表决权比例 97.91%. 문서에 개별 재무수치 없음 (重要的非全资子公司: 不适用).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_hf_refrigerator",
@@ -3882,7 +4101,9 @@
       "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
       "note": "合肥海尔工业园, 取得方式 设立. 문서에 개별 재무수치 없음 (重要的非全资子公司: 不适用).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_freezer",
@@ -3909,7 +4130,9 @@
       "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
       "note": "青岛开发区, 取得方式 设立, 持股·表决权比例 96.78%. 문서에 개별 재무수치 없음 (重要的非全资子公司: 不适用).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_ccr",
@@ -3961,7 +4184,9 @@
       "note": "主要经营地 贵州遵义汇川区, 注册地 贵州遵义汇川区, 取得方式 同一控制合并, 持股比例 直接 59.00% / 间接 —, 表决权比例 59.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Guizhou Haier Electronics Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1783621",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_wuhan_electric",
@@ -3988,7 +4213,9 @@
       "note": "主要经营地 武汉海尔工业园, 注册地 武汉海尔工业园, 取得方式 同一控制合并, 持股比例 直接 59.86% / 间接 —, 表决权比例 59.86%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Wuhan Haier Electronics Holding Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791247",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_ac_electronics",
@@ -4015,7 +4242,9 @@
       "note": "主要经营地 青岛开发区, 注册地 青岛开发区, 取得方式 同一控制合并, 持股比例 直接 97.43% / 间接 —, 表决权比例 97.43%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Air-Conditioner Electronics Co.,'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_info_plastic",
@@ -4039,7 +4268,9 @@
       "note": "主要经营地 青岛高科园, 注册地 青岛高科园, 取得方式 同一控制合并, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Information Plastic Development Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_dl_precision",
@@ -4064,7 +4295,9 @@
       "note": "主要经营地 大连出口加工区, 注册地 大连出口加工区, 取得方式 同一控制合并, 持股比例 直接 90.00% / 间接 —, 表决权比例 90.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Dalian Haier Precision Products Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_hf_plastic",
@@ -4089,7 +4322,9 @@
       "note": "主要经营地 合肥经济技术开发区, 注册地 合肥经济技术开发区, 取得方式 同一控制合并, 持股比例 直接 95.17% / 间接 4.83%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Hefei Haier Plastic Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_meier_powder",
@@ -4113,7 +4348,9 @@
       "note": "主要经营地 青岛开发区, 注册地 青岛开发区, 取得方式 同一控制合并, 持股比例 直接 40.00% / 间接 60.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Meier Plastic Powder Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_refrigerator_intl",
@@ -4139,7 +4376,9 @@
       "note": "主要经营地 青岛平度开发区, 注册地 青岛平度开发区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 主要经营地 青岛平度开发区. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Refrigerator (International) Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_special_refrigerator",
@@ -4166,7 +4405,9 @@
       "note": "主要经营地 青岛开发区, 注册地 青岛开发区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Special Refrigerator Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_dishwasher",
@@ -4192,7 +4433,9 @@
       "note": "主要经营地 青岛开发区, 注册地 青岛开发区, 取得方式 设立, 持股比例 直接 99.59% / 间接 —, 表决权比例 99.59%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Dishwasher Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_dl_aircon",
@@ -4218,7 +4461,9 @@
       "note": "主要经营地 大连出口加工区, 注册地 大连出口加工区, 取得方式 设立, 持股比例 直接 90.00% / 间接 —, 表决权比例 90.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Dalian Haier Air-Conditioning Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_dl_refrigerator",
@@ -4244,7 +4489,9 @@
       "note": "主要经营地 大连出口加工区, 注册地 大连出口加工区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Dalian Haier Refrigerator Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_electronic_plastic",
@@ -4270,7 +4517,9 @@
       "note": "主要经营地 青岛开发区, 注册地 青岛开发区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Electronic Plastic Co., Ltd.'(경영진 번역). 업무 설명의 '组装'(조립)을 근거로 생산 법인으로 분류. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_wuhan_freezer",
@@ -4298,7 +4547,9 @@
       "note": "主要经营地 武汉经济开发区高科园, 注册地 武汉经济开发区高科园, 取得方式 设立, 持股比例 直接 82.93% / 间接 4.36%, 表决权比例 87.29%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Wuhan Haier Freezer Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1791247",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_cq_aircon",
@@ -4325,7 +4576,9 @@
       "note": "主要经营地 重庆市江北区, 注册地 重庆市江北区, 取得方式 设立, 持股比例 直接 76.92% / 间接 23.08%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Chongqing Haier Air-conditioning Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_precision",
@@ -4350,7 +4603,9 @@
       "note": "主要经营地 胶南市前湾港路, 注册地 胶南市前湾港路, 取得方式 设立, 持股比例 直接 — / 间接 70.00%, 表决权比例 70.00%. 主要经营地 胶南市前湾港路 (같은 표의 다른 행이 '青岛胶南市'로 인쇄). 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Precision Products Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_ac_refrig_equipment",
@@ -4374,7 +4629,9 @@
       "note": "主要经营地 青岛胶南市, 注册地 青岛胶南市, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 主要经营地 青岛胶南市. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Air Conditioning Equipment Co., Ltd.'(경영진 번역). 업무 설명은 '家用电器、电子产品的生产'으로 에어컨이 명시되지 않아 products 는 home_appliance 로만 기록(법인명에는 空调制冷设备). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_cq_refrigeration",
@@ -4400,7 +4657,9 @@
       "note": "主要经营地 重庆市江北区, 注册地 重庆市江北区, 取得方式 设立, 持股比例 直接 84.95% / 间接 15.05%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Chongqing Haier Refrigeration Appliance Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_jiaozhou_aircon",
@@ -4427,7 +4686,9 @@
       "note": "主要经营地 青岛胶州, 注册地 青岛胶州, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 主要经营地 青岛胶州. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier (Jiaozhou) Air-conditioning Co., Ltd'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_component",
@@ -4452,7 +4713,9 @@
       "note": "主要经营地 青岛胶州, 注册地 青岛胶州, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 主要经营地 青岛胶州. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Component Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_sy_refrigerator",
@@ -4479,7 +4742,9 @@
       "note": "主要经营地 沈阳市沈北新区, 注册地 沈阳市沈北新区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Shenyang Haier Refrigerator Co., Ltd'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-2034937",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_fs_freezer",
@@ -4506,7 +4771,9 @@
       "note": "主要经营地 佛山市三水区, 注册地 佛山市三水区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Foshan Haier Freezer Co., Ltd.'(경영진 번역). H주 영문판은 이 회사의 업무를 'Manufacture and sales of refrigerator'로 인쇄(A주 원문은 电冰柜=냉동고). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1811103",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_zz_aircon",
@@ -4533,7 +4800,9 @@
       "note": "主要经营地 郑州经济技术开发区, 注册地 郑州经济技术开发区, 取得方式 设立, 持股比例 直接 100.00% / 间接 —, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Zhengzhou Haier Air-conditioning Co., Ltd.'(경영진 번역). H주 영문판은 이 회사의 업무를 'Manufacture and sales of freezer'로 인쇄 — A주 원문(空调生产销售)과 다름. A주 원문 기준으로 기록. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1784658",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_hairi_hightech",
@@ -4559,7 +4828,9 @@
       "note": "主要经营地 青岛高科园, 注册地 青岛高科园, 取得方式 同一控制合并, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Hairi High Technology Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_zs_hvac_equipment",
@@ -4584,7 +4855,9 @@
       "note": "主要经营地 中山, 注册地 中山, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Zhongshan Haier HV Equipment Co., Ltd.'(경영진 번역). 자회사 표에 두 번 인쇄됨: p.216 은 业务性质 '家用电器销售', p.218 은 '家用电器制造'(지분율은 동일). H주 영문판은 'Sales of home appliance'만 인쇄. 두 설명을 합쳐 생산·판매로 기록. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-6986104",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_hvac_equipment_tech",
@@ -4611,7 +4884,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier HV Equipment Technology Co., Ltd.'(경영진 번역). 자회사 표에 두 번 인쇄됨: p.216 은 '空调设备制造销售', p.218 은 '家用电器制造'(지분율은 동일). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_casarte",
@@ -4637,7 +4912,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Casarte Smart Living Appliances Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_central_ac",
@@ -4664,7 +4941,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Central Air Conditioning Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_smart_kitchen",
@@ -4691,7 +4970,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 85.82%, 表决权比例 85.82%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Smart Kitchen Appliances Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_special_refrig_appl",
@@ -4716,7 +4997,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Special Refrigerating Appliance Co., Ltd.'(경영진 번역). 업무 설명은 '家用电器生产、销售'으로 제품이 특정되지 않아 home_appliance 로만 기록. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_ly_smart_kitchen",
@@ -4741,7 +5024,9 @@
       "note": "主要经营地 莱阳, 注册地 莱阳, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Laiyang Haier Smart Kitchen Appliance Co., Ltd.'(경영진 번역). 업무 설명은 '家用电器生产、销售'으로 제품이 특정되지 않아 home_appliance 로만 기록(법인명에는 智慧厨房电器). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1804586",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_hf_ac_electronics",
@@ -4766,7 +5051,9 @@
       "note": "主要经营地 合肥, 注册地 合肥, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Hefei Haier Air Conditioning Electronics Co., Ltd.'(경영진 번역). 업무 설명은 '家用电器生产、销售'으로 제품이 특정되지 않아 home_appliance 로만 기록(법인명에는 空调电子). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_gz_aircon",
@@ -4792,7 +5079,9 @@
       "note": "主要经营地 广东, 注册地 广东, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 主要经营地·注册地는 '广东'으로만 인쇄 — city 는 법인명(广州)에서 취함. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Guangzhou Haier Air Conditioner Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_linghai_ac",
@@ -4819,7 +5108,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Linghai Air Conditioning Equipment Co., Ltd.'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_hvac",
@@ -4846,7 +5137,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 75.00% / 间接 25.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier HVAC Equipment Co., Ltd'(경영진 번역). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_special_plastic",
@@ -4873,7 +5166,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 同一控制合并, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Special Plastic Development Co., Ltd.'(경영진 번역). 업무 설명 '冰箱门体制造销售'(냉장고 도어)이라 냉장고 부문에 연결. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_smart_dishwasher",
@@ -4899,7 +5194,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. 영문명은 H주 연차보고서(haier_smart_home-fy2025-ar-h, Note 1 'Particulars of the Company's principal subsidiaries' p.173-182)의 표기 'Qingdao Haier Smart Dishwasher Co., Ltd.'(경영진 번역). 자회사 표 p.218 에 두 번 인쇄됨: '家用电器制造研发销售' 와 '家用电器制造'(지분율은 동일). 업무 설명에 제품이 특정되지 않아 home_appliance 로만 기록(법인명에는 洗碗机). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_qd_refrigeration_appl",
@@ -4923,7 +5220,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. H주 주요 자회사 목록에는 없음. 업무 설명은 '家用电器制造'로 제품이 특정되지 않음. 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_cq_washing_appl",
@@ -4947,7 +5246,9 @@
       "note": "主要经营地 重庆, 注册地 重庆, 取得方式 设立, 持股比例 直接 — / 间接 100.00%, 表决权比例 100.00%. H주 주요 자회사 목록에는 없음. 업무 설명은 '家用电器制造'로 제품이 특정되지 않아 home_appliance 로만 기록(법인명에는 洗涤电器=세탁·세척 기기). 문서에 개별 재무수치·생산능력 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_wolong_jinan_motor",
@@ -4971,7 +5272,9 @@
       "note": "主要经营地 济南, 注册地 济南, 持股比例 30.00%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '电机制造'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1805753",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_qd_hegang_new_material",
@@ -4995,7 +5298,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 持股比例 23.94%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '钢板制造'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_mhi_haier_ac",
@@ -5019,7 +5324,9 @@
       "note": "主要经营地 青岛, 注册地 青岛, 持股比例 45.00%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '家电制造'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_zz_haili",
@@ -5044,7 +5351,9 @@
       "note": "主要经营地 郑州, 注册地 郑州, 持股比例 49.00%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '压机制造销售'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1784658",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_zj_futeng",
@@ -5069,7 +5378,9 @@
       "note": "主要经营地 湖州, 注册地 湖州, 持股比例 48.00%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '气体压缩机械研发制造'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806535",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_hongtong_gz",
@@ -5094,7 +5405,9 @@
       "note": "主要经营地 广州, 注册地 广州, 持股比例 15.00%, 会计处理 权益法. 표 제목은 '合营或联营企业'이나 附注七、14 长期股权投资(p.177)에서 전부 '联营企业' 항목으로 분류되어 관계기업으로 기록. 표에 인쇄된 업무 설명은 '机械设备研发制造'뿐이며 개별 재무수치·생산능력·제품 상세 없음.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_assoc_jp_motor_kk",
@@ -5226,7 +5539,9 @@
       ],
       "source_page": "About Us — Our U.S. Manufacturing Operations — Louisville, KY",
       "note": "원문: 'Our global headquarters in Louisville, Ky. is located at Appliance Park, a massive, 750-acre industrial park established in 1951. Home to 8,000+ employees, including 1,600 design and manufacturing engineers, the Louisville location includes five manufacturing plants ... our employees make washers, dryers, dishwashers, bottom-freezer & multi-door refrigerators and appliance components. We also have paint and injection molding operations.' (같은 페이지의 다른 문단은 '6,500 employees, 900 engineers'로 인쇄 — 페이지 안에서 인원 수 불일치). 회사는 이 부지를 공장 5개로 셈; 본 등록부는 부지 1건으로 기록. GE Appliances 홈페이지(2026-12 열람): 'Our employees at nine manufacturing plants across five states build appliances' — 9개 = Louisville 5 + Decatur 1 + LaFayette 1 + Selmer 1 + Camden 1 (5개 주 KY·AL·GA·TN·SC)로 맞아떨어짐(합산은 본 조사자의 대조). 공시·보고서 대조: ESG Report 2024 PDF p.106 'GEA's dishwasher factory in Louisville, Kentucky (Appliance Park Building 3)'; H주 Annual Report 2025 인쇄 p.40 'plans to build its most advanced clotheswasher manufacturing facility in Louisville, Kentucky'(계획); Interim Report 2026 인쇄 p.48 미국 세탁기·온수기 제조기지 건설 진행 중. 하이얼스마트홈 IR 홈페이지 'Haier Global' 목록에도 'Louisville, Kentucky, America'로 수록. 기존 등록 법인 haier_smart_home_geappliances(그룹 단위 회사) 산하 사업장. 식기세척기는 kitchen_appliance 로 분류. 생산능력·생산량 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-4299276",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_us_decatur_al",
@@ -5255,7 +5570,9 @@
       ],
       "source_page": "About Us — Our U.S. Manufacturing Operations — Decatur, AL",
       "note": "원문: 'GE Appliances’ Decatur production operation manufacturers top-freezer refrigerators for home builders and retailers. The plant, on the banks of the Tennessee River, began making refrigerators in 1977 and employs 1,300 people.' (2026-12 열람). 하이얼스마트홈 IR 홈페이지 'Haier Global' 목록 'Decatur, Alabama, America'에도 같은 문장. 기존 등록 법인 haier_smart_home_geappliances 산하 사업장. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-4058553",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_us_lafayette_ga_roper",
@@ -5285,7 +5602,9 @@
       ],
       "source_page": "Business Review — North America, 인쇄 p.40 (PDF p.41)",
       "note": "공시 원문(H주 Annual Report 2025): 'GE Appliances completed the expansion at its Georgia cooking products plant' — 공시는 주(州)만 인쇄. 소재지·명칭·인원은 GE Appliances 홈페이지(2026-12 열람): 'Opened in 1973, Roper is the largest employer in Walker County ... with more than 2,000 employees. Roper produces ... free-standing electric ranges to wall ovens and cooktops'; 같은 페이지 Facts: '2,050 employees make ranges, cooktops and wall ovens'. 홈페이지는 'Roper'라고만 인쇄(법인 형태 미인쇄)하여 사업장으로 기록. 기존 등록 법인 haier_smart_home_geappliances 산하. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-4204241",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_monogram_refrigeration",
@@ -5316,7 +5635,9 @@
       ],
       "source_page": "About Us — Our U.S. Manufacturing Operations — Selmer, TN",
       "note": "원문: 'Monogram Refrigeration, LLC is a wholly owned subsidiary of GE Appliances in Selmer that was purchased by the company in 2005 and employs 350 people. The two manufacturing buildings at the site produce high-end Monogram®, Café™ and GE Profile™ refrigerators and freezers and Zoneline® packaged terminal air conditioners (PTACs).' (2026-12 열람). share_ratio 1.0 = 'wholly owned subsidiary of GE Appliances'(GE Appliances 는 하이얼스마트홈 100% 종속기업 haier_smart_home_geappliances) 문구에 근거; 연차보고서 자회사 표에는 개별 인쇄되지 않음. 하이얼스마트홈 IR 홈페이지 목록 'Selmer, Tennessee, America'. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "wd-q2061621",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_site_us_camden_sc",
@@ -5347,7 +5668,9 @@
       ],
       "source_page": "Business Review — North America, 인쇄 p.30 (PDF p.31)",
       "note": "공시 원문(H주 Annual Report 2022): 'the water heater factory in South Carolina went into operation, becoming the core manufacturing base for premium water heater products'; Annual Report 2021 인쇄 p.8: 'GEA’s water heater plant in South Carolina is also going to deliver high-quality gas water heater products'. 도시명·연혁은 GE Appliances 홈페이지(2026-12 열람): 'Originally built by Haier as a refrigeration plant in 1999, ... transformed the Camden, S.C., plant into a state-of-the-art, high-volume, water heater production facility ... The retooled plant opened in 2022 with an initial group of 140 employees'. 2020년 Listing Document 인쇄 p.218 의 미국 공장 언급과 같은 부지(1999년 하이얼 미국 공장)로 홈페이지가 설명. 기존 등록 법인 haier_smart_home_geappliances 산하. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-4573209",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_us_stamford_ct_cocreate",
@@ -5376,7 +5699,9 @@
       ],
       "source_page": "Business Review — North America, 인쇄 p.30 (PDF p.31)",
       "note": "공시 원문(H주 Annual Report 2022): 'the Company opened a micro-factory in the Co-Creation Centre in Stamford, Connecticut'. GE Appliances 홈페이지(2026-12 열람): 'Opened in 2023, CoCREATE Stamford is a first-of-its-kind co-creation center that blends small-batch appliance manufacturing with immersive brand experiences ...'; 'CoCREATE manufactures select small appliances including the Monogram Smart Flush Hearth Oven and GE Profile Smart Stand Mixer.' 개소 시점이 공시(2022년 보고서)와 홈페이지(2023)에서 다름. 양산 공장이 아닌 소량생산 시설이며 GE Appliances 가 말하는 '9개 공장·5개 주'에는 포함되지 않음(코네티컷은 5개 주 밖). 기존 등록 법인 haier_smart_home_geappliances 산하.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-4843564",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_it_borso_del_grappa",
@@ -5405,7 +5730,9 @@
       ],
       "source_page": "Where We Are — Our Production Sites — Borso Del Grappa, Italy",
       "note": "원문(Haier Europe 홈페이지, 2026-12 열람): 'we are designing and producing a wide range of cooking and built-in appliances, including cookers, hobs ovens and hoods, under the ELBA brand, and market De'Longhi’s household appliances under license. The factory was opened in 1960.' 하이얼스마트홈 IR 홈페이지 목록: 'Established in 1960, the Borso Del Grappa facility is a cornerstone of Haier Europe's cooking and built-in appliance production.' Haier Europe 는 'With 5 production sites in Europe and Asia'라고 밝히며 Borso del Grappa, Eskişehir(조리 + 건조기 site + 식기세척기 site), Jiangmen 을 열거. 운영 법인명 미인쇄(Candy Hoover Group ISO 9001 인증서 부속서에는 이 사업장이 없음). 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "wd-q29381",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_renta_tr",
@@ -5440,7 +5767,9 @@
       ],
       "source_page": "Annex 9130.CAND-4, -5, -10, -11 (Operative Units), PDF p.5, 6, 11, 12",
       "note": "ISO 9001 인증서(IMQ, 2024-10-27 발행, Haier Europe 홈페이지 게시) 부속서의 사업장별 활동: 75. Yıl OSB Mah. 8. Cad. No:1 및 28A. Cad. No:2 'Production of built in hobs, built in ovens and cookers'; 22. Cad. No:4 'Production of dishwashers' 및 'Production of tumble dryers'(모두 Odunpazarı/Eskişehir). 인증 주체는 Candy Hoover Group Srl 이고 Renta 는 그 사업장(operative unit)으로 수록 — 지분율·연결 구분은 인쇄되지 않아 null. Haier Europe 홈페이지(2026-12 열람): 'Eskişehir ... manufacturing cooking solutions, including cookers, ovens, hobs, since 2007 ... dedicated tumble dryer and dishwasher sites that started production in 2021 and 2022 respectively'. 공시·보고서: H주 Annual Report 2022 인쇄 p.31 'dishwasher & kitchen appliance factories Turkey'; ESG Report 2025 PDF p.50 'Haier Europe’s manufacturing site in Eskişehir, Turkey, obtained the Zero Waste to Landfill certification'; Annual Report 2025 인쇄 p.40 유럽 생산능력을 'core manufacturing hubs in Turkey, Southeast Asia, and China'로 이전. 건조기는 washer(세탁 솔루션)로 분류. Haier Europe 은 이 부지를 생산 site 3개(조리·건조기·식기세척기)로 셈. 생산능력 미인쇄. 기존 등록 법인 haier_smart_home_candy(그룹 단위 회사) 산하.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-315202",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_site_cn_jiangmen_jinling",
@@ -5467,7 +5796,9 @@
       "other_sources": [],
       "source_page": "Where We Are — Our Production Sites — Jiangmen, China",
       "note": "원문(Haier Europe 홈페이지 'Our Production Sites', 2026-12 열람): 'Jiangmen, China — Jinling — we develop washing machines under the Jinling brand.' 'Production Sites' 목록 3곳 중 하나로 수록되어 생산 사업장으로 기록(문장 자체의 동사는 'develop'). 운영 법인명 미인쇄; A주 연차보고서 자회사 표(haier_smart_home-fy2025-ar)에는 장먼 소재 법인이 개별 인쇄되지 않음. 생산능력 미인쇄. 기존 등록 법인 haier_smart_home_candy 산하.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1806299",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_pk_lahore_industrial_park",
@@ -5502,7 +5833,9 @@
       ],
       "source_page": "About Haier — Haier Pakistan",
       "note": "원문(Haier Pakistan 홈페이지, 2026-12 열람): 'Haier Industrial Park is now a large facility in Lahore with 2 million units per annum designed capacity to manufacture, assemble and produce high-end home appliances and electronics.' 같은 페이지: 에어컨·냉장고·세탁기에 이어 deep freezer·상업용 에어컨 등으로 생산 확대; 2019년 Phase II 준공식. 하이얼스마트홈 IR 홈페이지 목록: 'Industrial Park in Lahore, with an annual capacity of 2 million units, has become Pakistan’s largest home appliance manufacturing base'. 설계능력 연 200만 대는 제품 합계라 production 기록 없음. 2020년 Listing Document 인쇄 p.218 은 해외 공장 소재국으로 Pakistan 을 열거; H주 Annual Report 2023 인쇄 p.25 'enhanced manufacturing capabilities in India, Pakistan, and Thailand'. [중복 주의] 하이얼스마트홈의 파키스탄 지분은 관계기업 HNR Company (Private) Limited(haier_smart_home_assoc_hnr_pk, 31.72%, '家电制造')로 등록되어 있고, 이 산업단지가 HNR 의 사업장일 가능성이 있으나 어느 출처도 둘을 직접 연결하지 않음 — 연결 구분 null.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1172451",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_in_greater_noida",
@@ -5538,7 +5871,9 @@
       ],
       "source_page": "Haier India Corporate Office — Haier India Manufacturing",
       "note": "원문(Haier India 홈페이지, 2026-12 열람): 'Haier has setup one of the biggest Industrial Parks in India, situated at H-06, DMIC Integrated Industrial Township, Greater Noida, Gautam Buddha Nagar, U.P., to produce home appliances and its related components. ... spread over 122 acres of land, having a manufacturing capacity of Air Conditioner – 1 mn Nos./Year, Refrigerator – 2 mn Nos./Year, and Washing Machine- 1 mn/Year.' 페이지 메타: 'Haier Appliances India Pvt Ltd, CIN: U74140DL2003PTC119101 ... Plot No. H-6, DMIC Integrated Industrial Township, Greater Noida'(법인의 제조업 기재는 없어 사업장으로 기록). 하이얼스마트홈 IR 홈페이지 목록: 'Located in Greater Noida and established in 2021, Haier’s Northern Industrial Park spans 499,000 sqm, integrates production of refrigerators, air conditioners, washing machines, injection molding, and PCBs'. [출처 간 불일치] Haier India 보도자료(2025-03-09): 'The upcoming AC factory will boast an impressive annual production capacity of 2.5 million units, expanding the existing 1.5 million units to a total of 4 million units'(에어컨 기존 능력 150만 대 vs 회사 소개 페이지 100만 대; 2024–2028년 1,000 crore 루피 추가 투자, 사출 공장 준공). 공시: H주 Annual Report 2021 인쇄 p.34 'the washing machine factory in India [was] put into production'(2021; 소재지 미인쇄). [생산능력(홈페이지, 기준 연도 미인쇄)] air_conditioner: 1,000천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] refrigerator: 2,000천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] washer: 1,000천 대/년.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-6954929",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_in_pune_ranjangaon",
@@ -5576,7 +5911,9 @@
       ],
       "source_page": "Haier India Corporate Office — Haier India Manufacturing",
       "note": "원문(Haier India 홈페이지, 2026-12 열람): 'Haier India initiated the manufacturing of refrigerators in India in 2007 at its factory in Ranjangaon, Pune, which was further expanded into the company’s first industrial park in India. Inaugurated in November 2017, the industrial park has an annual production capacity of 1.8 million units of refrigerators and .5 million units each of other categories such as Washing Machines, Air Conditioners, LED TVs, and Water Heaters.' 하이얼스마트홈 IR 홈페이지 목록 'Western Industrial Park, India: Covering 178,000 square meters, the park manufactures refrigerators, washers, freezers, TVs, kitchen appliances, water heaters, and commercial products'(도시명은 인쇄하지 않음 — Pune 와의 대응은 Haier India 페이지의 '첫 산업단지' 설명에 따른 본 조사자의 대조). TV 는 하이얼스마트홈 연결 제품군이 아닐 수 있음(문서가 귀속을 밝히지 않음). 2020년 Listing Document 인쇄 p.218 은 해외 공장 소재국으로 India 를 열거. [생산능력(홈페이지, 기준 연도 미인쇄)] refrigerator: 1,800천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] washer: 500천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] air_conditioner: 500천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] tv: 500천 대/년. [생산능력(홈페이지, 기준 연도 미인쇄)] water_heater: 500천 대/년.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1259229",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_bd_gazipur",
@@ -5605,7 +5942,9 @@
       ],
       "source_page": "Business Review — Air Solutions (Home air conditioner, overseas), 인쇄 p.29 (PDF p.30)",
       "note": "공시 원문(H주 Annual Report 2024): 'Our Indonesia and Bangladesh factories have completed their expansion'(가정용 에어컨 해외 사업 문단). 소재지는 Haier Bangladesh 홈페이지(2026-12 열람): 'Haier Bangladesh Limited is a joint venture company under Haier Group ... initiated its commercial operations in Bangladesh in Dec 2020 and offers ... Refrigerators, Air Conditioners, Washing Machines, Deep Freezers, LED TVs, and Commercial Air Conditioners'; 'Factory Address: 146/1, Technagapara, Joydebpur, Gazipur-1702, Bangladesh'. 합작 상대·하이얼스마트홈 지분율·연결 여부는 인쇄되지 않아 null(홈페이지는 'under Haier Group'이라고만 함). 공시가 제품을 밝힌 것은 에어컨뿐. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1200109",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_pt_haier_ea_indonesia",
@@ -5641,7 +5980,9 @@
       ],
       "source_page": "Haier Indonesia — 하단 'Pabrik'(공장) 표기",
       "note": "원문(Haier Indonesia 홈페이지, 인도네시아어, 2026-12 열람): 'Pabrik — PT Haier Electrical Appliances Indonesia — EJIP Industrial Park Plot 1A No 2, Sukaresmi, Cikarang Selatan, Bekasi 17550'(판매법인 PT Haier Sales Indonesia 는 'Head Office'로 따로 표기). 하이얼스마트홈 IR 홈페이지 목록: 'Haier established its first Southeast Asian manufacturing facility in 1996 in the Cikarang Industrial Park of West Java, Indonesia. Initially focused on refrigerators and washing machines'. 공시: H주 Annual Report 2024 인쇄 p.37 'upgraded pre-processing and completed press machine project in refrigerator factory ... renovated air conditioner production line to improve output by 30% in Indonesia'; 인쇄 p.29 'Our Indonesia and Bangladesh factories have completed their expansion'; Interim Report 2026 인쇄 p.64 'the three industrial parks in Thailand, Vietnam and Indonesia'. 2020년 Listing Document(Appendix VII, PDF p.743)는 이 법인을 'Associated Corporation'(SFO 상 관련 법인; 이사 1인이 0.00002% 보유)으로 인쇄 — 그룹 지분율은 인쇄되지 않아 share_ratio·consolidation null. 기존 등록 법인 haier_smart_home_singapore_holding(그룹 단위 회사)과의 관계는 문서에 없음. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1646678",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_site_vn_bien_hoa_aqua",
@@ -5675,7 +6016,9 @@
       ],
       "source_page": "Business Review — Overseas Markets — Southeast Asia, 인쇄 p.37 (PDF p.38)",
       "note": "공시 원문(H주 Annual Report 2024): 'assembled smart manufacturing lines with lower costs and greater efficiency for refrigerators and washing machines in Aqua facilities in Vietnam'. 소재지는 하이얼스마트홈 IR 홈페이지(2026-12 열람): 'Haier’s Aqua AEV factory in Vietnam is located in the Biên Hòa II Industrial Park, covering 770,000 square meters, and has been operating highly automated production lines for washing machines, refrigerators, and air conditioners since 2019.' Interim Report 2026 인쇄 p.64 'the three industrial parks in Thailand, Vietnam and Indonesia'. 법인명('AEV')의 정식 명칭은 인쇄되지 않음. 생산능력 미인쇄. 기존 등록 법인 haier_smart_home_singapore_holding 과의 관계는 문서에 없음.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1587923",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_fpa_thailand",
@@ -5707,7 +6050,9 @@
       ],
       "source_page": "About Us — Haier Global — 'Fisher & Paykel factory, Thailand'",
       "note": "원문(하이얼스마트홈 IR 홈페이지, 2026-12 열람): 'Fisher & Paykel Appliances (Thailand) Co., Ltd., commissioned in March 2008 at the Amata City Industrial Estate in Rayong, Thailand, is a wholly owned F&P factory that produces refrigerator, dishwasher, and cooking products.' share_ratio 1.0 = 'wholly owned F&P factory'(Fisher & Paykel 은 하이얼스마트홈 100% 종속기업 haier_smart_home_nz_holding 산하) 문구에 근거; 연차보고서 자회사 표에는 개별 인쇄되지 않음. Fisher & Paykel Modern Slavery Act Statement FY2025: 'The Group’s manufacturing sites are in Thailand, Mexico and China.' 공시: H주 Annual Report 2025 인쇄 p.58 'Fisher & Paykel shifted Mexico factory capacity to Thailand for cost optimization'; 인쇄 p.57 'Fisher & Paykel relocated freestanding refrigerator production from Thailand to China' — 2025년 중 독립형 냉장고 생산은 중국으로 이전되었으므로 냉장고 품목은 일부만 남았을 수 있음. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1607017",
+      "place_basis": "주소"
     },
     {
       "key": "haier_smart_home_site_th_chonburi_ac",
@@ -5739,7 +6084,9 @@
       ],
       "source_page": "Business Review, 인쇄 p.49 및 p.57 (PDF p.50, p.58)",
       "note": "공시 원문(H주 Annual Report 2025): 인쇄 p.57 'the new air conditioning plant in Chon Buri, Thailand, commenced production with annual capacity of 6 million units'; 인쇄 p.49 'the Chonburi factory in Thailand officially commenced production, boosting local capacity to 8.3 million units. The facility produced ... window units, dehumidifiers, portable units, RV air conditioners, and split systems. It catered to markets including Thailand, Vietnam, the U.S., and Turkey' — 600만 대는 이 공장, 830만 대는 태국 현지 에어컨 능력 합계로 읽힘(문서가 관계를 설명하지는 않음). Annual Report 2024 인쇄 p.37 'commenced construction of air conditioner factory in Thailand'. Interim Report 2026 인쇄 p.48 'consolidated our air conditioner manufacturing bases in Thailand, boosting overall operational efficiency by 20%'. 홈페이지: IR 사이트 'With a total investment of 12.6 billion Thai Baht, the factory has an annual capacity of 6 million air conditioners'; Haier Thailand 보도자료(2025-09-23, 태국어): WHA Eastern Seaboard Industrial Estate 3, 부지 324,000㎡, 투자 100억 바트 초과, 최대 연 600만 대 초과, 1단계 2025년 9월 300만 대 → 2026년 350만 대 → 2027년 600만 대(3단계) — 공시의 '연 600만 대'는 완공 시 능력일 수 있음. [투자액 불일치] IR 사이트 126억 바트 vs 태국 보도자료 '100억 바트 초과'.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1611110",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_th_prachinburi_kabinburi",
@@ -5769,7 +6116,9 @@
       ],
       "source_page": "보도자료 2026-10-26 본문(태국 내 기존 생산기지 열거 문단)",
       "note": "원문(Haier Thailand 보도자료, 태국어, 2026-10-26; 번역): '태국에서 24년간 사업을 하며 투자와 생산기지를 계속 확대해 왔다 — 쁘라찐부리 주의 가전제품 생산기지, 촌부리 주의 에어컨 생산기지, 라용 주의 대형 상업용 에어컨 생산기지'. Haier Thailand 회사 소개 페이지(2026-12 열람)는 'บริษัท ไฮเออร์ อีเล็คทริค (ประเทศไทย) จำกัด (มหาชน)'[Haier Electric (Thailand) Public Company Limited]의 주소를 '446 หมู่ที่ 9 ... อำเภอกบินทร์บุรี จังหวัดปราจีนบุรี 25110'(까빈부리)로 인쇄 — 법인과 생산기지의 대응은 주소 일치에 따른 본 조사자의 대조이며 페이지가 그 법인의 제조업을 명시하지는 않아 사업장으로 기록. 2020년 Listing Document(Appendix VII)는 'Haier Electrical Appliances (Thailand) Company Limited'를 관련 법인으로 인쇄(명칭이 다름). 제품: 공시는 'Our Thai refrigerator plant has taken over exports of large refrigerators to the U.S.'(Interim Report 2026 인쇄 p.48)라고 하나 그 공장의 소재지는 인쇄하지 않음 → products 는 home_appliance 로만 기록. ESG Report 2023 PDF p.89: Haier Thailand factory 가 Prachin Buri 주 학교 15곳에 기부. 생산능력 미인쇄.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1610538",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_th_rayong_commercial_ac",
@@ -5796,7 +6145,9 @@
       "other_sources": [],
       "source_page": "보도자료 2026-10-26 본문(태국 내 기존 생산기지 열거 문단)",
       "note": "원문(Haier Thailand 보도자료, 태국어, 2026-10-26; 번역): '... 쁘라찐부리 주의 가전제품 생산기지, 촌부리 주의 에어컨 생산기지, 라용 주의 대형 상업용 에어컨 생산기지'. 이 사업장에 관한 다른 인쇄 정보(법인명·가동 시점·능력)는 열람한 공식 자료에 없음; 공시 문서에는 개별 언급이 없음(Interim Report 2026 인쇄 p.48 은 태국 에어컨 제조기지 '통합'만 서술 — 통합 후에도 별도 사업장인지 확인되지 않음). 하이얼스마트홈 연결 범위인지(그룹 계열일 가능성) 문서가 밝히지 않음. Fisher & Paykel 의 라용 공장(haier_smart_home_fpa_thailand)과는 제품이 다른 별개 사업장으로 서술됨.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-1607017",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_eg_10th_of_ramadan_ecopark",
@@ -5832,7 +6183,9 @@
       ],
       "source_page": "Business Review — Middle East & Africa, 인쇄 p.38 (PDF p.39); 주주서한 PDF p.8; 인쇄 p.29",
       "note": "공시 원문(H주 Annual Report 2024): 인쇄 p.38 'In Egypt, the Company’s eco-park phase one project commenced production to ramp up manufacturing of air conditioners, washing machines, and televisions'; PDF p.8 'The first phase of our eco-park in Egypt commenced operations in May 2024, with production capacity exceeding 200,000 units'; 인쇄 p.29 'the Egypt factory has rapidly improved efficiency since commencing operations in March 2024' — 같은 보고서 안에서 가동 시점이 3월/5월로 다름. Annual Report 2022·2023: H주 사모 순자금의 'Capacity building of overseas industrial parks' 항목 관련 사업이 'Egypt Industrial Park Project'(2023년 HK$741.17백만 사용). Interim Report 2026 인쇄 p.65 'Production lines for refrigerators and other product categories in Phase II of the Company’s Eco-Park are under construction in Egypt and are expected to commence production in the second half of the year'(2026 하반기; 냉장고는 아직 미가동이라 products 에 넣지 않음). Annual Report 2021 인쇄 p.34 는 'the air conditioning factory in Egypt ... put into production'(2021)이라고 하나 그 공장과 Eco-Park 의 관계는 인쇄되지 않음. 소재지는 IR 홈페이지(2026-12 열람): 'Egypt Ecological Park, situated in 10th of Ramadan City east of Cairo, covers approximately 200,000 m²; phase 1 ... with air conditioners, TVs, and washing machines, is designed for over 1.5 million units annually'. [능력 불일치] 공시 '20만 대 초과'(1단계 가동 시) vs 홈페이지 '설계 150만 대 초과' — 제품 합계 수치라 production 기록 없음.",
-      "_round5": true
+      "_round5": true,
+      "place": "gn-353229",
+      "place_basis": "생산지"
     },
     {
       "key": "haier_smart_home_site_mx_fpa_mexico",
@@ -5893,6 +6246,1835 @@
       "source_page": "Events after the reporting period, 인쇄 p.73 (PDF p.74); Note (c) PDF p.308",
       "note": "공시 원문(H주 Annual Report 2021, 2022-03 말 기준): 'The Company has subsidiaries in Russia engaged in the production and sales of home appliances. As of the date of this report, the Russia-Ukraine conflict has not yet had a material impact on the Company’s production and sales in Russia.' 2020년 Listing Document 인쇄 p.218(2020-11-06 기준): 해외 공장 46개의 소재국으로 'the United States, India, Pakistan, Thailand and Russia'를 열거, 인쇄 p.219 는 해외 interconnected factory 소재국으로 Russia 를 듦. 하이얼스마트홈 IR 홈페이지(창업자 소개, 2026-12 열람): 2019년 'On August 28, the Haier Industrial Park and washing machine plant in Tatarstan, Russia, opened' — 도시명 미인쇄. [현황 미확인] 2022~2025년 연차보고서·2026년 반기보고서와 IR 홈페이지의 2026년 제조기지 목록에는 러시아 공장 언급이 없고, 폐쇄·매각 공시도 찾지 못함. 2022-03 기준 사실로만 기록하며 현재 가동 여부·연결 여부는 확인되지 않음. 법인명·지분율·능력 미인쇄.",
       "_round5": true
+    },
+    {
+      "key": "haier_smart_home_nc9a9d47d",
+      "label": "충칭 하이얼 정밀플라스틱",
+      "local_name": "重庆海尔精密塑胶有限公司",
+      "country": "CN",
+      "city": "Chongqing",
+      "entity_role": [],
+      "main_business": "塑料制品、钣金制品、电子产品和五金件",
+      "products": [
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
+      "note": "업종이 「塑料制品、钣金制品、电子产品和五金件」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n950ffbfb",
+      "label": "칭다오 가전 공정장비 연구소",
+      "local_name": "青岛家电工艺装备研究所",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "家电模具、工艺装备研制等",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ndddeedfa",
+      "label": "칭다오 하이얼 세트가전 서비스",
+      "local_name": "青岛海尔成套家电服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "健康系列小家电研制销售",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9833,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.214",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n1cb13735",
+      "label": "칭다오 하이다루이 구매서비스",
+      "local_name": "青岛海达瑞采购服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "开发、采购、销售电器产品及部件",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n2cd72432",
+      "label": "칭다오 하이얼 스마트가전 기술",
+      "local_name": "青岛海尔智能家电科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "家电、通讯、电子产品、网络工程技术开发与应用",
+      "products": [
+        "home_appliance",
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9247,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nc9969806",
+      "label": "다롄 보세구 하이얼 에어컨 무역",
+      "local_name": "大连保税区海尔空调器贸易有限公司",
+      "country": "CN",
+      "city": "Dalian",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "国内贸易",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n6832b198",
+      "label": "다롄 보세구 하이얼 냉장고 무역",
+      "local_name": "大连保税区海尔电冰箱贸易有限公司",
+      "country": "CN",
+      "city": "Dalian",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "国内贸易",
+      "products": [
+        "refrigerator"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n9ac5f00e",
+      "label": "충칭 하이얼 가전판매",
+      "local_name": "重庆海尔家电销售有限公司",
+      "country": "CN",
+      "city": "Chongqing",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "家电销售",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n3860cd7b",
+      "label": "칭다오 하이얼 스마트빌딩 기술",
+      "local_name": "青岛海尔智慧楼宇科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "空调制冷工程",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nafd52aa0",
+      "label": "충칭 롄마이 전기판매",
+      "local_name": "重庆联迈电器销售有限公司",
+      "country": "CN",
+      "city": "Chongqing",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "家电及电子产品销售",
+      "products": [
+        "home_appliance",
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814906",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ned71a688",
+      "label": "하이얼 홍콩 (海尔股份)",
+      "local_name": "海尔股份(香港)有限公司",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nf5ec9036",
+      "label": "Harvest International Company",
+      "local_name": "Harvest International Company",
+      "country": "KY",
+      "city": "George Town",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "投资",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-3580661",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n1d46a390",
+      "label": "칭다오 하이다위안 구매서비스",
+      "local_name": "青岛海达源采购服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "开发、采购、销售电器产品及部件",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nef3b0d57",
+      "label": "칭다오 하이얼 스마트기술 연구개발",
+      "local_name": "青岛海尔智能技术研发有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "家电产品的开发、研究",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.215",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n2c50e7b5",
+      "label": "칭다오 하이가오 디자인",
+      "local_name": "青岛海高设计制造有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "工业产品设计、模型样机制作",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.75,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n0dca953a",
+      "label": "상하이 하이얼 의료기술",
+      "local_name": "上海海尔医疗科技有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "医疗设备的批发、零售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.6687,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n70f9f969",
+      "label": "칭다오 하이얼 과기",
+      "local_name": "青岛海尔科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "软件、信息产品开发、销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nea6f2364",
+      "label": "칭다오 하이얼 과기투자",
+      "local_name": "青岛海尔科技投资有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "지주 · 투자",
+        "서비스"
+      ],
+      "main_business": "创业投资、咨询",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nd3556eb2",
+      "label": "칭다오 하이촹위안 가전판매",
+      "local_name": "青岛海创源家电销售有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "销售家用电器、数码产品",
+      "products": [
+        "home_appliance",
+        "consumer_electronics"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n55aceaaf",
+      "label": "하이얼 해외전기산업",
+      "local_name": "海尔海外电器产业有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "물류"
+      ],
+      "main_business": "家用电器销售、国际货运代理",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n30f580d1",
+      "label": "하이얼그룹 다롄 전기산업",
+      "local_name": "海尔集团大连电器产业有限公司",
+      "country": "CN",
+      "city": "Dalian",
+      "entity_role": [
+        "판매",
+        "물류"
+      ],
+      "main_business": "家用电器销售、国际货运代理",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1814087",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n6c63f71d",
+      "label": "충칭 하이얼 가전판매 허페이",
+      "local_name": "重庆海尔家电销售合肥有限公司",
+      "country": "CN",
+      "city": "Hefei",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "家电销售",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1808722",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nbc861131",
+      "label": "칭다오 웨이시 스마트기술 (욕실)",
+      "local_name": "青岛卫玺智能科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [],
+      "main_business": "智能卫浴",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.85,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "업종이 「智能卫浴」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ndcbc2f9d",
+      "label": "하이얼 유자 스마트기술(베이징)",
+      "local_name": "海尔优家智能科技（北京）有限公司",
+      "country": "CN",
+      "city": "Beijing",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "软件开发",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1816670",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nd11345fb",
+      "label": "하이얼(상하이) 전기",
+      "local_name": "海尔（上海）电器有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "家用电器销售、研发",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n35dea5b3",
+      "label": "상하이 하이얼 중즈팡 창업공간 관리",
+      "local_name": "上海海尔众智坊创客空间管理有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "企业管理咨询、创客经营管理",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nd08026f5",
+      "label": "지이 전기(상하이)",
+      "local_name": "际壹电器（上海）有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "家用电器销售",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n15515b53",
+      "label": "상하이 즈한 과기",
+      "local_name": "上海挚瀚科技有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "技术开发推广",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nbead97e7",
+      "label": "하이얼(상하이) 가전 연구개발센터",
+      "local_name": "海尔（上海）家电研发中心有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "家用电器研发",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n2e5d18b4",
+      "label": "하이얼(선전) 연구개발",
+      "local_name": "海尔（深圳）研发有限责任公司",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "家用及商用电器的开发、研究、技术服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.216",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nc9080e9f",
+      "label": "칭다오 윈상위이 사물인터넷",
+      "local_name": "青岛云裳羽衣物联科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "物联网技术研发",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.6,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n4d0cdc79",
+      "label": "칭다오 지자윈 스마트기술",
+      "local_name": "青岛极家云智能科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "研发、销售照明电器等",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nd70a2c30",
+      "label": "칭다오 하이메이후이 경영자문",
+      "local_name": "青岛海美汇管理咨询有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "租赁和商务服务业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n91be71b5",
+      "label": "우시 윈상 의류 사물인터넷",
+      "local_name": "无锡云裳衣联网科技有限公司",
+      "country": "CN",
+      "city": "Wuxi",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "物联网技术研发",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1790923",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nb82bf606",
+      "label": "칭다오 하이다청 구매서비스",
+      "local_name": "青岛海达诚采购服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "采购、销售电器产品及部件",
+      "products": [
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nebec9953",
+      "label": "광둥 하이얼 스마트기술",
+      "local_name": "广东海尔智能科技有限公司",
+      "country": "CN",
+      "city": "Guangzhou",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "科学研究和技术服务业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.7672,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n33bdcdfd",
+      "label": "베이징 하이샹후이 과기",
+      "local_name": "北京海享汇科技有限公司",
+      "country": "CN",
+      "city": "Beijing",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "科学研究和技术服务业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1816670",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n8febf760",
+      "label": "하이얼 스마트홈 체험클라우드 생태과기",
+      "local_name": "海尔智家体验云生态科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "智能家居产品的技术开发、全屋家居定制等",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n8c2676b6",
+      "label": "하이얼 스마트홈(칭다오) 네트워크",
+      "local_name": "海尔智家（青岛）网络有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术服务、开发、咨询、转让等",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n715f85f7",
+      "label": "하이얼 스마트홈(칭다오) 네트워크 운영",
+      "local_name": "海尔智家（青岛）网络运营有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "住宅室内装饰装修、施工专业作业、特种设备安装改造修理等",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n68ad7e35",
+      "label": "칭다오 주롄왕 사물인터넷",
+      "local_name": "青岛酒联网物联科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "물류",
+        "서비스"
+      ],
+      "main_business": "城市配送运输服务、货物进出口、技术进出口、食品经营等",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_na4840761",
+      "label": "칭다오 하이샹쉐 인력자원",
+      "local_name": "青岛海享学人力资源有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "职业中介活动",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nda104b43",
+      "label": "장시 하이얼 의료기술",
+      "local_name": "江西海尔医疗科技有限公司",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "医疗设备的批发、零售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "소재지가 「江西」 (성 단위)로만 적혀 있어 지도에는 나라까지만 놓는다.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "haier_smart_home_nf440c5db",
+      "label": "칭다오 하이즈윈란 과기",
+      "local_name": "青岛海智云岚科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术服务开发",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nb4d31a79",
+      "label": "칭다오 하이성쩌 과기",
+      "local_name": "青岛海晟泽科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "空调设备技术服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n34f95e69",
+      "label": "칭다오 하이뤼위안 순환과기 (폐가전 처리)",
+      "local_name": "青岛海绿源循环科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "废弃电器电子产品处理",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n59f555a5",
+      "label": "칭다오 하이얼 가정 인공지능 산업혁신센터",
+      "local_name": "青岛海尔家庭人工智能产业创新中心有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "人工智能行业应用系统集成服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ndc84558f",
+      "label": "저장 웨이시 사물인터넷",
+      "local_name": "浙江卫玺物联科技有限公司",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "物联网应用服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "소재지가 「浙江」 (성 단위)로만 적혀 있어 지도에는 나라까지만 놓는다.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "haier_smart_home_n515d8a3c",
+      "label": "칭다오 하이얼 품질검사",
+      "local_name": "青岛海尔质量检测有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "家电检验检测",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n1baae592",
+      "label": "칭다오 하이융청 인증서비스",
+      "local_name": "青岛海永成认证服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "产品认证服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ndec8786c",
+      "label": "칭다오 중하이보루이 검사기술서비스",
+      "local_name": "青岛中海博睿检测技术服务有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "家电检测技术咨询",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.217",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nb76d7608",
+      "label": "칭다오 하이즈링 에어컨 공정",
+      "local_name": "青岛海智菱空调工程有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "软件开发及日用品销售",
+      "products": [
+        "air_conditioner"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n520db4a8",
+      "label": "하이얼 스마트홈 과기(허베이 슝안)",
+      "local_name": "海尔智家科技（河北雄安）有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "节能技术推广",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_naf786159",
+      "label": "칭다오 루이보 생태환경과기",
+      "local_name": "青岛瑞博生态环保科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "环保及人工智能技术咨询",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8913,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nad38e758",
+      "label": "칭다오 싼이냐오 과기",
+      "local_name": "青岛三翼鸟科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术服务及广告设计",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n73a9416e",
+      "label": "칭다오 징즈 재생환경과기",
+      "local_name": "青岛鲸智再生环保科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "危险废物经营",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n6dbe7944",
+      "label": "칭다오 윈상제선 세탁",
+      "local_name": "青岛云裳洁神衣联科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nfe4c2847",
+      "label": "상하이 윈상위이 사물인터넷",
+      "local_name": "上海云裳羽衣物联科技有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n9698ae82",
+      "label": "스자좡 윈상 세탁",
+      "local_name": "石家庄云裳衣联科技有限公司",
+      "country": "CN",
+      "city": "Shijiazhuang",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795270",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n7e8711bc",
+      "label": "난징 윈상 세탁",
+      "local_name": "南京云裳衣联科技有限公司",
+      "country": "CN",
+      "city": "Nanjing",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1799962",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n7096c46a",
+      "label": "산시 윈상 세탁",
+      "local_name": "山西云裳衣联科技有限公司",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "소재지가 「山西」 (성 단위)로만 적혀 있어 지도에는 나라까지만 놓는다.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "haier_smart_home_n77d09ab7",
+      "label": "톈진 윈상 세탁",
+      "local_name": "天津云裳衣联网科技有限公司",
+      "country": "CN",
+      "city": "Tianjin",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1792947",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ncf682a4b",
+      "label": "청두 윈상메이얼 세탁",
+      "local_name": "成都云裳美尔衣联科技有限公司",
+      "country": "CN",
+      "city": "Chengdu",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "专业保洁及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1815286",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nb9f1a0d0",
+      "label": "칭다오 하이샹몐 과기",
+      "local_name": "青岛海享眠科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "食品及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nbade56ec",
+      "label": "칭다오 하이얼 주방 사물인터넷",
+      "local_name": "青岛海尔厨联网物联科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "技术服务及日用品销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_naf204906",
+      "label": "시짱 하이펑 스마트혁신과기",
+      "local_name": "西藏海峰智能创新科技有限公司",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "软件及医疗设备开发",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "소재지가 「西藏」 (성 단위)로만 적혀 있어 지도에는 나라까지만 놓는다.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "haier_smart_home_n63f6d32f",
+      "label": "칭다오 하이샹즈 과기",
+      "local_name": "青岛海享智科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [],
+      "main_business": "青岛海享智科技有限公司",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "업종 칸에 회사 이름이 그대로 인쇄돼 있어 역할을 알 수 없다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_nb671fc87",
+      "label": "퉁하이 에너지과기발전",
+      "local_name": "同海能源科技发展有限公司",
+      "country": "CN",
+      "city": "Beijing",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术开发服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8432,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1816670",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n41731712",
+      "label": "칭다오 하이얼 유양 과기",
+      "local_name": "青岛海尔有养科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术开发服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ne9fbdcb3",
+      "label": "칭다오 하이얼 이캉 과기",
+      "local_name": "青岛海尔益康科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术开发服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n929dc4be",
+      "label": "징저우 하이얼 환경소재과기",
+      "local_name": "荆州海尔环保材料科技有限公司",
+      "country": "CN",
+      "city": "Jingzhou",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "再生能源回收",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.218",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1805540",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ncaf3cc01",
+      "label": "징저우 하이즈 순환과기",
+      "local_name": "荆州海智循环科技有限公司",
+      "country": "CN",
+      "city": "Jingzhou",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "再生能源回收",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1805540",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n75a87960",
+      "label": "칭다오 하이얼 환경소재과기",
+      "local_name": "青岛海尔环保材料科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "再生能源回收",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n3770ff35",
+      "label": "하이얼 징링 과기(저장)",
+      "local_name": "海尔景龄科技（浙江）有限公司",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "연구개발",
+        "서비스"
+      ],
+      "main_business": "技术开发服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.66,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "소재지가 「浙江」 (성 단위)로만 적혀 있어 지도에는 나라까지만 놓는다.",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "haier_smart_home_n489d7e55",
+      "label": "칭다오 하이이원화 상업관리",
+      "local_name": "青岛海逸文华商业管理有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "园区管理服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9556,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_ndea70ee5",
+      "label": "칭다오 러촹우제 스마트기술",
+      "local_name": "青岛乐创无界智能科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "智能科技服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "haier_smart_home_n7e74aadd",
+      "label": "선전 러촹우제 스마트기술",
+      "local_name": "深圳市乐创无界智能科技有限公司",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "智能科技服务",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "haier_smart_home-fy2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.219",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "주소"
     }
   ],
   "supplies": [],

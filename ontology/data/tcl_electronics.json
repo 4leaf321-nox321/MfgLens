@@ -12,7 +12,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "HKD",
     "accounting_standard": "IFRS",
-    "ir_url": "https://electronics.tcl.com/en/ir/investor.php"
+    "ir_url": "https://electronics.tcl.com/en/ir/investor.php",
+    "entity_scope": "주요 자회사만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 주요 자회사 44곳과 관계기업 1곳이다. 보고서는 나머지 자회사를 생략했다고 밝힌다."
   },
   "disclosures": [
     {
@@ -2284,7 +2287,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.144",
       "note": "PRC/Chinese mainland; registered capital HK$1,723,564,481; 100% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_king_chengdu",
@@ -2311,7 +2316,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.144",
       "note": "PRC/Chinese mainland; registered capital HK$95,000,000; 100% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1815286",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_king_nanchang",
@@ -2338,7 +2345,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.144",
       "note": "PRC/Chinese mainland; registered capital HK$20,000,000; 100% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_optoelectronics_huizhou",
@@ -2367,7 +2376,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.144",
       "note": "PRC/Chinese mainland; registered capital RMB576,000,000; 100% direct. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_digital_rowa",
@@ -2394,7 +2405,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.142",
       "note": "PRC/Chinese mainland; registered capital RMB120,000,000; 70% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_mexico_masa",
@@ -2529,7 +2542,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.145",
       "note": "PRC/Chinese mainland; registered capital USD239,973,227; 100% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_tte_technology_us",
@@ -2586,7 +2601,9 @@
       "source_page": "Note 1 Corporate and group information - principal subsidiaries, p.143",
       "note": "PRC/Chinese mainland; registered capital RMB2,430,000,000; 100% indirect. City inferred from company name.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "주소"
     },
     {
       "key": "tcl_electronics_amlogic",
@@ -2619,7 +2636,820 @@
       "note": "PRC/Chinese mainland; registered capital RMB421,165,613; 4.88% (2024: 4.91%), equity method (significant influence via board representation). Note (a) 원문: 'engaged in the manufacture and trading of integrated circuits and other semiconductor services' — 인쇄된 사업 설명에 manufacture가 있어 포함했으나, 그룹의 TV·모바일 생산기지가 아닌 소수지분 전략적 파트너(칩 공급사)임. financials: revenue = 'Revenue and other income and gains' 7,422,966 (순수 매출 아님), net_income = 'Profit attributable to owners of the parent' 952,003, net assets 8,313,407 (HK$'000; 총자산·총부채 미인쇄). Amlogic의 2025년 연간 재무제표 미공시 상태에서 공개 재무정보로 작성된 수치라고 보고서가 주석. City는 법인명에서 확인.",
       "_round4": true,
       "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_commercial_information_technology_huizhou",
+      "label": "TCL Commercial Information Technology (Huizhou)",
+      "local_name": "TCL Commercial Information Technology (Huizhou) Limited",
+      "country": "CN",
+      "city": "Huizhou",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of smart commercial display products",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_commercial_other"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.142",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_guangzhou_kuyu_network_technology",
+      "label": "Guangzhou Kuyu Network Technology",
+      "local_name": "Guangzhou Kuyu Network Technology Co., Ltd.",
+      "country": "CN",
+      "city": "Guangzhou",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.142",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1809858",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_smart_home_technologies",
+      "label": "TCL Smart Home Technologies (홍콩)",
+      "local_name": "TCL Smart Home Technologies Co., Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of smart commercial display products",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_commercial_other"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.142",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_tte_corporation",
+      "label": "TTE Corporation (홍콩)",
+      "local_name": "TTE Corporation",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_shenzhen_tcl_new_technology",
+      "label": "Shenzhen TCL New Technology",
+      "local_name": "Shenzhen TCL New Technology Co., Ltd.",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "Research and Development of TV products",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_electronics_hk",
+      "label": "TCL Electronics (HK)",
+      "local_name": "TCL Electronics (HK) Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and related components",
+      "products": [
+        "tv"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_electronics_thailand",
+      "label": "TCL Electronics (Thailand)",
+      "local_name": "TCL Electronics (Thailand) Co., Limited",
+      "country": "TH",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "",
+      "unit_kind": "법인",
       "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_holdings_bvi",
+      "label": "TCL Holdings (BVI)",
+      "local_name": "TCL Holdings (BVI) Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_belgium",
+      "label": "TCL Belgium (벨기에)",
+      "local_name": "TCL Belgium S.A.",
+      "country": "BE",
+      "city": null,
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_international_electronics_bvi",
+      "label": "TCL International Electronics (BVI)",
+      "local_name": "TCL International Electronics (BVI) Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_tte_north_america_holdings",
+      "label": "TTE (North America) Holdings",
+      "local_name": "TTE (North America) Holdings Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.143",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_overseas_holdings",
+      "label": "TCL Overseas Holdings (홍콩)",
+      "local_name": "TCL Overseas Holdings Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.144",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_overseas_marketing",
+      "label": "TCL Overseas Marketing (홍콩)",
+      "local_name": "TCL Overseas Marketing Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.144",
+      "note": "설립지는 영국령 버진아일랜드, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_intelligent_technology_ningbo",
+      "label": "TCL Intelligent Technology (Ningbo)",
+      "local_name": "TCL Intelligent Technology (Ningbo) Co., Ltd.",
+      "country": "CN",
+      "city": "Ningbo",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.144",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1799397",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_communication_technology_holdings",
+      "label": "TCL Communication Technology Holdings (홍콩)",
+      "local_name": "TCL Communication Technology Holdings Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.144",
+      "note": "설립지는 케이맨 제도, 영업지는 홍콩으로 적혀 있어 홍콩에 두었다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_shenzhen_falcon_network_technology",
+      "label": "Shenzhen Falcon Network Technology",
+      "local_name": "Shenzhen Falcon Network Technology Co., Ltd.",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D of software on smart TV devices and internet platform operation",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.82,
+      "serves_segments": [
+        "tcl_electronics_internet"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.145",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_shenzhen_falcon_network_media",
+      "label": "Shenzhen Falcon Network Media",
+      "local_name": "Shenzhen Falcon Network Media Company Limited",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "R&D of software on smart TV devices and internet platform operation",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.82,
+      "serves_segments": [
+        "tcl_electronics_internet"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.145",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_netherlands",
+      "label": "TCL Netherlands (네덜란드)",
+      "local_name": "TCL Netherlands B.V.",
+      "country": "NL",
+      "city": null,
+      "entity_role": [
+        "판매",
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding and trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.145",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_global_marketing",
+      "label": "TCL Global Marketing (홍콩)",
+      "local_name": "TCL Global Marketing Company Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.145",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_tct_mobile_international",
+      "label": "TCT Mobile International (홍콩)",
+      "local_name": "TCT Mobile International Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Distribution of mobile devices and other products and rendering of services",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_mobile"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.145",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_mobile_communication_hk",
+      "label": "TCL Mobile Communication (HK)",
+      "local_name": "TCL Mobile Communication (HK) Company Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Distribution of mobile devices and related components",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_mobile"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "tcl_electronics_digital_technology_shenzhen",
+      "label": "TCL Digital Technology (Shenzhen)",
+      "local_name": "TCL Digital Technology (Shenzhen) Company Limited",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_europe",
+      "label": "TCL Europe (프랑스)",
+      "local_name": "TCL Europe",
+      "country": "FR",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_tct_mobile_europe",
+      "label": "TCT Mobile Europe (프랑스)",
+      "local_name": "TCT Mobile Europe SAS",
+      "country": "FR",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Distribution of mobile devices",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_mobile"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_tte_technology_india_private",
+      "label": "TTE Technology India Private (인도)",
+      "local_name": "TTE Technology India Private Limited",
+      "country": "IN",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_tct_mobile_us",
+      "label": "TCT Mobile (US)",
+      "local_name": "TCT Mobile (US) Inc.",
+      "country": "US",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Distribution of mobile devices",
+      "products": [
+        "smartphone"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_mobile"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_ningbo_falcon_digital_entertainment",
+      "label": "Ningbo Falcon Digital Entertainment",
+      "local_name": "Ningbo Falcon Digital Entertainment Co., Ltd.",
+      "country": "CN",
+      "city": "Ningbo",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "Provision of valued-added telecommunications business and internet cultural business in the PRC",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_internet"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1799397",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_huizhou_tcl_photovoltaic_technology",
+      "label": "Huizhou TCL Photovoltaic Technology",
+      "local_name": "Huizhou TCL Photovoltaic Technology Co., Ltd.",
+      "country": "CN",
+      "city": "Huizhou",
+      "entity_role": [
+        "판매",
+        "기타"
+      ],
+      "main_business": "Sale of photovoltaic power generating facilities",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_photovoltaic"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1806776",
+      "place_basis": "이름"
+    },
+    {
+      "key": "tcl_electronics_shaanxi_tcl_photovoltaic_engineering",
+      "label": "Shaanxi TCL Photovoltaic Engineering",
+      "local_name": "Shaanxi TCL Photovoltaic Engineering Co., Ltd.",
+      "country": "CN",
+      "city": null,
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "Construction of photovoltaic power stations",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_photovoltaic"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_electronics_chile",
+      "label": "TCL Electronics Chile (칠레)",
+      "local_name": "TCL Electronics Chile SpA",
+      "country": "CL",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "Trading of TV products and components and white goods",
+      "products": [
+        "tv",
+        "home_appliance"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_tv",
+        "tcl_electronics_all_category"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.146",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_sunpower_global",
+      "label": "TCL SunPower Global (네덜란드)",
+      "local_name": "TCL SunPower Global B.V.",
+      "country": "NL",
+      "city": null,
+      "entity_role": [
+        "지주 · 투자"
+      ],
+      "main_business": "Investment holding",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9,
+      "serves_segments": [],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.147",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "tcl_electronics_photovoltaic_technology_shenzhen",
+      "label": "TCL Photovoltaic Technology (Shenzhen)",
+      "local_name": "TCL Photovoltaic Technology (Shenzhen) Co., Ltd.",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "판매",
+        "기타"
+      ],
+      "main_business": "Sale of photovoltaic power generating facilities",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [
+        "tcl_electronics_photovoltaic"
+      ],
+      "financials": null,
+      "source": "tcl_electronics-2025-ar",
+      "source_page": "Note 1 Particulars of the Company's principal subsidiaries p.147",
+      "note": "목록에 도시가 없어 회사 이름의 지명으로 위치를 정했다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "이름"
     }
   ],
   "supplies": [

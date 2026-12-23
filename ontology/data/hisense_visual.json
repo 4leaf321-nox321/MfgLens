@@ -13,7 +13,10 @@
     "fiscal_year_end_month": 12,
     "reporting_currency": "CNY",
     "accounting_standard": "중국 기업회계준칙",
-    "ir_url": "http://visual.hisense.com"
+    "ir_url": "http://visual.hisense.com",
+    "entity_scope": "주요 자회사만",
+    "entity_total": null,
+    "entity_scope_note": "2025년 연차보고서의 자회사 표 39곳과 생산 관계기업이다. 보고서는 이 표가 전체인지 밝히지 않는다. 회사는 생산기지가 9곳이라고 밝혔다."
   },
   "disclosures": [
     {
@@ -999,7 +1002,9 @@
       "source_page": "p.91 母公司利润表; p.50 员工情况",
       "note": "母公司 별도 손익: 营业收入 35,383,513,928.62 元, 净利润 1,800,945,652.35 元 (2024: 38,303.149 / 1,951.661). 母公司 在职员工 4,185명. 별도 재무상태표 총자산·부채는 추출하지 않음.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_guiyang",
@@ -1024,7 +1029,9 @@
       "source_page": "pp.195-196 附注十.1(1) 企业集团的构成",
       "note": "注册资本 26,000 万元, 投资设立. 개별 재무수치 미공시. 贵阳工厂은 지능제조 성숙도 4급 인증(p.24 부근 서술).",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809461",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_guangdong",
@@ -1049,7 +1056,9 @@
       "source_page": "pp.195-196 附注十.1(1) 企业集团的构成",
       "note": "注册资本 38,408 万元, 投资设立. 개별 재무수치 미공시.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1806299",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_laser",
@@ -1075,7 +1084,9 @@
       "source_page": "pp.195-196 附注十.1(1) 企业集团的构成",
       "note": "注册资本 6,750 万元, 投资设立. 개별 재무수치 미공시.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_commercial",
@@ -1101,7 +1112,9 @@
       "source_page": "pp.195-196 附注十.1(1) 企业集团的构成",
       "note": "注册资本 3,857 万元, 投资设立. 개별 재무수치 미공시.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_tvs_regza",
@@ -1220,7 +1233,9 @@
       "source_page": "p.197 附注十.1(3) 重要非全资子公司的主要财务信息; p.196 企业集团的构成",
       "note": "지분 26.19%이나 지배(연결) — 소수주주지분율 73.81%. 수치는 购买日 공정가치 기준 계속 측정 금액. 2024: 资产 698,767.88 / 负债 247,016.02 / 营业收入 243,294.96 / 净利润 -5,385.44 万元.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1790645",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_juhaokan",
@@ -1254,7 +1269,9 @@
       "source_page": "p.37 主要控股参股公司分析; p.195 企业集团的构成",
       "note": "원문: 总资产 246,711.18 万元, 净资产 182,457.90 万元, 主营业务收入 308,425.30 万元, 净利润 67,213.78 万元. total_liabilities = 总资产 - 净资产 (계산). revenue는 主营业务收入.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_marketing",
@@ -1279,7 +1296,9 @@
       "source_page": "pp.195-196 附注十.1(1) 企业集团的构成",
       "note": "注册资本 30,000 万元, 投资设立. 개별 재무수치 미공시.",
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_mexico",
@@ -1326,7 +1345,9 @@
       "note": "主要经营地·注册地 贵阳, 业务性质 '制造业', 간접 100.00%, 注册资本 3,000 万元, 投资设立. 제품 구분 미기재 → products 비움.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1809461",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_haifei",
@@ -1349,7 +1370,9 @@
       "note": "主要经营地·注册地 青岛, 业务性质 '研发/制造业', 간접 53.62%, 注册资本 5,822 万元, 投资设立. 제품 구분 미기재 → products 비움.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_smart_display_tech",
@@ -1371,7 +1394,9 @@
       "note": "主要经营地·注册地 青岛, 业务性质 '制造业', 간접 100.00%, 注册资本 50 万元, 投资设立. 小型微利企业(p.128). 제품 구분 미기재 → products 비움.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_tianjin_auto",
@@ -1393,7 +1418,9 @@
       "note": "主要经营地·注册地 天津, 业务性质 '制造业', 직접 100.00%, 注册资本 1,000 万元, 投资设立. 제품 구분 미기재(법인명에 '汽车电子') → products 비움.",
       "_round4": true,
       "unit_kind": "법인",
-      "source_grade": "공시"
+      "source_grade": "공시",
+      "place": "gn-1792947",
+      "place_basis": "주소"
     },
     {
       "key": "hisense_visual_usa_manufacturing",
@@ -1439,7 +1466,579 @@
       "note": "主要经营地·注册地 兰溪, 业务性质 '半导体分立器件制造', 간접 19.70%(종속기업 乾照光电 경유로 보이나 경유 법인은 표에 미기재), 权益法. 개별 재무수치 미공시.",
       "_round4": true,
       "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1804442",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_nfc16239d",
+      "label": "칭다오 하이센스 미디어네트워크 기술",
+      "local_name": "青岛海信传媒网络技术有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "软件业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_nccfeeaa4",
+      "label": "후베이 하이센스 미디어네트워크 기술",
+      "local_name": "湖北海信传媒网络技术有限公司",
+      "country": "CN",
+      "city": "Huangshi",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "其他",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.51,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1807234",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n32619666",
+      "label": "칭다오 쥐칸윈 과기",
+      "local_name": "青岛聚看云科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "서비스"
+      ],
+      "main_business": "软件与信息技术服务业/销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n274162c4",
+      "label": "칭다오 쥐하오위안 스마트기술",
+      "local_name": "青岛聚好源智能科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n4d456c7f",
+      "label": "칭다오 신신 마이크로전자과기 (집적회로)",
+      "local_name": "青岛信芯微电子科技股份有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [],
+      "main_business": "集成电路行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.5495,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "업종이 「集成电路行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n0f2194d9",
+      "label": "상하이 순주 전자과기",
+      "local_name": "上海顺久电子科技有限公司",
+      "country": "CN",
+      "city": "Shanghai",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "集成电路行业/软件业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1796236",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n8ebc3481",
+      "label": "홍콩 리주",
+      "local_name": "香港利久有限公司",
+      "country": "HK",
+      "city": "Hong Kong",
+      "entity_role": [
+        "연구개발"
+      ],
+      "main_business": "科学研究及发展",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1819729",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n1f9e6922",
+      "label": "하이센스 미국 멀티미디어 연구개발센터",
+      "local_name": "海信美国多媒体研发中心",
+      "country": "US",
+      "city": null,
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "研发/销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
       "source_grade": "공시"
+    },
+    {
+      "key": "hisense_visual_na6366922",
+      "label": "하이센스 유럽 연구개발센터",
+      "local_name": "海信欧洲研发中心有限责任公司",
+      "country": "DE",
+      "city": null,
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "研发/销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "hisense_visual_n2e2221b0",
+      "label": "하이센스 전자과기(선전)",
+      "local_name": "海信电子科技（深圳）有限公司",
+      "country": "CN",
+      "city": "Shenzhen",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "软件业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1795565",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n13bd29af",
+      "label": "하이센스 전자과기(우한)",
+      "local_name": "海信电子科技（武汉）有限公司",
+      "country": "CN",
+      "city": "Wuhan",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "软件业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.195",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1791247",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_nfcd1b772",
+      "label": "TD Business Support Corporation (일본)",
+      "local_name": "TD Business Support Corporation",
+      "country": "JP",
+      "city": null,
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "服务业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "hisense_visual_n68c1ede6",
+      "label": "T and S Serviços Industriais (브라질)",
+      "local_name": "T AND S SERVIÇOS INDUSTRIAIS S/C LTDA",
+      "country": "BR",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "贸易业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "hisense_visual_n8d2efa76",
+      "label": "P.T. Toshiba Indonesia",
+      "local_name": "P.T. Toshiba Indonesia",
+      "country": "ID",
+      "city": null,
+      "entity_role": [
+        "판매"
+      ],
+      "main_business": "贸易业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시"
+    },
+    {
+      "key": "hisense_visual_n6d99dfb9",
+      "label": "칭다오 하이센스 스마트전자과기",
+      "local_name": "青岛海信智能电子科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "서비스"
+      ],
+      "main_business": "服务业",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.8786,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_ne3f6221b",
+      "label": "칭다오 초고화질영상 혁신과기",
+      "local_name": "青岛超高清视频创新科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "판매",
+        "연구개발"
+      ],
+      "main_business": "研发/销售",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.63,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_na452afa9",
+      "label": "칭다오 하이센스 신퉁 전자과기",
+      "local_name": "青岛海信信通电子科技有限公司",
+      "country": "CN",
+      "city": "Qingdao",
+      "entity_role": [
+        "기타"
+      ],
+      "main_business": "非居住房地产租赁",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1797929",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n9cd59fc8",
+      "label": "장시 첸자오 광전",
+      "local_name": "江西乾照光电有限公司",
+      "country": "CN",
+      "city": "Nanchang",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n2aedd638",
+      "label": "양저우 첸자오 광전",
+      "local_name": "扬州乾照光电有限公司",
+      "country": "CN",
+      "city": "Yangzhou",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1787227",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n475f0d06",
+      "label": "첸신(핑탄) 반도체투자조합",
+      "local_name": "乾芯（平潭）半导体投资合伙企业（有限合伙）",
+      "country": "CN",
+      "city": "Pingtan",
+      "entity_role": [
+        "지주 · 투자",
+        "서비스"
+      ],
+      "main_business": "投资及资产管理",
+      "products": [],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9902,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1798684",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n808fbb8c",
+      "label": "샤먼 첸자오 반도체과기",
+      "local_name": "厦门乾照半导体科技有限公司",
+      "country": "CN",
+      "city": "Xiamen",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1790645",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n947b05ea",
+      "label": "샤먼 첸자오 광전과기",
+      "local_name": "厦门乾照光电科技有限公司",
+      "country": "CN",
+      "city": "Xiamen",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1790645",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n7ccd1e39",
+      "label": "샤먼 첸자오 조명",
+      "local_name": "厦门乾照照明有限公司",
+      "country": "CN",
+      "city": "Xiamen",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1790645",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_n23e3213c",
+      "label": "샤먼 미래디스플레이기술연구원",
+      "local_name": "厦门未来显示技术研究院有限公司",
+      "country": "CN",
+      "city": "Xiamen",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 0.9479,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1790645",
+      "place_basis": "주소"
+    },
+    {
+      "key": "hisense_visual_nd6937325",
+      "label": "장시 첸자오 반도체과기",
+      "local_name": "江西乾照半导体科技有限公司",
+      "country": "CN",
+      "city": "Nanchang",
+      "entity_role": [],
+      "main_business": "半导体光电行业",
+      "products": [
+        "semiconductor"
+      ],
+      "consolidation": "종속기업",
+      "share_ratio": 1.0,
+      "serves_segments": [],
+      "financials": null,
+      "source": "hisense_visual-2025-ar",
+      "source_page": "附注十、1 在子公司中的权益 (1) 企业集团的构成 p.196",
+      "note": "업종이 「半导体光电行业」 로만 적혀 있어 역할을 정하지 않았다.",
+      "unit_kind": "법인",
+      "source_grade": "공시",
+      "place": "gn-1800163",
+      "place_basis": "주소"
     }
   ],
   "supplies": [],

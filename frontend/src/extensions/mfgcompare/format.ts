@@ -61,3 +61,9 @@ export function domainOf(values: Iterable<number | null | undefined>): Domain {
 export function placeOf(value: number, [low, high]: Domain): number {
   return Math.min(100, Math.max(0, ((value - low) / (high - low)) * 100))
 }
+
+/** 금액 — 기록의 단위 「억원」 은 1조부터 조로 바꿔 적는다(888,931억 → 88.9조원). */
+export function won(value: number): string {
+  if (Math.abs(value) >= 10_000) return `${shown(value / 10_000, 1)}조원`
+  return `${shown(value, Math.abs(value) >= 10 ? 0 : 1)}억원`
+}

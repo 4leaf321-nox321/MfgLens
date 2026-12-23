@@ -43,3 +43,41 @@ export const COST_PARTS = [
   { key: 'depreciation', label: '감가상각', bg: 'bg-[#db2777] dark:bg-[#ec4899]' },
   { key: 'other', label: '기타', bg: 'bg-muted-foreground/60' },
 ] as const
+
+export interface CompanyTone extends Tone {
+  border: string
+}
+
+/**
+ * 법인 지도의 회사 색 — **자리마다 하나.** 셋이 한 지도에 섞여 서므로 이웃만이 아니라 모든 쌍을
+ * 확인했다(라이트 #ffffff · 다크 #0a0a0a, 2026-12-23). 넷째 색은 없다 — 넷부터는 회사마다 지도를 따로
+ * 그린다. 라이트의 주황 · 초록은 표면과의 대비가 3:1 에 못 미쳐 이름과 표가 늘 곁에 있어야 한다.
+ */
+export const COMPANY_TONES: CompanyTone[] = [
+  {
+    bg: 'bg-[#257de0] dark:bg-[#338ced]',
+    fill: 'fill-[#257de0] dark:fill-[#338ced]',
+    stroke: 'stroke-[#257de0] dark:stroke-[#338ced]',
+    border: 'border-[#257de0] dark:border-[#338ced]',
+  },
+  {
+    bg: 'bg-[#f47230] dark:bg-[#e76624]',
+    fill: 'fill-[#f47230] dark:fill-[#e76624]',
+    stroke: 'stroke-[#f47230] dark:stroke-[#e76624]',
+    border: 'border-[#f47230] dark:border-[#e76624]',
+  },
+  {
+    bg: 'bg-[#00b894] dark:bg-[#00a888]',
+    fill: 'fill-[#00b894] dark:fill-[#00a888]',
+    stroke: 'stroke-[#00b894] dark:stroke-[#00a888]',
+    border: 'border-[#00b894] dark:border-[#00a888]',
+  },
+]
+
+/** 회사마다 지도를 따로 그릴 때 — 이름이 제목에 있어 색이 말할 것이 없다. */
+export const PLAIN_TONE: CompanyTone = {
+  bg: 'bg-foreground/60',
+  fill: 'fill-foreground/60',
+  stroke: 'stroke-foreground/60',
+  border: 'border-foreground/60',
+}

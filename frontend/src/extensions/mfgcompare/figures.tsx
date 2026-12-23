@@ -180,20 +180,23 @@ export function Notes({ title, lines }: { title: string; lines: string[] }) {
 
 /** 표 하나의 제목과 읽는 법 한 줄. */
 export function Block({
+  id,
   title,
   hint,
   actions,
   children,
 }: {
+  /** 「바로 가기」 가 가리키는 자리. */
+  id?: string
   title: string
   hint?: ReactNode
   actions?: ReactNode
   children: ReactNode
 }) {
   return (
-    <div className="space-y-2">
+    <div id={id} className="scroll-mt-20 space-y-2">
       <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
-        <div>
+        <div className="min-w-0 flex-1 basis-80">
           <h3 className="text-sm font-medium">{title}</h3>
           {hint && <p className="text-muted-foreground text-xs">{hint}</p>}
         </div>

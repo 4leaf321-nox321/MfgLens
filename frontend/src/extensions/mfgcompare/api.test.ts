@@ -20,22 +20,26 @@ function serverName(name: string): string {
   return name === 'SourceRecord' ? 'MfgRecordOut' : `Mfg${name}Out`
 }
 
+const FILES = ['src/extensions/mfgcompare/api.ts', 'src/extensions/mfgcompare/network/api.ts']
+
 function interfaces(): Map<string, Map<string, boolean>> {
-  const file = 'src/extensions/mfgcompare/api.ts'
-  const source = ts.createSourceFile(file, readFileSync(file, 'utf-8'), ts.ScriptTarget.Latest, true)
   const found = new Map<string, Map<string, boolean>>()
-  source.forEachChild((node) => {
-    if (!ts.isInterfaceDeclaration(node)) return
-    const fields = new Map<string, boolean>()
-    for (const one of node.members) {
-      if (!ts.isPropertySignature(one) || !one.type) continue
-      const nullable =
-        ts.isUnionTypeNode(one.type) &&
-        one.type.types.some((part) => part.getText(source) === 'null')
-      fields.set(one.name.getText(source), nullable)
-    }
-    found.set(node.name.text, fields)
-  })
+  for (const file of FILES) {
+    const text = readFileSync(file, 'utf-8')
+    const source = ts.createSourceFile(file, text, ts.ScriptTarget.Latest, true)
+    source.forEachChild((node) => {
+      if (!ts.isInterfaceDeclaration(node)) return
+      const fields = new Map<string, boolean>()
+      for (const one of node.members) {
+        if (!ts.isPropertySignature(one) || !one.type) continue
+        const nullable =
+          ts.isUnionTypeNode(one.type) &&
+          one.type.types.some((part) => part.getText(source) === 'null')
+        fields.set(one.name.getText(source), nullable)
+      }
+      found.set(node.name.text, fields)
+    })
+  }
   return found
 }
 

@@ -42,7 +42,7 @@ describe('경쟁력 비교 — 과제 목록', () => {
   it('카드가 양편과 기간을 말하고 비교로 간다', async () => {
     await show({ ready: true, missing_types: [], items: [CASE] })
     const link = await screen.findByRole('link', { name: '하이얼 대 삼성 DA' })
-    expect(link).toHaveAttribute('href', '/ext/mfgcompare/b-1')
+    expect(link).toHaveAttribute('href', '/ext/mfgcompare/benchmarks/b-1')
     expect(screen.getByText('하이얼 · 메이디')).toBeInTheDocument()
     expect(screen.getByText('비교 대상 없음')).toBeInTheDocument()
     expect(screen.getByText('2024–2025년')).toBeInTheDocument()
